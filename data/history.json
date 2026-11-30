@@ -2,6 +2,96 @@
   "signature": "{\"fetch\": {\"dateOfJourney\": \"2026-11-30\", \"destination\": \"Hyderabad\", \"fromCity\": null, \"source\": \"Tuni\", \"toCity\": null}, \"v\": 2}",
   "buses": [
     {
+      "id": 54054732,
+      "operatorId": 36475,
+      "travelsName": "Sri Bhavani Tours and Travels",
+      "routeId": 54054732,
+      "serviceId": "5",
+      "serviceName": "7th mile, uppalada - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
+      "busType": "A/C Seater / Sleeper (2+1)",
+      "busTypeId": 4,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-11-30 23:10:00",
+      "arrivalTime": "2026-12-01 07:30:00",
+      "journeyDurationMin": 500,
+      "dateOfJourney": "2026-11-30",
+      "firstBpTime": "2026-11-30 19:00:00",
+      "boardingPoint": "Tuni (No Dinner Stop)",
+      "boardingPointId": null,
+      "droppingPoint": "Bharat Nagar",
+      "droppingPointId": 79228,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        2210
+      ],
+      "minFare": 2210,
+      "maxFare": 2210,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 2,
+      "totalSeats": 41,
+      "availableWindowSeats": 1,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": 2,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.4,
+      "numberOfReviews": "0",
+      "busScore": 0.317055965760422,
+      "perzScore": 0.317055965760422,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        999901,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLC_8544942a",
+          "description": "Get 5 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 110,
+          "maxDiscount": 5,
+          "dealType": "REDDEAL"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni (No Dinner Stop)",
+        "destinationDp": "Miyapur",
+        "bpId": 29141806,
+        "dpId": 29141658
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-11-30 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 29923310,
       "operatorId": 25877,
       "travelsName": "Bmcc Travels",
@@ -46,21 +136,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
-        2950,
-        3050,
-        3150
+        2900
       ],
-      "minFare": 2950,
-      "maxFare": 3150,
+      "minFare": 2900,
+      "maxFare": 2900,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 3,
+      "availableSeats": 1,
       "totalSeats": 38,
       "availableWindowSeats": 1,
-      "availableSingleSeats": 2,
-      "availableAisleSeats": 1,
-      "availableUpperSeats": 2,
-      "availableLowerSeats": 1,
+      "availableSingleSeats": 1,
+      "availableAisleSeats": null,
+      "availableUpperSeats": 1,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 3.6,
       "numberOfReviews": "14",
