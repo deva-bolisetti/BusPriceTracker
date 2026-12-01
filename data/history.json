@@ -142,8 +142,8 @@
       "droppingPointCount": 18,
       "fareList": [
         1340,
-        1430,
-        1610,
+        1420,
+        1590,
         1800,
         1930,
         2240,
@@ -714,13 +714,13 @@
       "droppingPointCount": 18,
       "fareList": [
         1390,
-        2000,
-        2160,
-        2320,
-        2420
+        1930,
+        2090,
+        2250,
+        2350
       ],
       "minFare": 1390,
-      "maxFare": 2420,
+      "maxFare": 2350,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 19,
@@ -1606,13 +1606,13 @@
       "maxFare": 2470,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 41,
+      "availableSeats": 37,
       "totalSeats": 54,
-      "availableWindowSeats": 23,
-      "availableSingleSeats": 10,
-      "availableAisleSeats": 14,
+      "availableWindowSeats": 20,
+      "availableSingleSeats": 9,
+      "availableAisleSeats": 13,
       "availableUpperSeats": 13,
-      "availableLowerSeats": 28,
+      "availableLowerSeats": 24,
       "isSeatLayoutAvailable": true,
       "rating": 4.2,
       "numberOfReviews": "0",
@@ -3805,9 +3805,22 @@
       "perzScore": 0.3875325494210354,
       "isRescheduled": true,
       "rescheduleTime": 8,
-      "campaignType": null,
+      "campaignType": [
+        999901,
+        4,
+        15
+      ],
       "programList": null,
-      "offers": [],
+      "offers": [
+        {
+          "campaignCode": "ALLF_c654630",
+          "description": "Get 11 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 190,
+          "maxDiscount": 10.01,
+          "dealType": "DISCOVERY"
+        }
+      ],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -4845,91 +4858,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 33560338,
-      "operatorId": 31549,
-      "travelsName": "KTR TRAVELS",
-      "routeId": 33560338,
-      "serviceId": "1",
-      "serviceName": "Pathapatnam - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-04 19:25:00",
-      "arrivalTime": "2026-12-05 05:00:00",
-      "journeyDurationMin": 575,
-      "dateOfJourney": "2026-12-04",
-      "firstBpTime": "2026-12-04 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        1699,
-        2199,
-        2299,
-        2399
-      ],
-      "minFare": 1699,
-      "maxFare": 2399,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 23,
-      "totalSeats": 41,
-      "availableWindowSeats": 12,
-      "availableSingleSeats": 5,
-      "availableAisleSeats": 8,
-      "availableUpperSeats": 9,
-      "availableLowerSeats": 14,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.8,
-      "numberOfReviews": "0",
-      "busScore": 0.6181512051591966,
-      "perzScore": 0.6181512051591966,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 25471457,
-        "dpId": 25471484
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-04 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 35195266,
       "operatorId": 31549,
       "travelsName": "KTR TRAVELS",
@@ -5009,6 +4937,91 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-04 20:50:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 33560338,
+      "operatorId": 31549,
+      "travelsName": "KTR TRAVELS",
+      "routeId": 33560338,
+      "serviceId": "1",
+      "serviceName": "Pathapatnam - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-04 19:25:00",
+      "arrivalTime": "2026-12-05 05:00:00",
+      "journeyDurationMin": 575,
+      "dateOfJourney": "2026-12-04",
+      "firstBpTime": "2026-12-04 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        1699,
+        2199,
+        2299,
+        2399
+      ],
+      "minFare": 1699,
+      "maxFare": 2399,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 23,
+      "totalSeats": 41,
+      "availableWindowSeats": 12,
+      "availableSingleSeats": 5,
+      "availableAisleSeats": 8,
+      "availableUpperSeats": 9,
+      "availableLowerSeats": 14,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.8,
+      "numberOfReviews": "0",
+      "busScore": 0.6181512051591966,
+      "perzScore": 0.6181512051591966,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86
+      ],
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 25471457,
+        "dpId": 25471484
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-04 19:00:00"
         }
       ],
       "source": "Tuni",
@@ -6237,16 +6250,7 @@
         86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_8b3fc542",
-          "description": "Get 5 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 200,
-          "maxDiscount": 5,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -7450,14 +7454,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        1209,
-        1299,
-        1429,
-        1559,
-        1659
+        1279,
+        1369,
+        1499,
+        1619,
+        1729
       ],
-      "minFare": 1209,
-      "maxFare": 1659,
+      "minFare": 1279,
+      "maxFare": 1729,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -9548,22 +9552,10 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
-        16,
-        999901,
-        86,
-        15
+        86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": null,
-          "description": null,
-          "type": null,
-          "discount": null,
-          "maxDiscount": null,
-          "dealType": "GROUP_DEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -9736,21 +9728,10 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
-        999901,
-        86,
-        15
+        86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_51206ea0",
-          "description": "Get 10 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 600,
-          "maxDiscount": 10,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -11256,15 +11237,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 28,
       "fareList": [
-        1809,
-        1909,
-        2009,
-        2109,
-        2299,
-        2419
+        1799,
+        1899,
+        1999,
+        2099,
+        2289,
+        2409
       ],
-      "minFare": 1809,
-      "maxFare": 2419,
+      "minFare": 1799,
+      "maxFare": 2409,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 39,
