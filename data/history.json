@@ -52,13 +52,13 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        2090,
-        2680,
-        2960,
-        3630
+        2010,
+        2860,
+        3140,
+        3810
       ],
-      "minFare": 2090,
-      "maxFare": 3630,
+      "minFare": 2010,
+      "maxFare": 3810,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 7,
@@ -1141,20 +1141,20 @@
         1810,
         1910,
         2050,
-        2680,
-        2920
+        2670,
+        2910
       ],
       "minFare": 1810,
-      "maxFare": 2920,
+      "maxFare": 2910,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 17,
+      "availableSeats": 14,
       "totalSeats": 54,
-      "availableWindowSeats": 8,
-      "availableSingleSeats": 5,
+      "availableWindowSeats": 5,
+      "availableSingleSeats": 2,
       "availableAisleSeats": 5,
       "availableUpperSeats": 5,
-      "availableLowerSeats": 12,
+      "availableLowerSeats": 9,
       "isSeatLayoutAvailable": true,
       "rating": 4.2,
       "numberOfReviews": "0",
@@ -3428,107 +3428,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 59251610,
-      "operatorId": 25166,
-      "travelsName": "Mahi Trans Solutions",
-      "routeId": 59251610,
-      "serviceId": "SCH588F300K",
-      "serviceName": "MTS-111R",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/25166.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        26,
-        7,
-        9
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-04 19:00:00",
-      "arrivalTime": "2026-12-05 04:30:00",
-      "journeyDurationMin": 570,
-      "dateOfJourney": "2026-12-04",
-      "firstBpTime": "2026-12-04 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Dilsukhnagar",
-      "droppingPointId": 68274,
-      "boardingPointCount": 3,
-      "droppingPointCount": 40,
-      "fareList": [
-        1899,
-        2099,
-        2499,
-        2899,
-        3099
-      ],
-      "minFare": 1899,
-      "maxFare": 3099,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 34,
-      "totalSeats": 41,
-      "availableWindowSeats": 19,
-      "availableSingleSeats": 8,
-      "availableAisleSeats": 12,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 22,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.2855019988112773,
-      "perzScore": 0.2855019988112773,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": [
-        999901,
-        4,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLF_c654630",
-          "description": "Get 11 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 190,
-          "maxDiscount": 10.01,
-          "dealType": "DISCOVERY"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Thandava Junction",
-        "destinationDp": "Patancheru",
-        "bpId": 30684138,
-        "dpId": 25976665
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:0:0",
-          "serviceStartTime": "2026-12-04 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 57569643,
       "operatorId": 36475,
       "travelsName": "Sri Bhavani Tours and Travels",
@@ -3704,6 +3603,107 @@
       "boReqParams": [
         {
           "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-04 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 59251610,
+      "operatorId": 25166,
+      "travelsName": "Mahi Trans Solutions",
+      "routeId": 59251610,
+      "serviceId": "SCH588F300K",
+      "serviceName": "MTS-111R",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/25166.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        10,
+        26,
+        7,
+        9
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-04 19:00:00",
+      "arrivalTime": "2026-12-05 04:30:00",
+      "journeyDurationMin": 570,
+      "dateOfJourney": "2026-12-04",
+      "firstBpTime": "2026-12-04 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Dilsukhnagar",
+      "droppingPointId": 68274,
+      "boardingPointCount": 3,
+      "droppingPointCount": 40,
+      "fareList": [
+        1899,
+        2099,
+        2499,
+        2899,
+        3099
+      ],
+      "minFare": 1899,
+      "maxFare": 3099,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 34,
+      "totalSeats": 41,
+      "availableWindowSeats": 19,
+      "availableSingleSeats": 8,
+      "availableAisleSeats": 12,
+      "availableUpperSeats": 12,
+      "availableLowerSeats": 22,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.3,
+      "numberOfReviews": "0",
+      "busScore": 0.2855019988112773,
+      "perzScore": 0.2855019988112773,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": [
+        999901,
+        4,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLF_c654630",
+          "description": "Get 11 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 190,
+          "maxDiscount": 10.01,
+          "dealType": "DISCOVERY"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Thandava Junction",
+        "destinationDp": "Patancheru",
+        "bpId": 30684138,
+        "dpId": 25976665
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
           "serviceStartTime": "2026-12-04 19:00:00"
         }
       ],
@@ -4231,15 +4231,15 @@
       "boardingPointCount": 2,
       "droppingPointCount": 28,
       "fareList": [
-        1369,
-        1419,
-        1469,
-        1539,
-        1639,
-        1829
+        1569,
+        1619,
+        1669,
+        1739,
+        1839,
+        2029
       ],
-      "minFare": 1369,
-      "maxFare": 1829,
+      "minFare": 1569,
+      "maxFare": 2029,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 29,
@@ -5764,16 +5764,7 @@
         86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_8b3fc542",
-          "description": "Get 5 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 200,
-          "maxDiscount": 5,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -6120,23 +6111,23 @@
       "boardingPointCount": 1,
       "droppingPointCount": 16,
       "fareList": [
-        1113.33,
-        1255.24,
-        1902.86,
-        1998.1,
-        2093.33,
-        2188.57
+        1370.48,
+        1512.38,
+        2245.71,
+        2340.95,
+        2436.19,
+        2531.43
       ],
-      "minFare": 1113.33,
-      "maxFare": 2188.57,
+      "minFare": 1370.48,
+      "maxFare": 2531.43,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 14,
+      "availableSeats": 16,
       "totalSeats": 48,
-      "availableWindowSeats": 8,
+      "availableWindowSeats": 9,
       "availableSingleSeats": 6,
-      "availableAisleSeats": 5,
-      "availableUpperSeats": 9,
+      "availableAisleSeats": 6,
+      "availableUpperSeats": 11,
       "availableLowerSeats": 5,
       "isSeatLayoutAvailable": true,
       "rating": 3.9,
@@ -6510,12 +6501,12 @@
       "maxFare": 1589,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 26,
+      "availableSeats": 25,
       "totalSeats": 31,
-      "availableWindowSeats": 16,
+      "availableWindowSeats": 15,
       "availableSingleSeats": 8,
       "availableAisleSeats": 8,
-      "availableUpperSeats": 13,
+      "availableUpperSeats": 12,
       "availableLowerSeats": 13,
       "isSeatLayoutAvailable": true,
       "rating": 3.2,
@@ -7841,21 +7832,10 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
-        999901,
-        86,
-        15
+        86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_51206ea0",
-          "description": "Get 10 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 600,
-          "maxDiscount": 10,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -9349,17 +9329,17 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        800,
-        838,
-        986,
-        1277,
-        1728,
-        1878,
-        1953,
-        2104
+        845,
+        888,
+        1045,
+        1353,
+        1831,
+        1990,
+        2070,
+        2229
       ],
-      "minFare": 800,
-      "maxFare": 2104,
+      "minFare": 845,
+      "maxFare": 2229,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 27,
@@ -11199,20 +11179,16 @@
       "droppingPointCount": 21,
       "fareList": [
         1248,
-        1326,
-        1376,
-        1379,
-        1441,
-        1445,
-        1708,
-        1724,
-        1874,
-        2492,
-        2498,
-        2594
+        1328,
+        1385,
+        1451,
+        1726,
+        1887,
+        2509,
+        2606
       ],
       "minFare": 1248,
-      "maxFare": 2594,
+      "maxFare": 2606,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 35,
@@ -11970,7 +11946,7 @@
         1179,
         1649,
         1979,
-        2139,
+        2149,
         2309
       ],
       "minFare": 1179,
@@ -12722,11 +12698,11 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
-        1499,
-        1599
+        1699,
+        1799
       ],
-      "minFare": 1499,
-      "maxFare": 1599,
+      "minFare": 1699,
+      "maxFare": 1799,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 24,
