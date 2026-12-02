@@ -2659,13 +2659,13 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
-        2010,
-        2124,
-        2331,
-        2381
+        1982,
+        2094,
+        2300,
+        2348
       ],
-      "minFare": 2010,
-      "maxFare": 2381,
+      "minFare": 1982,
+      "maxFare": 2348,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 35,
@@ -2694,8 +2694,8 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 251,
-          "maxDiscount": 12.52,
+          "discount": 248,
+          "maxDiscount": 12.51,
           "dealType": "REDDEAL"
         }
       ],
@@ -3352,6 +3352,97 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 57569643,
+      "operatorId": 36475,
+      "travelsName": "Sri Bhavani Tours and Travels",
+      "routeId": 57569643,
+      "serviceId": "11",
+      "serviceName": "Rayagada - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-04 19:00:00",
+      "arrivalTime": "2026-12-05 07:30:00",
+      "journeyDurationMin": 750,
+      "dateOfJourney": "2026-12-04",
+      "firstBpTime": "2026-12-04 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Bharat Nagar",
+      "droppingPointId": 79228,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        5000
+      ],
+      "minFare": 5000,
+      "maxFare": 5000,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 40,
+      "totalSeats": 41,
+      "availableWindowSeats": 23,
+      "availableSingleSeats": 10,
+      "availableAisleSeats": 14,
+      "availableUpperSeats": 15,
+      "availableLowerSeats": 25,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.3,
+      "numberOfReviews": "0",
+      "busScore": 0.2855019988112773,
+      "perzScore": 0.2855019988112773,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        999901,
+        86,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLC_8544942a",
+          "description": "Get 5 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 250,
+          "maxDiscount": 5,
+          "dealType": "REDDEAL"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 29141806,
+        "dpId": 29141658
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-04 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 59251610,
       "operatorId": 25166,
       "travelsName": "Mahi Trans Solutions",
@@ -3502,97 +3593,6 @@
       "availableAisleSeats": 10,
       "availableUpperSeats": 12,
       "availableLowerSeats": 18,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.2855019988112773,
-      "perzScore": 0.2855019988112773,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        999901,
-        86,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_8544942a",
-          "description": "Get 5 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 250,
-          "maxDiscount": 5,
-          "dealType": "REDDEAL"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 29141806,
-        "dpId": 29141658
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-04 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 57569643,
-      "operatorId": 36475,
-      "travelsName": "Sri Bhavani Tours and Travels",
-      "routeId": 57569643,
-      "serviceId": "11",
-      "serviceName": "Rayagada - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-04 19:00:00",
-      "arrivalTime": "2026-12-05 07:30:00",
-      "journeyDurationMin": 750,
-      "dateOfJourney": "2026-12-04",
-      "firstBpTime": "2026-12-04 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Bharat Nagar",
-      "droppingPointId": 79228,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        5000
-      ],
-      "minFare": 5000,
-      "maxFare": 5000,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 40,
-      "totalSeats": 41,
-      "availableWindowSeats": 23,
-      "availableSingleSeats": 10,
-      "availableAisleSeats": 14,
-      "availableUpperSeats": 15,
-      "availableLowerSeats": 25,
       "isSeatLayoutAvailable": true,
       "rating": 3.3,
       "numberOfReviews": "0",
@@ -6883,7 +6883,7 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        1250,
+        1270,
         1409,
         1489,
         1609,
@@ -6891,7 +6891,7 @@
         1869,
         1989
       ],
-      "minFare": 1250,
+      "minFare": 1270,
       "maxFare": 1989,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
@@ -7528,11 +7528,11 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
-        2165,
+        2103,
         3474,
         3817
       ],
-      "minFare": 2165,
+      "minFare": 2103,
       "maxFare": 3817,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
@@ -7562,8 +7562,8 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 271,
-          "maxDiscount": 12.52,
+          "discount": 263,
+          "maxDiscount": 12.51,
           "dealType": "REDDEAL"
         }
       ],
@@ -7818,13 +7818,13 @@
       "boardingPointCount": 1,
       "droppingPointCount": 20,
       "fareList": [
-        2114,
-        2233,
-        2452,
-        2504
+        2029,
+        2144,
+        2354,
+        2404
       ],
-      "minFare": 2114,
-      "maxFare": 2504,
+      "minFare": 2029,
+      "maxFare": 2404,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 35,
@@ -7853,8 +7853,8 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 264,
-          "maxDiscount": 12.5,
+          "discount": 254,
+          "maxDiscount": 12.52,
           "dealType": "REDDEAL"
         }
       ],
@@ -11965,10 +11965,10 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        3386,
+        3429,
         3578
       ],
-      "minFare": 3386,
+      "minFare": 3429,
       "maxFare": 3578,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
@@ -11998,8 +11998,8 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 423,
-          "maxDiscount": 12.5,
+          "discount": 429,
+          "maxDiscount": 12.51,
           "dealType": "REDDEAL"
         }
       ],
