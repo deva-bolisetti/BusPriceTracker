@@ -91,6 +91,97 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 52165272,
+      "operatorId": 36562,
+      "travelsName": "Greenline",
+      "routeId": 52165272,
+      "serviceId": "255",
+      "serviceName": "Bhubaneswar - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36562.png",
+      "busType": "Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)",
+      "busTypeId": 1757,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        35,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "3,2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2026-12-07 00:30:00",
+      "arrivalTime": "2026-12-07 09:05:00",
+      "journeyDurationMin": 515,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 00:30:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 15,
+      "fareList": [
+        4025,
+        4370
+      ],
+      "minFare": 4025,
+      "maxFare": 4370,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 37,
+      "totalSeats": 42,
+      "availableWindowSeats": 22,
+      "availableSingleSeats": 11,
+      "availableAisleSeats": 13,
+      "availableUpperSeats": 20,
+      "availableLowerSeats": 17,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.2,
+      "numberOfReviews": "0",
+      "busScore": 0.8098646280042678,
+      "perzScore": 0.8098646280042678,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": [
+        37,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 29602224,
+        "dpId": 29568520
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
+          "serviceStartTime": "2026-12-07 00:30:00",
+          "rescheduleReferenceTime": "2026-12-07 00:30:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 52066926,
       "operatorId": 34660,
       "travelsName": "KALOSONA DREAMLINE",
@@ -179,97 +270,6 @@
         "destinationDp": "Miyapur",
         "bpId": 29316347,
         "dpId": 29592866
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:0:0",
-          "serviceStartTime": "2026-12-07 00:30:00",
-          "rescheduleReferenceTime": "2026-12-07 00:30:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 52165272,
-      "operatorId": 36562,
-      "travelsName": "Greenline",
-      "routeId": 52165272,
-      "serviceId": "255",
-      "serviceName": "Bhubaneswar - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36562.png",
-      "busType": "Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)",
-      "busTypeId": 1757,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        35,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "3,2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2026-12-07 00:30:00",
-      "arrivalTime": "2026-12-07 09:05:00",
-      "journeyDurationMin": 515,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 00:30:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 15,
-      "fareList": [
-        4025,
-        4370
-      ],
-      "minFare": 4025,
-      "maxFare": 4370,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 37,
-      "totalSeats": 42,
-      "availableWindowSeats": 22,
-      "availableSingleSeats": 11,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 20,
-      "availableLowerSeats": 17,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.2,
-      "numberOfReviews": "0",
-      "busScore": 0.8098646280042678,
-      "perzScore": 0.8098646280042678,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": [
-        37,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 29602224,
-        "dpId": 29568520
       },
       "boReqParams": [
         {
@@ -3479,6 +3479,95 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 59251610,
+      "operatorId": 25166,
+      "travelsName": "Mahi Trans Solutions",
+      "routeId": 59251610,
+      "serviceId": "SCH588F300K",
+      "serviceName": "MTS-111R",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/25166.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        10,
+        26,
+        7,
+        9
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:00:00",
+      "arrivalTime": "2026-12-08 04:30:00",
+      "journeyDurationMin": 570,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Dilsukhnagar",
+      "droppingPointId": 68274,
+      "boardingPointCount": 3,
+      "droppingPointCount": 40,
+      "fareList": [
+        1899,
+        2099,
+        2499,
+        2899,
+        3099
+      ],
+      "minFare": 1899,
+      "maxFare": 3099,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 34,
+      "totalSeats": 41,
+      "availableWindowSeats": 19,
+      "availableSingleSeats": 8,
+      "availableAisleSeats": 12,
+      "availableUpperSeats": 12,
+      "availableLowerSeats": 22,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.3,
+      "numberOfReviews": "0",
+      "busScore": 0.2857235557553142,
+      "perzScore": 0.2857235557553142,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Thandava Junction",
+        "destinationDp": "Patancheru",
+        "bpId": 30684138,
+        "dpId": 25976665
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
+          "serviceStartTime": "2026-12-07 19:00:00",
+          "rescheduleReferenceTime": "2026-12-07 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 54054732,
       "operatorId": 36475,
       "travelsName": "Sri Bhavani Tours and Travels",
@@ -3661,95 +3750,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 59251610,
-      "operatorId": 25166,
-      "travelsName": "Mahi Trans Solutions",
-      "routeId": 59251610,
-      "serviceId": "SCH588F300K",
-      "serviceName": "MTS-111R",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/25166.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        26,
-        7,
-        9
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 19:00:00",
-      "arrivalTime": "2026-12-08 04:30:00",
-      "journeyDurationMin": 570,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Dilsukhnagar",
-      "droppingPointId": 68274,
-      "boardingPointCount": 3,
-      "droppingPointCount": 40,
-      "fareList": [
-        1899,
-        2099,
-        2499,
-        2899,
-        3099
-      ],
-      "minFare": 1899,
-      "maxFare": 3099,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 34,
-      "totalSeats": 41,
-      "availableWindowSeats": 19,
-      "availableSingleSeats": 8,
-      "availableAisleSeats": 12,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 22,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.2857235557553142,
-      "perzScore": 0.2857235557553142,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Thandava Junction",
-        "destinationDp": "Patancheru",
-        "bpId": 30684138,
-        "dpId": 25976665
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:0:0",
-          "serviceStartTime": "2026-12-07 19:00:00",
-          "rescheduleReferenceTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 56503822,
       "operatorId": 38287,
       "travelsName": "SRI NEELAMANI TRAVELS",
@@ -3920,6 +3920,90 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-07 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 60245419,
+      "operatorId": 10440,
+      "travelsName": "DMR Travels",
+      "routeId": 60245419,
+      "serviceId": "499",
+      "serviceName": "Tuni To Hyderabad (BHEL)",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/10440.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        7,
+        9
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:00:00",
+      "arrivalTime": "2026-12-08 06:00:00",
+      "journeyDurationMin": 660,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Bus Stand",
+      "boardingPointId": 66355,
+      "droppingPoint": "Vanasthalipuram",
+      "droppingPointId": 66667,
+      "boardingPointCount": 1,
+      "droppingPointCount": 27,
+      "fareList": [
+        2222,
+        2999
+      ],
+      "minFare": 2222,
+      "maxFare": 2999,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 44,
+      "totalSeats": 45,
+      "availableWindowSeats": 26,
+      "availableSingleSeats": 13,
+      "availableAisleSeats": 13,
+      "availableUpperSeats": 15,
+      "availableLowerSeats": 29,
+      "isSeatLayoutAvailable": true,
+      "rating": -1,
+      "numberOfReviews": "",
+      "busScore": -1,
+      "perzScore": -1,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Bus Stand",
+        "destinationDp": "Serilingampally",
+        "bpId": 21868081,
+        "dpId": 18433340
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:10:0",
+          "serviceStartTime": "2026-12-07 19:00:00",
+          "rescheduleReferenceTime": "2026-12-07 19:00:00"
         }
       ],
       "source": "Tuni",
@@ -4598,91 +4682,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 33560338,
-      "operatorId": 31549,
-      "travelsName": "KTR TRAVELS",
-      "routeId": 33560338,
-      "serviceId": "1",
-      "serviceName": "Pathapatnam - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 19:25:00",
-      "arrivalTime": "2026-12-08 05:00:00",
-      "journeyDurationMin": 575,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        1099,
-        1399,
-        1499,
-        1599
-      ],
-      "minFare": 1099,
-      "maxFare": 1599,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 18,
-      "totalSeats": 41,
-      "availableWindowSeats": 10,
-      "availableSingleSeats": 4,
-      "availableAisleSeats": 6,
-      "availableUpperSeats": 6,
-      "availableLowerSeats": 12,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.8,
-      "numberOfReviews": "0",
-      "busScore": 0.6170546799212937,
-      "perzScore": 0.6170546799212937,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 25471457,
-        "dpId": 25471484
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 35195266,
       "operatorId": 31549,
       "travelsName": "KTR TRAVELS",
@@ -4762,6 +4761,91 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-07 20:50:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 33560338,
+      "operatorId": 31549,
+      "travelsName": "KTR TRAVELS",
+      "routeId": 33560338,
+      "serviceId": "1",
+      "serviceName": "Pathapatnam - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:25:00",
+      "arrivalTime": "2026-12-08 05:00:00",
+      "journeyDurationMin": 575,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        1099,
+        1399,
+        1499,
+        1599
+      ],
+      "minFare": 1099,
+      "maxFare": 1599,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 18,
+      "totalSeats": 41,
+      "availableWindowSeats": 10,
+      "availableSingleSeats": 4,
+      "availableAisleSeats": 6,
+      "availableUpperSeats": 6,
+      "availableLowerSeats": 12,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.8,
+      "numberOfReviews": "0",
+      "busScore": 0.6170546799212937,
+      "perzScore": 0.6170546799212937,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86
+      ],
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 25471457,
+        "dpId": 25471484
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 19:00:00"
         }
       ],
       "source": "Tuni",
@@ -6798,14 +6882,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 33,
       "fareList": [
-        1039,
-        1109,
-        1169,
-        1269,
-        1369
+        1029,
+        1089,
+        1149,
+        1249,
+        1349
       ],
-      "minFare": 1039,
-      "maxFare": 1369,
+      "minFare": 1029,
+      "maxFare": 1349,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 29,
@@ -8127,14 +8211,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 20,
       "fareList": [
-        910,
-        1971,
-        2117,
-        2484,
-        2634
+        924,
+        1969,
+        2113,
+        2479,
+        2630
       ],
-      "minFare": 910,
-      "maxFare": 2634,
+      "minFare": 924,
+      "maxFare": 2630,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 31,
@@ -8163,8 +8247,8 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 114,
-          "maxDiscount": 12.53,
+          "discount": 115,
+          "maxDiscount": 12.51,
           "dealType": "REDDEAL"
         }
       ],
@@ -8681,107 +8765,6 @@
           "isAvailReschedule": true,
           "reschedulePolicy": "2:-1:0:0",
           "serviceStartTime": "2026-12-07 21:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 11365954,
-      "operatorId": 16797,
-      "travelsName": "V Kaveri Travels",
-      "routeId": 11365954,
-      "serviceId": "100",
-      "serviceName": "SRIKAKULAM TO HYDERABAD (NO DINNER BREAK)",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/16797.png",
-      "busType": "VE A/C Seater / Sleeper (2+1)",
-      "busTypeId": 1741,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        24,
-        4,
-        5,
-        7,
-        86,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2026-12-07 21:00:00",
-      "arrivalTime": "2026-12-08 06:30:00",
-      "journeyDurationMin": 570,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 21:00:00",
-      "boardingPoint": "Bus Stand",
-      "boardingPointId": 66355,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 31,
-      "fareList": [
-        1590,
-        1690,
-        2190,
-        2290,
-        2390
-      ],
-      "minFare": 1590,
-      "maxFare": 2390,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 41,
-      "totalSeats": 52,
-      "availableWindowSeats": 26,
-      "availableSingleSeats": 14,
-      "availableAisleSeats": 14,
-      "availableUpperSeats": 13,
-      "availableLowerSeats": 28,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.1,
-      "numberOfReviews": "113",
-      "busScore": 2.0823133279509376,
-      "perzScore": 2.0823133279509376,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": [
-        37,
-        86,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Bus Stand",
-        "destinationDp": "Patancheru",
-        "bpId": 18129775,
-        "dpId": 18616059
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:0:0",
-          "serviceStartTime": "",
-          "rescheduleReferenceTime": ""
         }
       ],
       "source": "Tuni",
@@ -9400,16 +9383,16 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        869,
-        912,
-        1391,
-        1599,
-        1739,
-        1807,
-        1947
+        805,
+        845,
+        1289,
+        1482,
+        1611,
+        1676,
+        1805
       ],
-      "minFare": 869,
-      "maxFare": 1947,
+      "minFare": 805,
+      "maxFare": 1805,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 32,
@@ -12081,6 +12064,107 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 11365954,
+      "operatorId": 16797,
+      "travelsName": "V Kaveri Travels",
+      "routeId": 11365954,
+      "serviceId": "100",
+      "serviceName": "SRIKAKULAM TO HYDERABAD (NO DINNER BREAK)",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/16797.png",
+      "busType": "VE A/C Seater / Sleeper (2+1)",
+      "busTypeId": 1741,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        10,
+        24,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2026-12-07 22:45:00",
+      "arrivalTime": "2026-12-08 07:30:00",
+      "journeyDurationMin": 525,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 22:45:00",
+      "boardingPoint": "Bus Stand",
+      "boardingPointId": 66355,
+      "droppingPoint": "Punjagutta",
+      "droppingPointId": 69300,
+      "boardingPointCount": 1,
+      "droppingPointCount": 31,
+      "fareList": [
+        1590,
+        1690,
+        2190,
+        2290,
+        2390
+      ],
+      "minFare": 1590,
+      "maxFare": 2390,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 41,
+      "totalSeats": 52,
+      "availableWindowSeats": 26,
+      "availableSingleSeats": 14,
+      "availableAisleSeats": 14,
+      "availableUpperSeats": 13,
+      "availableLowerSeats": 28,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.1,
+      "numberOfReviews": "113",
+      "busScore": 2.0823133279509376,
+      "perzScore": 2.0823133279509376,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": [
+        37,
+        86,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Bus Stand",
+        "destinationDp": "Patancheru",
+        "bpId": 18129775,
+        "dpId": 18616059
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
+          "serviceStartTime": "",
+          "rescheduleReferenceTime": ""
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 34792112,
       "operatorId": 29740,
       "travelsName": "Sri VInayaka Travels(Siva's)",
@@ -14478,8 +14562,8 @@
         1243,
         1326,
         1597,
+        1658,
         1697,
-        1740,
         1823,
         1997,
         2096,
