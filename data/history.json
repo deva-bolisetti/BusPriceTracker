@@ -15,7 +15,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        5,
+        7,
+        86,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -83,94 +91,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 52165272,
-      "operatorId": 36562,
-      "travelsName": "Greenline",
-      "routeId": 52165272,
-      "serviceId": "255",
-      "serviceName": "Bhubaneswar - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36562.png",
-      "busType": "Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)",
-      "busTypeId": 1757,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "3,2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2026-12-07 00:30:00",
-      "arrivalTime": "2026-12-07 09:05:00",
-      "journeyDurationMin": 515,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 00:30:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 15,
-      "fareList": [
-        4025,
-        4370
-      ],
-      "minFare": 4025,
-      "maxFare": 4370,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 37,
-      "totalSeats": 42,
-      "availableWindowSeats": 22,
-      "availableSingleSeats": 11,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 20,
-      "availableLowerSeats": 17,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.2,
-      "numberOfReviews": "0",
-      "busScore": 0.8093863296184611,
-      "perzScore": 0.8093863296184611,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": [
-        37,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 29602224,
-        "dpId": 29568520
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:0:0",
-          "serviceStartTime": "2026-12-07 00:30:00",
-          "rescheduleReferenceTime": "2026-12-07 00:30:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 52066926,
       "operatorId": 34660,
       "travelsName": "KALOSONA DREAMLINE",
@@ -184,9 +104,21 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        26,
+        35,
+        4,
+        5,
+        7,
+        86,
+        9,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -260,6 +192,97 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 52165272,
+      "operatorId": 36562,
+      "travelsName": "Greenline",
+      "routeId": 52165272,
+      "serviceId": "255",
+      "serviceName": "Bhubaneswar - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36562.png",
+      "busType": "Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)",
+      "busTypeId": 1757,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        35,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "3,2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2026-12-07 00:30:00",
+      "arrivalTime": "2026-12-07 09:05:00",
+      "journeyDurationMin": 515,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 00:30:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 15,
+      "fareList": [
+        4025,
+        4370
+      ],
+      "minFare": 4025,
+      "maxFare": 4370,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 37,
+      "totalSeats": 42,
+      "availableWindowSeats": 22,
+      "availableSingleSeats": 11,
+      "availableAisleSeats": 13,
+      "availableUpperSeats": 20,
+      "availableLowerSeats": 17,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.2,
+      "numberOfReviews": "0",
+      "busScore": 0.8093863296184611,
+      "perzScore": 0.8093863296184611,
+      "isRescheduled": true,
+      "rescheduleTime": 8,
+      "campaignType": [
+        37,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 29602224,
+        "dpId": 29568520
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
+          "serviceStartTime": "2026-12-07 00:30:00",
+          "rescheduleReferenceTime": "2026-12-07 00:30:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 40434011,
       "operatorId": 20551,
       "travelsName": "Sri Keerthana Sai Travels",
@@ -273,9 +296,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -367,9 +401,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -448,7 +487,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        5,
+        9,
+        27,
+        47,
+        62,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -543,9 +590,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -628,7 +680,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        4,
+        5,
+        6,
+        10,
+        26,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -651,16 +712,16 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1590,
-        1640,
-        1690,
-        2310,
-        2460,
-        2590,
-        2690
+        1620,
+        1670,
+        1720,
+        2350,
+        2510,
+        2660,
+        2760
       ],
-      "minFare": 1590,
-      "maxFare": 2690,
+      "minFare": 1620,
+      "maxFare": 2760,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 28,
@@ -716,9 +777,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        9,
+        86,
+        26,
+        10,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -799,9 +868,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -883,9 +957,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1044,9 +1120,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1132,9 +1210,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1218,9 +1301,21 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        26,
+        35,
+        4,
+        5,
+        7,
+        86,
+        9,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1308,7 +1403,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        9,
+        10,
+        26,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -1390,9 +1492,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1437,9 +1545,23 @@
       "perzScore": 1.5054747725943096,
       "isRescheduled": true,
       "rescheduleTime": 8,
-      "campaignType": null,
+      "campaignType": [
+        999901,
+        4,
+        7,
+        15
+      ],
       "programList": null,
-      "offers": [],
+      "offers": [
+        {
+          "campaignCode": "ALLF_c654630",
+          "description": "Get 11 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 150,
+          "maxDiscount": 10.01,
+          "dealType": "DISCOVERY"
+        }
+      ],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -1474,7 +1596,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -1524,6 +1651,7 @@
       "campaignType": [
         999901,
         4,
+        7,
         15
       ],
       "programList": null,
@@ -1571,9 +1699,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1651,9 +1784,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9,
+        86,
+        1,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -1735,9 +1876,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2005,9 +2148,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2085,9 +2230,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        4,
+        7,
+        10,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2165,9 +2318,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2249,9 +2407,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2330,9 +2490,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2426,7 +2592,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        10
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -2518,9 +2688,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2602,9 +2778,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2686,9 +2866,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        7,
+        9,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2776,9 +2962,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2868,9 +3056,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -2950,9 +3142,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3031,9 +3227,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3100,97 +3300,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 54054732,
-      "operatorId": 36475,
-      "travelsName": "Sri Bhavani Tours and Travels",
-      "routeId": 54054732,
-      "serviceId": "5",
-      "serviceName": "7th mile, uppalada - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 19:00:00",
-      "arrivalTime": "2026-12-08 07:30:00",
-      "journeyDurationMin": 750,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Bharat Nagar",
-      "droppingPointId": 79228,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        5000
-      ],
-      "minFare": 5000,
-      "maxFare": 5000,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 30,
-      "totalSeats": 41,
-      "availableWindowSeats": 17,
-      "availableSingleSeats": 8,
-      "availableAisleSeats": 10,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 18,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.28530676188653137,
-      "perzScore": 0.28530676188653137,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        999901,
-        86,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_8544942a",
-          "description": "Get 5 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 250,
-          "maxDiscount": 5,
-          "dealType": "REDDEAL"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 29141806,
-        "dpId": 29141658
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 59251610,
       "operatorId": 25166,
       "travelsName": "Mahi Trans Solutions",
@@ -3204,7 +3313,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -3254,6 +3368,7 @@
       "campaignType": [
         999901,
         4,
+        7,
         15
       ],
       "programList": null,
@@ -3379,6 +3494,97 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 54054732,
+      "operatorId": 36475,
+      "travelsName": "Sri Bhavani Tours and Travels",
+      "routeId": 54054732,
+      "serviceId": "5",
+      "serviceName": "7th mile, uppalada - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
+      "busType": "A/C Seater / Sleeper (2+1)",
+      "busTypeId": 4,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:00:00",
+      "arrivalTime": "2026-12-08 07:30:00",
+      "journeyDurationMin": 750,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Bharat Nagar",
+      "droppingPointId": 79228,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        5000
+      ],
+      "minFare": 5000,
+      "maxFare": 5000,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 30,
+      "totalSeats": 41,
+      "availableWindowSeats": 17,
+      "availableSingleSeats": 8,
+      "availableAisleSeats": 10,
+      "availableUpperSeats": 12,
+      "availableLowerSeats": 18,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.3,
+      "numberOfReviews": "0",
+      "busScore": 0.28530676188653137,
+      "perzScore": 0.28530676188653137,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        999901,
+        86,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLC_8544942a",
+          "description": "Get 5 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 250,
+          "maxDiscount": 5,
+          "dealType": "REDDEAL"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 29141806,
+        "dpId": 29141658
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 26584474,
       "operatorId": 27540,
       "travelsName": "PCR Travels",
@@ -3392,9 +3598,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3483,7 +3692,10 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -3564,9 +3776,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3656,9 +3878,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        6,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3749,9 +3982,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -3924,9 +4161,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4017,9 +4256,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4110,9 +4359,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4177,89 +4436,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 33560338,
-      "operatorId": 31549,
-      "travelsName": "KTR TRAVELS",
-      "routeId": 33560338,
-      "serviceId": "1",
-      "serviceName": "Pathapatnam - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 19:25:00",
-      "arrivalTime": "2026-12-08 05:00:00",
-      "journeyDurationMin": 575,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        1299,
-        1699,
-        1799,
-        1899
-      ],
-      "minFare": 1299,
-      "maxFare": 1899,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 16,
-      "totalSeats": 41,
-      "availableWindowSeats": 8,
-      "availableSingleSeats": 4,
-      "availableAisleSeats": 5,
-      "availableUpperSeats": 6,
-      "availableLowerSeats": 10,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.8,
-      "numberOfReviews": "0",
-      "busScore": 0.616262784879448,
-      "perzScore": 0.616262784879448,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 25471457,
-        "dpId": 25471484
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 35195266,
       "operatorId": 31549,
       "travelsName": "KTR TRAVELS",
@@ -4273,9 +4449,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4343,6 +4521,91 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 33560338,
+      "operatorId": 31549,
+      "travelsName": "KTR TRAVELS",
+      "routeId": 33560338,
+      "serviceId": "1",
+      "serviceName": "Pathapatnam - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/31549.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:25:00",
+      "arrivalTime": "2026-12-08 05:00:00",
+      "journeyDurationMin": 575,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        1299,
+        1699,
+        1799,
+        1899
+      ],
+      "minFare": 1299,
+      "maxFare": 1899,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 16,
+      "totalSeats": 41,
+      "availableWindowSeats": 8,
+      "availableSingleSeats": 4,
+      "availableAisleSeats": 5,
+      "availableUpperSeats": 6,
+      "availableLowerSeats": 10,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.8,
+      "numberOfReviews": "0",
+      "busScore": 0.616262784879448,
+      "perzScore": 0.616262784879448,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86
+      ],
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 25471457,
+        "dpId": 25471484
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 26371954,
       "operatorId": 22309,
       "travelsName": "Sai Ganesh Travels",
@@ -4356,9 +4619,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4448,7 +4718,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        10,
+        26,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -4527,9 +4806,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4607,9 +4888,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4687,9 +4971,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        26,
+        4,
+        5,
+        7,
+        9,
+        86,
+        1,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4767,9 +5060,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -4850,7 +5153,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        26,
+        35,
+        4,
+        5,
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -4937,9 +5247,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5020,9 +5333,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5103,9 +5418,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        1,
+        10,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5267,9 +5588,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        6,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5347,7 +5679,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        7,
+        9,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -5434,9 +5771,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5526,9 +5866,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5614,9 +5964,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        9,
+        26,
+        86,
+        10,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5693,9 +6051,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5778,9 +6143,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        5,
+        9,
+        27,
+        47,
+        62,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -5872,7 +6246,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -5924,6 +6303,7 @@
         4,
         37,
         86,
+        7,
         15
       ],
       "programList": null,
@@ -5971,7 +6351,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        9,
+        26,
+        86,
+        10
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -6049,9 +6436,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6216,9 +6609,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6311,9 +6715,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6391,9 +6802,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6479,9 +6898,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6651,9 +7080,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        5,
+        10,
+        86,
+        4,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6735,9 +7171,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -6828,7 +7274,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        7,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -6909,9 +7360,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7007,7 +7464,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        7,
+        9,
+        10,
+        86,
+        5,
+        26
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -7094,9 +7559,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7178,9 +7653,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        4,
+        7,
+        9,
+        10,
+        26,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7258,9 +7742,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        26,
+        35,
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7345,9 +7837,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7441,9 +7939,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        7,
+        91,
+        9,
+        5,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7527,9 +8032,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7625,9 +8140,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7716,7 +8242,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        9,
+        86,
+        10,
+        4
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -7809,9 +8342,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7898,9 +8439,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -7988,9 +8538,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        5,
+        9,
+        27,
+        47,
+        62,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8087,9 +8646,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8272,9 +8838,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        24,
+        26,
+        4,
+        5,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8353,7 +8928,9 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -8431,9 +9008,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        26,
+        35,
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8529,7 +9114,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        5,
+        7,
+        10,
+        9,
+        26,
+        86
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -8610,9 +9202,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8693,9 +9287,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        35,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8775,7 +9379,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        35,
+        5,
+        7,
+        86,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -8863,9 +9476,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -8946,9 +9567,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9026,9 +9653,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        10,
+        24,
+        27,
+        48,
+        59,
+        62,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9114,9 +9752,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9201,9 +9847,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9284,9 +9932,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9366,9 +10017,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9456,9 +10118,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9543,9 +10209,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9630,9 +10298,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9655,14 +10332,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 28,
       "fareList": [
+        1619,
         1669,
-        1719,
-        1789,
-        1889,
-        2009
+        1739,
+        1839,
+        1959
       ],
-      "minFare": 1669,
-      "maxFare": 2009,
+      "minFare": 1619,
+      "maxFare": 1959,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 37,
@@ -9718,9 +10395,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9806,7 +10493,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91
+      ],
       "isPartialCancellationAllowed": null,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -9886,9 +10579,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -9912,7 +10613,8 @@
         864,
         961,
         1009,
-        1697,
+        1442,
+        1442,
         1781,
         1797,
         1997,
@@ -9925,7 +10627,7 @@
       "fareDetailsBySeatType": {},
       "availableSeats": 42,
       "totalSeats": 46,
-      "availableWindowSeats": 25,
+      "availableWindowSeats": 24,
       "availableSingleSeats": 10,
       "availableAisleSeats": 16,
       "availableUpperSeats": 15,
@@ -9973,7 +10675,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        10,
+        26,
+        35,
+        4,
+        5,
+        6,
+        7,
+        86,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -10063,9 +10776,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10150,9 +10867,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10248,9 +10967,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10331,9 +11057,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        5,
+        9,
+        27,
+        47,
+        62,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10426,7 +11161,13 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        86,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -10519,7 +11260,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        63,
+        4,
+        5,
+        10,
+        62,
+        47,
+        9
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -10616,9 +11365,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10708,9 +11466,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10791,9 +11559,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        12,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10888,9 +11665,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -10975,9 +11761,15 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11073,9 +11865,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11155,9 +11956,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11242,9 +12052,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11330,9 +12149,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11412,9 +12240,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11496,7 +12329,10 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        7
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -11578,9 +12414,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        1,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11666,9 +12512,15 @@
       "isSleeper": false,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11751,9 +12603,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11844,9 +12704,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11947,9 +12816,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        35,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -11975,11 +12847,11 @@
         2330,
         2400,
         2500,
-        2600,
-        2790
+        2650,
+        2850
       ],
       "minFare": 2330,
-      "maxFare": 2790,
+      "maxFare": 2850,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 38,
@@ -12038,9 +12910,12 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        24,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12119,9 +12994,19 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12202,9 +13087,20 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12289,9 +13185,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12385,7 +13289,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        7,
+        9,
+        10
+      ],
       "isPartialCancellationAllowed": true,
       "isLiveTrackingAvailable": null,
       "isMTicketEnabled": true,
@@ -12543,9 +13451,16 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91,
+        19
+      ],
       "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12634,9 +13549,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12717,9 +13634,14 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        5,
+        7,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12894,9 +13816,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        4,
+        5,
+        7,
+        35,
+        9,
+        26,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -12981,9 +13911,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -13061,9 +13993,11 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -13141,9 +14075,18 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        4,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
@@ -13222,9 +14165,17 @@
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
-      "amenities": [],
+      "amenities": [
+        10,
+        24,
+        4,
+        7,
+        86,
+        9,
+        19
+      ],
       "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
+      "isLiveTrackingAvailable": true,
       "isMTicketEnabled": true,
       "maxSeatsPerTransaction": 6,
       "serviceNotes": {
