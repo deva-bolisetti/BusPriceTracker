@@ -62,6 +62,7 @@ All fare comparison is deterministic Python. There is no AI model in the loop.
 | `seat_type` | `Sleeper`, `Single Sleeper`, `Double Sleeper`, `Seater`, or `Any`. Combine with commas. |
 | `min_drop_amount` | Minimum fare decrease, in rupees, required before you are notified. |
 | `target_fare` | Optional positive whole-rupee budget per seat. After the first baseline, alerts when a tier appears at or below the target or crosses it from above. |
+| `seat_layout_limit` | Maximum redBus seat layouts to fetch per run when the search response lacks tiers. Defaults to 20, with the lowest listed fares checked first. Set to 0 to skip layout requests or up to 150 to increase coverage. |
 | `use_apify_fallback` | Defaults to `false`. Enable to try the paid Apify actor on a redBus failure or when redBus returns buses with no usable seat-tier fares. |
 | `fromCity` / `toCity` | Optional. Pin redBus city IDs to skip the name lookup. |
 
