@@ -51,7 +51,57 @@ jobs:
 
       - name: Verify live seat-tier coverage
         if: ${{ inputs.check_only }}
-        run: python -u src/verify_redbus.py
+        run: |
+          python -u - <<'PY'
+          import copy
+          import sys
+          from collections import Counter
+          from tempfile import TemporaryDirectory
+          from pathlib import Path
+          sys.path.insert(0, 'src')
+          from redbus_client import fetch_buses
+          from tracker_direct import find_fare_drops
+          
+          routes = [('Tuni', 'Hyderabad'), ('Hyderabad', 'Vijayawada'), ('Bangalore', 'Chennai')]
+          expected = {'Any': {'SEATER','SLEEPER','SINGLE_SLEEPER'}, 'Seater': {'SEATER'},
+                      'Sleeper': {'SLEEPER','SINGLE_SLEEPER'}, 'Single Sleeper': {'SINGLE_SLEEPER'},
+                      'Double Sleeper': {'SLEEPER'}}
+          failed = []
+          with TemporaryDirectory() as work:
+              for source, destination in routes:
+                  label = f'{source} -> {destination}'
+                  print(f'ROUTE {label} | 2026-12-07', flush=True)
+                  try:
+                      buses = fetch_buses(source, destination, '2026-12-07', city_cache_file=str(Path(work) / 'cities.json'), seat_layout_limit=12)
+                      counts = Counter(tier for bus in buses for tier in bus['fareDetailsBySeatType'])
+                      print(f'COVERAGE {label}: {len(buses)} buses | {sum(bool(b["fareDetailsBySeatType"]) for b in buses)} priced | {dict(counts)}')
+                      if not counts:
+                          raise AssertionError('No usable seat tiers returned')
+                      for tier in sorted(counts):
+                          matching = [bus for bus in buses if tier in bus['fareDetailsBySeatType']]
+                          bus = min(matching, key=lambda b: b['fareDetailsBySeatType'][tier][0]['originalPrice'])
+                          fare = bus['fareDetailsBySeatType'][tier][0]['originalPrice']
+                          print(f'SAMPLE {label} | {tier} | {bus["travelsName"]} | {bus["departureTime"]} | routeId={bus["routeId"]} | INR {fare}')
+                      baseline = copy.deepcopy(buses)
+                      for bus in baseline:
+                          for entries in bus['fareDetailsBySeatType'].values():
+                              if entries and isinstance(entries[0].get('originalPrice'), (int, float)):
+                                  entries[0]['originalPrice'] += 100
+                      for preference, want in expected.items():
+                          pref = {'seat_type': preference, 'bus_ac_type':'Any', 'min_drop_amount':50}
+                          drops = find_fare_drops(pref, baseline, buses)
+                          found = {drop['seatTier'] for drop in drops}
+                          if found != (want & counts.keys()) or any(drop['drop'] != 100 for drop in drops):
+                              raise AssertionError(f'{preference}: unexpected tiers or deltas: {found}')
+                          if find_fare_drops(pref, buses, buses):
+                              raise AssertionError(f'{preference}: unchanged live data produced an alert')
+                          print(f'FILTER {label} | {preference} | {len(drops)} simulated drops | {",".join(sorted(found)) or "no inventory for this preference"}')
+                  except Exception as error:
+                      failed.append(label)
+                      print(f'FAILED {label}: {type(error).__name__}: {error}')
+          if failed:
+              sys.exit(f'Failed routes: {", ".join(failed)}')
+          PY
 
       - name: Run price tracker
         if: ${{ !inputs.check_only }}
