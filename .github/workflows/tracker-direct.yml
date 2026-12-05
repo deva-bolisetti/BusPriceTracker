@@ -62,17 +62,17 @@ jobs:
           from redbus_client import fetch_buses
           from tracker_direct import find_fare_drops
           
-          routes = [('Tuni', 'Hyderabad'), ('Hyderabad', 'Vijayawada'), ('Bangalore', 'Chennai')]
+          routes = [('Tuni', 'Hyderabad', 335, 124), ('Hyderabad', 'Vijayawada', 124, 134), ('Bengaluru', 'Chennai', 122, 123)]
           expected = {'Any': {'SEATER','SLEEPER','SINGLE_SLEEPER'}, 'Seater': {'SEATER'},
                       'Sleeper': {'SLEEPER','SINGLE_SLEEPER'}, 'Single Sleeper': {'SINGLE_SLEEPER'},
                       'Double Sleeper': {'SLEEPER'}}
           failed = []
           with TemporaryDirectory() as work:
-              for source, destination in routes:
+              for source, destination, from_id, to_id in routes:
                   label = f'{source} -> {destination}'
                   print(f'ROUTE {label} | 2026-12-07', flush=True)
                   try:
-                      buses = fetch_buses(source, destination, '2026-12-07', city_cache_file=str(Path(work) / 'cities.json'), seat_layout_limit=12)
+                      buses = fetch_buses(source, destination, '2026-12-07', from_id, to_id, city_cache_file=str(Path(work) / 'cities.json'), seat_layout_limit=12)
                       counts = Counter(tier for bus in buses for tier in bus['fareDetailsBySeatType'])
                       print(f'COVERAGE {label}: {len(buses)} buses | {sum(bool(b["fareDetailsBySeatType"]) for b in buses)} priced | {dict(counts)}')
                       if not counts:
