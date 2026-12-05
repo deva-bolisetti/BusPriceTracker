@@ -5,6 +5,7 @@ Usage:
     python src/verify_redbus.py 2026-11-25 # override travel date
 """
 
+import json
 import re
 import sys
 from collections import Counter
@@ -69,6 +70,41 @@ def print_raw_fare_schema(inventory):
         print(f"  {path} [{kind}] {count}")
 
 
+
+def print_boost_price_samples(inventory):
+    """Show a bounded sample of the public fare field from each bus type."""
+    samples = Counter()
+    for bus in inventory:
+        boost = bus.get("rdBoostInfo")
+        prices = boost.get("seatPrices") if isinstance(boost, dict) else None
+        if not isinstance(prices, str) or not prices.strip():
+            continue
+        bus_type = (
+            "mixed" if bus.get("isSeater") and bus.get("isSleeper")
+            else "sleeper" if bus.get("isSleeper")
+            else "seater" if bus.get("isSeater")
+            else "other"
+        )
+        if samples[bus_type] >= 2:
+            continue
+        samples[bus_type] += 1
+        route_id = bus.get("routeId")
+        route_id = route_id if type(route_id) is int else "unknown"
+        # Keep the delimiters and short seat labels. Redact unrelated text and identifiers.
+        preview = re.sub(r"[A-Za-z][A-Za-z0-9_]*", lambda m: (
+            m[0] if re.fullmatch(r"(?i:[a-z]{1,4}|(?:single_|double_)?sleeper|seater|semi_sleeper|price|fare|amount|count)", m[0])
+            else "<label>"
+        ), prices[:240])
+        preview = re.sub(r"\d{7,}", "<number>", preview)
+        fare_list = bus.get("fareList")
+        fares = [value for value in fare_list[:8] if type(value) in (int, float)] if isinstance(fare_list, list) else []
+        suffix = " (truncated)" if len(prices) > 240 else ""
+        print(
+            f"rdBoostInfo.seatPrices sample: routeId={route_id}, inventory={bus_type}, "
+            f"fareList={fares}, seatPrices={json.dumps(preview)}{suffix}"
+        )
+
+
 def main() -> int:
     config = load_config()
     date = sys.argv[1] if len(sys.argv) > 1 else config.get("dateOfJourney") or config.get("date")
@@ -98,6 +134,7 @@ def main() -> int:
     if not inventory_has_tier_fares(buses):
         print(f"\nMissing seat-tier fares across all {len(buses)} buses.")
         print_raw_fare_schema(raw_inventory)
+        print_boost_price_samples(raw_inventory)
         return 1
 
     print(f"\n{len(buses)} buses retrieved.\n")
