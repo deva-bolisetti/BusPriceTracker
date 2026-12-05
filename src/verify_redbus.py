@@ -5,8 +5,9 @@ Usage:
     python src/verify_redbus.py 2026-11-25 # override travel date
 """
 
-import json
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 import redbus_client
@@ -30,6 +31,44 @@ def tier_price(tiers, tier):
     return entries
 
 
+def print_raw_fare_schema(inventory):
+    """Report field names and shapes only, without dumping the raw response."""
+    expected = Counter()
+    fields = Counter()
+    fare_field = "fareDetailsBySeatType"
+
+    def inspect(record, prefix="", depth=0):
+        if depth > 3:
+            return
+        items = record.items() if isinstance(record, dict) else ()
+        for key, value in items:
+            if not re.fullmatch(r"[A-Za-z_][A-Za-z_0-9]{0,63}", key):
+                continue
+            path = f"{prefix}.{key}" if prefix else key
+            if re.search(r"fare|price|seat|berth|sleeper", path, re.IGNORECASE):
+                fields[(path, type(value).__name__)] += 1
+            if isinstance(value, dict):
+                inspect(value, path, depth + 1)
+            elif isinstance(value, list) and value and isinstance(value[0], dict):
+                inspect(value[0], f"{path}[]", depth + 1)
+
+    for bus in inventory:
+        if fare_field not in bus:
+            expected["absent"] += 1
+        else:
+            raw = bus[fare_field]
+            shape = "null" if raw is None else type(raw).__name__
+            if isinstance(raw, (dict, list)) and not raw:
+                shape = f"empty {shape}"
+            expected[shape] += 1
+        inspect(bus)
+
+    print(f"Raw {fare_field}: " + ", ".join(f"{shape}={count}" for shape, count in sorted(expected.items())))
+    print("Raw fare/seat field paths (types and occurrences):")
+    for (path, kind), count in fields.most_common(50):
+        print(f"  {path} [{kind}] {count}")
+
+
 def main() -> int:
     config = load_config()
     date = sys.argv[1] if len(sys.argv) > 1 else config.get("dateOfJourney") or config.get("date")
@@ -38,6 +77,7 @@ def main() -> int:
     validate_config(config)
     print(f"Route: {config['source']} -> {config['destination']}  date={date}\n")
 
+    raw_inventory = []
     try:
         buses = redbus_client.fetch_buses(
             source=config["source"],
@@ -45,6 +85,7 @@ def main() -> int:
             date_of_journey=date,
             from_city_id=config.get("fromCity"),
             to_city_id=config.get("toCity"),
+            inspect_raw=raw_inventory.extend,
         )
     except Exception as error:
         print(f"\nFETCH FAILED: {type(error).__name__}: {error}")
@@ -56,6 +97,7 @@ def main() -> int:
 
     if not inventory_has_tier_fares(buses):
         print(f"\nMissing seat-tier fares across all {len(buses)} buses.")
+        print_raw_fare_schema(raw_inventory)
         return 1
 
     print(f"\n{len(buses)} buses retrieved.\n")

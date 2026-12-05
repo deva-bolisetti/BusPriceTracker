@@ -14,7 +14,7 @@ import re
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional
 from urllib.parse import quote
 
 import requests
@@ -497,6 +497,8 @@ def fetch_buses(
     from_city_id: Optional[int] = None,
     to_city_id: Optional[int] = None,
     city_cache_file: str = CITY_CACHE_FILE,
+    *,
+    inspect_raw: Optional[Callable[[List[Dict[str, Any]]], None]] = None,
 ) -> List[Dict[str, Any]]:
     """Fetch and normalise every bus for a route/date. Drop-in for the Apify actor."""
     if not source or not destination:
@@ -518,6 +520,8 @@ def fetch_buses(
           f"{destination} ({to_city_id}) for {doj}")
 
     raw = fetch_raw_inventories(session, from_city_id, to_city_id, doj, source, destination)
+    if inspect_raw is not None:
+        inspect_raw(raw)
     buses = [normalize_bus(item, source, destination) for item in raw]
     buses.sort(key=lambda b: b.get("departureTime") or "")
     print(f"Normalised {len(buses)} buses")
