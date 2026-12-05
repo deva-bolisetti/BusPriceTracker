@@ -2,7 +2,7 @@
 
 Track bus fares for a configurable trip and get a push notification on your phone when a matching fare drops by at least the amount you choose.
 
-Fare data comes straight from redBus's public JSON endpoints — **no API key, no paid service, no scraping proxy**. It runs entirely on GitHub Actions' free tier, so there is nothing to host and nothing to pay for.
+By default, fares come directly from redBus without an API key. A paid Apify actor is an optional fallback when the direct response lacks price data by seat tier.
 
 Trip settings live in `config.json`, so you can change them from the GitHub mobile app without touching Python. That file accepts `//` comments, so the allowed values are documented inline.
 
@@ -22,7 +22,7 @@ GitHub's own `schedule` event is best-effort and drops most runs on public repos
 cron is driven externally instead — see [Scheduling](#scheduling).
 
 - The first run for a trip saves a baseline in `data/history.json`; comparison starts on the run after that.
-- A run with no qualifying drop sends **no notification** — you only get pushed when something actually drops.
+- Alerts fire for qualifying fare drops or when a price newly meets the optional target. Runs without a match send no price alert.
 - Changing the source, destination, travel date or pinned city IDs changes the trip, so the old baseline is not compared against it. A fresh baseline is saved and a low-priority push tells you tracking restarted.
 - Changing `seat_type`, `bus_ac_type` or `min_drop_amount` keeps your baseline intact — those only filter the comparison.
 
@@ -61,13 +61,15 @@ All fare comparison is deterministic Python. There is no AI model in the loop.
 | `bus_ac_type` | `AC`, `Non-AC`, or `Any`. |
 | `seat_type` | `Sleeper`, `Single Sleeper`, `Double Sleeper`, `Seater`, or `Any`. Combine with commas. |
 | `min_drop_amount` | Minimum fare decrease, in rupees, required before you are notified. |
+| `target_fare` | Optional positive whole-rupee budget per seat. After the first baseline, alerts when a tier appears at or below the target or crosses it from above. |
+| `use_apify_fallback` | Defaults to `false`. Enable to try the paid Apify actor on a redBus failure or when redBus returns buses with no usable seat-tier fares. |
 | `fromCity` / `toCity` | Optional. Pin redBus city IDs to skip the name lookup. |
 
 `config.json` is parsed leniently: `//` and `/* */` comments are stripped and trailing
 commas are tolerated, so you can annotate the file freely. It is therefore not strict JSON —
 if another tool reads it directly, strip the comments first.
 
-A `seat_type` typo does not fail loudly: anything unrecognised is treated as `Any`.
+Invalid seat preferences fail before fetching or changing history.
 
 ### Seat types
 
@@ -98,7 +100,7 @@ existing baseline and compares immediately:
 | `source`, `destination`, `date`, `fromCity`, `toCity` | **reset** — a new baseline is saved and a low-priority "Tracker re-baselined" push explains what changed |
 
 A reset never alerts on a drop for the run that resets, because there is nothing to
-compare against yet. Comparison resumes 15 minutes later.
+compare against yet. Comparison resumes on the next successful run for that provider.
 
 Commit the file when you change it; the next run picks it up. You can also trigger a run manually from the Actions tab.
 
@@ -106,7 +108,7 @@ Commit the file when you change it; the next run picks it up. You can also trigg
 
 1. Install the [ntfy app](https://ntfy.sh/) on your phone.
 2. Subscribe to the same topic you put in the `NTFY_TOPIC` secret.
-3. Keep the topic private — anyone who knows a public topic name can publish to it.
+3. For a protected HTTPS topic, put its publish token in the `NTFY_TOKEN` GitHub Actions secret. Subscribe using an account with read access. Anyone who knows an unprotected public topic can publish or read its messages.
 
 A sample alert:
 
@@ -127,7 +129,10 @@ In **Settings → Secrets and variables → Actions**, add:
 
 | Secret | Purpose |
 | --- | --- |
-| `NTFY_TOPIC` | ntfy topic used for phone notifications |
+| `NTFY_TOPIC` | ntfy topic name or full HTTPS topic URL. |
+| `NTFY_TOKEN` | Optional bearer token for a protected ntfy topic. |
+| `APIFY_TOKEN`, `APIFY_ACTOR_ID` | Required only for Apify. |
+| `APIFY_API_URL` | Optional HTTPS API base. Defaults to `https://api.apify.com`. |
 
 Never put credentials in `config.json` or commit them.
 
@@ -147,12 +152,11 @@ and `interval_minutes` (default `15`). It is for covering a gap when the externa
 unavailable, not for routine use — a loop burns roughly 44,400 Actions minutes a month if left
 running, against about 2,880 for a 15-minute dispatch.
 
-`tracker-apify.yml` is deliberately **not** scheduled: it bills per run, and its credentials
-expire. Enable it only if redBus changes its API and you want a working fallback while you fix
-`src/redbus_client.py`.
+Use `tracker-apify.yml` to run the actor manually. For automatic fallback, set `"use_apify_fallback": true` and configure its secrets. Each actor run can incur charges. Changing the fare provider establishes a fresh baseline. If both sources lack usable tier fares, the run reports the gap and preserves history.
 
-Never run two of these at the same time. They all write `data/history.json`, so overlapping runs
-race each other and can push the same drop twice.
+Workflows that write to the same branch run one at a time. A long backup loop occupies the group until it ends. The publisher aborts if the branch moves during a fare check. A later run uses the new branch contents. Trip settings and stored snapshots are visible to anyone with read access to the repository.
+
+Manually dispatch `tracker-direct.yml` with `check_only` enabled to run regression tests plus a live redBus coverage check without publishing an alert or updating remote history.
 
 ## Scheduling
 
@@ -190,6 +194,9 @@ pip install -r requirements.txt
 # See live fares for the configured trip (no key needed)
 python src/verify_redbus.py
 
+# Run the offline regression suite
+python -m unittest discover -s tests -v
+
 # Do a real tracking run (needs an ntfy topic to actually notify)
 NTFY_TOPIC=your-topic python src/tracker_direct.py
 ```
@@ -225,7 +232,7 @@ from any working directory.
 | `config.json` | The trip you are tracking. The only file you normally edit. |
 | `src/redbus_client.py` | Free redBus JSON client; normalises results to the stored schema; loads the JSONC config. |
 | `src/tracker_direct.py` | Runner: fetch → compare → notify. |
-| `src/tracker_apify.py` | Optional Apify-backed runner. Not kept in sync with the direct runner. |
+| `src/tracker_apify.py` | Optional Apify entry point using the same comparison and delivery code. |
 | `src/verify_redbus.py` | Manual inspector for live fares and the endpoint contract. |
 | `data/cities.json` | Cached redBus city IDs, so lookups happen once. |
 | `data/history.json` | The baseline snapshot, committed by the workflow each run. |

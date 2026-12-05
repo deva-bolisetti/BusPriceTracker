@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 import redbus_client
+from tracker_direct import inventory_has_tier_fares, validate_config
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -33,6 +34,8 @@ def main() -> int:
     config = load_config()
     date = sys.argv[1] if len(sys.argv) > 1 else config.get("dateOfJourney") or config.get("date")
 
+    config["dateOfJourney"] = date
+    validate_config(config)
     print(f"Route: {config['source']} -> {config['destination']}  date={date}\n")
 
     try:
@@ -40,6 +43,8 @@ def main() -> int:
             source=config["source"],
             destination=config["destination"],
             date_of_journey=date,
+            from_city_id=config.get("fromCity"),
+            to_city_id=config.get("toCity"),
         )
     except Exception as error:
         print(f"\nFETCH FAILED: {type(error).__name__}: {error}")
@@ -47,6 +52,10 @@ def main() -> int:
 
     if not buses:
         print("\nNo buses returned.")
+        return 1
+
+    if not inventory_has_tier_fares(buses):
+        print(f"\nMissing seat-tier fares across all {len(buses)} buses.")
         return 1
 
     print(f"\n{len(buses)} buses retrieved.\n")

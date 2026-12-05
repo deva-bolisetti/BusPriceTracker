@@ -21,13 +21,9 @@ on:
         default: '15'
         type: string
 
-# Serialises loop runs against each other: only one may run at a time, and a
-# dispatch arriving mid-run waits rather than starting a second loop. Queued runs
-# are kept, not cancelled, so the next one starts as soon as this one finishes.
-# tracker-direct.yml deliberately has no group, so a scheduled direct run still
-# starts immediately; its commit step rebases and retries if it loses the race.
+# Every runner that writes this branch's history shares this group.
 concurrency:
-  group: fare-tracker
+  group: fare-tracker-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
@@ -42,36 +38,37 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          # Full history so `git pull --rebase` never trips over a shallow clone.
-          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: '3.11'
 
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install requests
+          python -m pip install -r requirements.txt
 
       - name: Track fares in a loop
         env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          APIFY_API_URL: ${{ secrets.APIFY_API_URL }}
+          APIFY_ACTOR_ID: ${{ secrets.APIFY_ACTOR_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          GH_HISTORY_TOKEN: ${{ github.token }}
           INPUT_HOURS: ${{ inputs.hours }}
           INPUT_INTERVAL_MINUTES: ${{ inputs.interval_minutes }}
         run: |
-          set +e   # one failed iteration must not kill the whole run
-
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          set -euo pipefail
 
           # Hard bounds, independent of what was typed into the dispatch form.
           # 345 min keeps the final push clear of the 355-minute job timeout.
           MAX_LOOP_SECONDS=20700
-          MIN_LOOP_SECONDS=60
+          MIN_LOOP_SECONDS=900
           MAX_INTERVAL_SECONDS=3600
           MIN_INTERVAL_SECONDS=60
 
@@ -100,68 +97,21 @@ jobs:
           echo "Requested hours='$HOURS' interval_minutes='$INTERVAL_MINUTES'"
           echo "Effective loop window: $(( LOOP_SECONDS / 60 )) min, interval: $(( INTERVAL_SECONDS / 60 )) min"
 
-          # Push explicitly to the dispatched ref instead of relying on upstream
-          # tracking, which is absent when the workflow is dispatched against a tag
-          # or a commit SHA rather than a branch.
-          BRANCH="${GITHUB_REF_NAME}"
-
-          # Commit the freshly written snapshot and get it onto the remote.
-          #
-          # history.json is machine-generated and always conflicts when another run
-          # pushed first, so a plain rebase is not enough: the rebase aborts, leaves
-          # HEAD unchanged, and the following push reports "Everything up-to-date",
-          # silently dropping this iteration's snapshot. Mirror the fallback used by
-          # tracker-direct.yml: replay our snapshot as one commit on the remote tip,
-          # so the newest fetch wins.
-          commit_and_push() {
-            git add data/history.json || echo "::warning::could not stage history"
-            git add data/cities.json || true
-            if git diff --staged --quiet; then
-              echo "No fare-history changes this iteration."
-              return 0
-            fi
-
-            git commit -m "Update fare history [skip ci]" || return 1
-
-            if git pull --rebase --autostash origin "$BRANCH" \
-              && git push origin "HEAD:$BRANCH"; then
-              echo "Fare history pushed."
-              return 0
-            fi
-
-            # Conflict on history.json leaves a rebase in progress; clear it so the
-            # next step starts from a known state.
-            git rebase --abort >/dev/null 2>&1 || true
-
-            if git fetch origin "$BRANCH" \
-              && git reset --soft "origin/$BRANCH" \
-              && git commit -m "Update fare history [skip ci]" \
-              && git push origin "HEAD:$BRANCH"; then
-              echo "Fare history pushed (after replay onto remote tip)."
-              return 0
-            fi
-
-            git rebase --abort >/dev/null 2>&1 || true
-            echo "::warning::could not push this iteration; next iteration retries"
-            return 1
-          }
-
           deadline=$(( $(date +%s) + LOOP_SECONDS ))
           iteration=0
+          successes=0
 
           while [ "$(date +%s)" -lt "$deadline" ]; do
             iteration=$(( iteration + 1 ))
             echo "::group::Iteration $iteration at $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
 
-            # Clear any rebase left behind by a previous iteration so this one starts
-            # from a known state, and re-attach HEAD if it was left detached.
-            git rebase --abort >/dev/null 2>&1 || true
-            git checkout -q "$BRANCH" 2>/dev/null || true
-
-            python -u src/tracker_direct.py \
-              || echo "::warning::tracker exited non-zero; keeping the loop alive"
-
-            commit_and_push || true
+            python .github/scripts/publish_history.py --sync
+            if env -u GH_HISTORY_TOKEN python -u src/tracker_direct.py; then
+              python .github/scripts/publish_history.py
+              successes=$((successes + 1))
+            else
+              echo "::warning::tracker failed this iteration"
+            fi
 
             echo "::endgroup::"
 
@@ -175,4 +125,5 @@ jobs:
             sleep "$sleep_for"
           done
 
-          echo "Loop finished after $iteration iteration(s)."
+          echo "Loop finished with $successes successful iteration(s) out of $iteration."
+          [ "$successes" -gt 0 ]

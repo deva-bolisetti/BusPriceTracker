@@ -320,12 +320,24 @@ def fetch_raw_inventories(
             json=EMPTY_FILTER_BODY,
             headers=headers,
         )
-        payload = response.json()
-        data = payload.get("data") or {}
-        inventories = data.get("inventories") or []
+        try:
+            payload = response.json()
+        except ValueError:
+            raise RedbusError("redBus returned a non-JSON inventory response.") from None
+        data = payload.get("data") if isinstance(payload, dict) else None
+        if not isinstance(data, dict):
+            raise RedbusError("redBus returned a response missing inventory data.")
+        metadata = data.get("metaData") or {}
+        if not isinstance(metadata, dict):
+            raise RedbusError("redBus returned invalid inventory metadata.")
+        inventories = data.get("inventories")
+        if inventories is None and metadata.get("totalCount") in (0, "0"):
+            inventories = []
+        if not isinstance(inventories, list) or any(not isinstance(bus, dict) for bus in inventories):
+            raise RedbusError("redBus returned a response missing inventory entries.")
 
         if total is None:
-            total = (data.get("metaData") or {}).get("totalCount")
+            total = metadata.get("totalCount")
             print(f"  redBus reports totalCount={total}")
 
         new_items = 0
