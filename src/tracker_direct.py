@@ -51,6 +51,7 @@ def fetch_latest_buses(config):
         date_of_journey=journey_date,
         from_city_id=config.get("fromCity"),
         to_city_id=config.get("toCity"),
+        seat_layout_limit=config.get("seat_layout_limit", redbus_client.DEFAULT_LAYOUT_LIMIT),
         city_cache_file=str(REPO_ROOT / "data" / "cities.json"),
     )
 

@@ -121,6 +121,7 @@ def main() -> int:
             date_of_journey=date,
             from_city_id=config.get("fromCity"),
             to_city_id=config.get("toCity"),
+            seat_layout_limit=config.get("seat_layout_limit", redbus_client.DEFAULT_LAYOUT_LIMIT),
             inspect_raw=raw_inventory.extend,
         )
     except Exception as error:

@@ -9,6 +9,7 @@ existing history.json baseline keeps matching and no re-baseline is needed.
 """
 
 import json
+import math
 import os
 import re
 import time
@@ -23,6 +24,8 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 REDBUS_BASE = "https://www.redbus.in"
 SEARCH_PATH = "/rpw/api/searchResults"
+SEAT_LAYOUT_PATH = "/rpw/api/connectingSeatLayout"
+DEFAULT_LAYOUT_LIMIT = 20
 SOLAR_PATH = "/Home/SolarSearch"
 
 USER_AGENT = (
@@ -490,6 +493,100 @@ def normalize_bus(raw: Dict[str, Any], source: str, destination: str) -> Dict[st
     }
 
 
+class SeatLayoutBlocked(RedbusError):
+    """The provider has refused additional layout reads."""
+
+
+def fetch_layout_fares(session, bus, from_id, to_id, journey_date):
+    """Read each available seat's type and displayed base fare from its layout."""
+    route_id = bus["routeId"]
+    body = {
+        "isCached": False, "bT": 1, "isRedDealApplicable": False, "isExactMatch": False,
+        "isReturn": False, "isRO": 0, "legs": [{
+            "leg": 1, "doj": journey_date, "fromCity": from_id, "toCity": to_id,
+            "opId": bus["operatorId"], "routeId": route_id, "specialQuota": "NORMAL",
+            "bpId": 0, "dpId": 0, "oBoId": 0, "oRouteId": 0,
+            "catCard": False, "isMerge": False, "isShortRoute": False,
+            "isSingleLady": False, "isbd": False,
+        }],
+    }
+    try:
+        response = session.post(
+            f"{REDBUS_BASE}{SEAT_LAYOUT_PATH}", json=body,
+            headers={"Origin": REDBUS_BASE}, timeout=8, allow_redirects=False,
+        )
+        if response.status_code in {401, 403, 429}:
+            raise SeatLayoutBlocked(f"redBus seat-layout requests returned HTTP {response.status_code}.")
+        if response.status_code != 200:
+            raise RedbusError(f"Seat layout for route {route_id} returned HTTP {response.status_code}.")
+        payload = response.json()
+    except (requests.RequestException, ValueError) as error:
+        raise RedbusError(f"Seat layout for route {route_id} failed ({type(error).__name__}).") from None
+
+    services = payload.get("services") if isinstance(payload, dict) else None
+    if not isinstance(services, list) and isinstance(payload, dict) and isinstance(payload.get("data"), dict):
+        services = payload["data"].get("services")
+    if not isinstance(services, list):
+        raise RedbusError(f"Seat layout did not contain services for route {route_id}.")
+    matching = [service for service in services if isinstance(service, dict)
+                and str(service.get("RouteId")) == str(route_id)]
+    if len(matching) != 1 or not isinstance(matching[0].get("seatlist"), list):
+        raise RedbusError(f"Seat layout did not contain one matching service for route {route_id}.")
+
+    fares_by_tier = {}
+    for seat in matching[0]["seatlist"]:
+        if not isinstance(seat, dict) or seat.get("IsAvailable") is not True:
+            continue
+        fare = seat.get("fares")
+        if not isinstance(fare, dict):
+            continue
+        tier = fare.get("seatType")
+        if tier == "SLEEPER":
+            is_double = seat.get("IsDoubleBirth")
+            if type(is_double) is not bool:
+                continue
+            tier = "SLEEPER" if is_double else "SINGLE_SLEEPER"
+        elif tier != "SEATER":
+            continue
+        price = seat.get("OP", fare.get("basicFare"))
+        if type(price) in (int, float) and math.isfinite(price) and price > 0:
+            fares_by_tier.setdefault(tier, []).append(price)
+    return {tier: [{"originalPrice": min(prices), "count": len(prices)}]
+            for tier, prices in fares_by_tier.items()}
+
+
+def fill_missing_tier_fares(session, buses, from_id, to_id, journey_date, limit):
+    if type(limit) is not int or not 0 <= limit <= 150:
+        raise ValueError("seat_layout_limit must be an integer from 0 to 150.")
+    candidates = sorted(
+        (bus for bus in buses if not bus["fareDetailsBySeatType"]
+         and bus["isSeatLayoutAvailable"] is not False and bus["availableSeats"] != 0
+         and bus["routeId"] is not None and bus["operatorId"] is not None),
+        key=lambda bus: (bus["minFare"] is None, bus["minFare"] or 0, bus["departureTime"] or ""),
+    )
+    attempted = priced = failed = 0
+    for bus in candidates[:limit]:
+        attempted += 1
+        try:
+            fares = fetch_layout_fares(session, bus, from_id, to_id, journey_date)
+        except SeatLayoutBlocked:
+            raise
+        except RedbusError as error:
+            failed += 1
+            print(f"  {error}")
+            if failed == 3:
+                break
+            continue
+        bus["fareDetailsBySeatType"] = fares
+        if fares:
+            priced += 1
+    if candidates:
+        print(f"Seat layouts: {priced} with tier fares, {attempted} checked, "
+              f"{len(candidates)} eligible without search tier data.")
+    if failed and not priced and attempted == failed and not any(bus["fareDetailsBySeatType"] for bus in buses):
+        raise RedbusError("Seat-layout requests failed. No tier fares were recovered.")
+
+
 def fetch_buses(
     source: str,
     destination: str,
@@ -499,6 +596,7 @@ def fetch_buses(
     city_cache_file: str = CITY_CACHE_FILE,
     *,
     inspect_raw: Optional[Callable[[List[Dict[str, Any]]], None]] = None,
+    seat_layout_limit: int = DEFAULT_LAYOUT_LIMIT,
 ) -> List[Dict[str, Any]]:
     """Fetch and normalise every bus for a route/date. Drop-in for the Apify actor."""
     if not source or not destination:
@@ -523,6 +621,8 @@ def fetch_buses(
     if inspect_raw is not None:
         inspect_raw(raw)
     buses = [normalize_bus(item, source, destination) for item in raw]
+    journey_iso = datetime.strptime(doj, "%d-%b-%Y").date().isoformat()
+    fill_missing_tier_fares(session, buses, from_city_id, to_city_id, journey_iso, seat_layout_limit)
     buses.sort(key=lambda b: b.get("departureTime") or "")
     print(f"Normalised {len(buses)} buses")
     return buses
