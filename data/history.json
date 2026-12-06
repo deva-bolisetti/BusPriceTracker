@@ -5340,85 +5340,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 37340414,
-      "operatorId": 32245,
-      "travelsName": "TGSRTC",
-      "routeId": 37340414,
-      "serviceId": "9699",
-      "serviceName": "TGSRTC",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32245.png",
-      "busType": "Lahari A/C sleeper",
-      "busTypeId": 1766,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 20:50:00",
-      "arrivalTime": "2026-12-08 07:10:00",
-      "journeyDurationMin": 620,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 18:00:00",
-      "boardingPoint": "TUNI BS",
-      "boardingPointId": null,
-      "droppingPoint": "Hayathnagar",
-      "droppingPointId": 83646,
-      "boardingPointCount": 1,
-      "droppingPointCount": 12,
-      "fareList": [
-        1434
-      ],
-      "minFare": 1434,
-      "maxFare": 1434,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 23,
-      "totalSeats": 30,
-      "availableWindowSeats": 14,
-      "availableSingleSeats": 9,
-      "availableAisleSeats": 7,
-      "availableUpperSeats": 15,
-      "availableLowerSeats": 8,
-      "isSeatLayoutAvailable": true,
-      "rating": 2.1,
-      "numberOfReviews": "8",
-      "busScore": 0.703871404216689,
-      "perzScore": 0.703871404216689,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "TUNI BS",
-        "destinationDp": "Ramachandra Puram",
-        "bpId": 26382910,
-        "dpId": 26239359
-      },
-      "boReqParams": [
-        {
-          "serviceStartTime": "2026-12-07 18:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 17097800,
       "operatorId": 20437,
       "travelsName": "IntrCity SmartBus",
@@ -6073,9 +5994,9 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
-        1063,
-        1063,
-        1241,
+        1039,
+        1039,
+        1212,
         1558,
         1558,
         1835,
@@ -6084,13 +6005,13 @@
         2140,
         2242
       ],
-      "minFare": 1063,
+      "minFare": 1039,
       "maxFare": 2242,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
-            "originalPrice": 1063,
+            "originalPrice": 1039,
             "count": 10
           }
         ]
@@ -6922,20 +6843,19 @@
       "droppingPointCount": 25,
       "fareList": [
         1699,
-        1899,
         1999
       ],
       "minFare": 1699,
       "maxFare": 1999,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 25,
+      "availableSeats": 15,
       "totalSeats": 47,
-      "availableWindowSeats": 11,
-      "availableSingleSeats": 2,
-      "availableAisleSeats": 11,
-      "availableUpperSeats": 5,
-      "availableLowerSeats": 20,
+      "availableWindowSeats": 3,
+      "availableSingleSeats": null,
+      "availableAisleSeats": 9,
+      "availableUpperSeats": 1,
+      "availableLowerSeats": 14,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
       "numberOfReviews": "30",
@@ -7288,25 +7208,25 @@
       "boardingPointCount": 1,
       "droppingPointCount": 50,
       "fareList": [
-        1015,
-        1128,
-        1184,
+        990,
+        1101,
+        1156,
         1520,
         1520,
         1520,
-        1820,
+        1777,
         1878,
-        1927,
-        2142,
-        2356
+        1881,
+        2091,
+        2300
       ],
-      "minFare": 1015,
-      "maxFare": 2356,
+      "minFare": 990,
+      "maxFare": 2300,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
-            "originalPrice": 1015,
+            "originalPrice": 990,
             "count": 13
           }
         ]
