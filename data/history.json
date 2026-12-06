@@ -925,6 +925,96 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 60104619,
+      "operatorId": 35335,
+      "travelsName": "Ayodhya Travels Pvt Ltd",
+      "routeId": 60104619,
+      "serviceId": "91",
+      "serviceName": "Srikakulam to Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/35335.png",
+      "busType": "Volvo Multi-Axle A/C Semi Sleeper (2+2)",
+      "busTypeId": 70,
+      "isAc": true,
+      "isSleeper": false,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2026-12-07 01:50:00",
+      "arrivalTime": "2026-12-07 09:05:00",
+      "journeyDurationMin": 435,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 01:50:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Choutuppal",
+      "droppingPointId": 95358,
+      "boardingPointCount": 1,
+      "droppingPointCount": 14,
+      "fareList": [
+        1999
+      ],
+      "minFare": 1999,
+      "maxFare": 1999,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 5,
+      "totalSeats": 49,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": 5,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.3,
+      "numberOfReviews": "0",
+      "busScore": 0.8402738258389968,
+      "perzScore": 0.8402738258389968,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 27867560,
+        "dpId": 27865476
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 01:50:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 55253194,
       "operatorId": 36562,
       "travelsName": "Greenline",
@@ -1368,19 +1458,29 @@
       "boardingPointCount": 3,
       "droppingPointCount": 30,
       "fareList": [
-        3000
+        999,
+        1222,
+        1333,
+        1444
       ],
-      "minFare": 3000,
-      "maxFare": 3000,
+      "minFare": 999,
+      "maxFare": 1444,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 5,
+      "fareDetailsBySeatType": {
+        "SEATER": [
+          {
+            "originalPrice": 999,
+            "count": 15
+          }
+        ]
+      },
+      "availableSeats": 30,
       "totalSeats": 41,
-      "availableWindowSeats": 5,
-      "availableSingleSeats": 5,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": 5,
+      "availableWindowSeats": 16,
+      "availableSingleSeats": 7,
+      "availableAisleSeats": 10,
+      "availableUpperSeats": 11,
+      "availableLowerSeats": 19,
       "isSeatLayoutAvailable": true,
       "rating": 4.3,
       "numberOfReviews": "0",
@@ -2001,28 +2101,27 @@
       "fareList": [
         888,
         999,
-        1111,
         1222,
-        1444
+        1333
       ],
       "minFare": 888,
-      "maxFare": 1444,
+      "maxFare": 1333,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
             "originalPrice": 888,
-            "count": 18
+            "count": 11
           }
         ]
       },
-      "availableSeats": 29,
+      "availableSeats": 20,
       "totalSeats": 46,
-      "availableWindowSeats": 17,
-      "availableSingleSeats": 9,
-      "availableAisleSeats": 8,
-      "availableUpperSeats": 11,
-      "availableLowerSeats": 18,
+      "availableWindowSeats": 10,
+      "availableSingleSeats": 3,
+      "availableAisleSeats": 7,
+      "availableUpperSeats": 9,
+      "availableLowerSeats": 11,
       "isSeatLayoutAvailable": true,
       "rating": 4.3,
       "numberOfReviews": "115",
@@ -3162,100 +3261,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 57569643,
-      "operatorId": 36475,
-      "travelsName": "Sri Bhavani Tours and Travels",
-      "routeId": 57569643,
-      "serviceId": "11",
-      "serviceName": "Rayagada - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 19:00:00",
-      "arrivalTime": "2026-12-08 07:30:00",
-      "journeyDurationMin": 750,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Bharat Nagar",
-      "droppingPointId": 79228,
-      "boardingPointCount": 1,
-      "droppingPointCount": 20,
-      "fareList": [
-        1210,
-        1367,
-        1789,
-        1894,
-        1999
-      ],
-      "minFare": 1210,
-      "maxFare": 1999,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 29,
-      "totalSeats": 41,
-      "availableWindowSeats": 16,
-      "availableSingleSeats": 8,
-      "availableAisleSeats": 10,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 17,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.2837109987244912,
-      "perzScore": 0.2837109987244912,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        999901,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_8544942a",
-          "description": "Get 6 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 60,
-          "maxDiscount": 5.02,
-          "dealType": "REDDEAL"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 29141806,
-        "dpId": 29141658
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 54054732,
       "operatorId": 36475,
       "travelsName": "Sri Bhavani Tours and Travels",
@@ -3327,6 +3332,100 @@
           "description": "Get 6 % Extra OFF",
           "type": "PERCENT",
           "discount": 66,
+          "maxDiscount": 5.02,
+          "dealType": "REDDEAL"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 29141806,
+        "dpId": 29141658
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 19:00:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 57569643,
+      "operatorId": 36475,
+      "travelsName": "Sri Bhavani Tours and Travels",
+      "routeId": 57569643,
+      "serviceId": "11",
+      "serviceName": "Rayagada - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/36475.png",
+      "busType": "Non A/C Seater / Sleeper (2+1)",
+      "busTypeId": 94,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 19:00:00",
+      "arrivalTime": "2026-12-08 07:30:00",
+      "journeyDurationMin": 750,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 19:00:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Bharat Nagar",
+      "droppingPointId": 79228,
+      "boardingPointCount": 1,
+      "droppingPointCount": 20,
+      "fareList": [
+        1210,
+        1367,
+        1789,
+        1894,
+        1999
+      ],
+      "minFare": 1210,
+      "maxFare": 1999,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 29,
+      "totalSeats": 41,
+      "availableWindowSeats": 16,
+      "availableSingleSeats": 8,
+      "availableAisleSeats": 10,
+      "availableUpperSeats": 12,
+      "availableLowerSeats": 17,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.3,
+      "numberOfReviews": "0",
+      "busScore": 0.2837109987244912,
+      "perzScore": 0.2837109987244912,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        999901,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLC_8544942a",
+          "description": "Get 6 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 60,
           "maxDiscount": 5.02,
           "dealType": "REDDEAL"
         }
@@ -4541,7 +4640,7 @@
       "availableLowerSeats": 28,
       "isSeatLayoutAvailable": true,
       "rating": 5,
-      "numberOfReviews": "14",
+      "numberOfReviews": "16",
       "busScore": 1.059445268531529,
       "perzScore": 1.059445268531529,
       "isRescheduled": true,
@@ -4954,9 +5053,11 @@
       "boardingPointCount": 1,
       "droppingPointCount": 25,
       "fareList": [
+        1799,
+        1859,
         1999
       ],
-      "minFare": 1999,
+      "minFare": 1799,
       "maxFare": 1999,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
@@ -7539,9 +7640,9 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
-        900,
-        900,
-        1051,
+        878,
+        878,
+        1024,
         1487,
         1487,
         1654,
@@ -7551,24 +7652,36 @@
         2044,
         2141
       ],
-      "minFare": 900,
+      "minFare": 878,
       "maxFare": 2141,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
+        "SINGLE_SLEEPER": [
+          {
+            "originalPrice": 1654,
+            "count": 10
+          }
+        ],
         "SEATER": [
           {
-            "originalPrice": 900,
-            "count": 19
+            "originalPrice": 878,
+            "count": 20
+          }
+        ],
+        "SLEEPER": [
+          {
+            "originalPrice": 1487,
+            "count": 9
           }
         ]
       },
-      "availableSeats": 39,
+      "availableSeats": 40,
       "totalSeats": 46,
-      "availableWindowSeats": 23,
+      "availableWindowSeats": 24,
       "availableSingleSeats": 10,
       "availableAisleSeats": 14,
       "availableUpperSeats": 15,
-      "availableLowerSeats": 24,
+      "availableLowerSeats": 25,
       "isSeatLayoutAvailable": true,
       "rating": 4.9,
       "numberOfReviews": "329",
@@ -8102,16 +8215,16 @@
       "droppingPointCount": 30,
       "fareList": [
         800,
-        856,
-        901,
+        857,
+        903,
         1200,
-        1579,
-        1717,
-        1785,
-        1923
+        1583,
+        1720,
+        1789,
+        1926
       ],
       "minFare": 800,
-      "maxFare": 1923,
+      "maxFare": 1926,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
@@ -8121,13 +8234,13 @@
           }
         ]
       },
-      "availableSeats": 27,
+      "availableSeats": 28,
       "totalSeats": 48,
       "availableWindowSeats": 15,
       "availableSingleSeats": 8,
-      "availableAisleSeats": 10,
+      "availableAisleSeats": 11,
       "availableUpperSeats": 12,
-      "availableLowerSeats": 15,
+      "availableLowerSeats": 16,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "57",
@@ -8774,20 +8887,32 @@
       "maxFare": 2245,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
+        "SINGLE_SLEEPER": [
+          {
+            "originalPrice": 1734,
+            "count": 8
+          }
+        ],
         "SEATER": [
           {
             "originalPrice": 855,
             "count": 21
           }
+        ],
+        "SLEEPER": [
+          {
+            "originalPrice": 1452,
+            "count": 11
+          }
         ]
       },
-      "availableSeats": 41,
+      "availableSeats": 40,
       "totalSeats": 46,
-      "availableWindowSeats": 24,
+      "availableWindowSeats": 23,
       "availableSingleSeats": 8,
       "availableAisleSeats": 15,
       "availableUpperSeats": 14,
-      "availableLowerSeats": 27,
+      "availableLowerSeats": 26,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "225",
@@ -9515,10 +9640,9 @@
         833,
         926,
         972,
-        1417,
-        1417,
         1668,
         1694,
+        1751,
         1794,
         1994,
         2093,
@@ -9535,13 +9659,13 @@
           }
         ]
       },
-      "availableSeats": 41,
+      "availableSeats": 42,
       "totalSeats": 46,
-      "availableWindowSeats": 23,
+      "availableWindowSeats": 24,
       "availableSingleSeats": 9,
-      "availableAisleSeats": 16,
+      "availableAisleSeats": 17,
       "availableUpperSeats": 14,
-      "availableLowerSeats": 27,
+      "availableLowerSeats": 28,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
       "numberOfReviews": "141",
@@ -9823,14 +9947,7 @@
       "minFare": 1190,
       "maxFare": 1690,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 1190,
-            "count": 21
-          }
-        ]
-      },
+      "fareDetailsBySeatType": {},
       "availableSeats": 28,
       "totalSeats": 46,
       "availableWindowSeats": 17,
@@ -11513,96 +11630,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 60104619,
-      "operatorId": 35335,
-      "travelsName": "Ayodhya Travels Pvt Ltd",
-      "routeId": 60104619,
-      "serviceId": "91",
-      "serviceName": "Srikakulam to Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/35335.png",
-      "busType": "Volvo Multi-Axle A/C Semi Sleeper (2+2)",
-      "busTypeId": 70,
-      "isAc": true,
-      "isSleeper": false,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2026-12-07 23:10:00",
-      "arrivalTime": "2026-12-08 06:25:00",
-      "journeyDurationMin": 435,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 23:10:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Choutuppal",
-      "droppingPointId": 95358,
-      "boardingPointCount": 1,
-      "droppingPointCount": 14,
-      "fareList": [
-        1890
-      ],
-      "minFare": 1890,
-      "maxFare": 1890,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 48,
-      "totalSeats": 49,
-      "availableWindowSeats": 21,
-      "availableSingleSeats": null,
-      "availableAisleSeats": 22,
-      "availableUpperSeats": null,
-      "availableLowerSeats": 48,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.3,
-      "numberOfReviews": "0",
-      "busScore": 0.8402738258389968,
-      "perzScore": 0.8402738258389968,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 27867560,
-        "dpId": 27865476
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 23:10:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 29431792,
       "operatorId": 20437,
       "travelsName": "IntrCity SmartBus",
@@ -11671,7 +11698,7 @@
         "SEATER": [
           {
             "originalPrice": 808,
-            "count": 22
+            "count": 21
           }
         ]
       },
