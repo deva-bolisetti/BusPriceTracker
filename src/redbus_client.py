@@ -498,7 +498,7 @@ class SeatLayoutBlocked(RedbusError):
 
 
 def fetch_layout_fares(session, bus, from_id, to_id, journey_date):
-    """Read each available seat's type and displayed base fare from its layout."""
+    """Return the tier fares and whether the layout confirms every seat is sold out."""
     route_id = bus["routeId"]
     body = {
         "isCached": False, "bT": 1, "isRedDealApplicable": False, "isExactMatch": False,
@@ -533,9 +533,14 @@ def fetch_layout_fares(session, bus, from_id, to_id, journey_date):
     if len(matching) != 1 or not isinstance(matching[0].get("seatlist"), list):
         raise RedbusError(f"Seat layout did not contain one matching service for route {route_id}.")
 
+    seats = matching[0]["seatlist"]
+    sold_out = bool(seats) and all(
+        isinstance(seat, dict) and seat.get("IsAvailable") is False for seat in seats
+    )
     fares_by_tier = {}
-    for seat in matching[0]["seatlist"]:
-        if not isinstance(seat, dict) or seat.get("IsAvailable") is not True:
+    availability_by_tier = {}
+    for seat in seats:
+        if not isinstance(seat, dict):
             continue
         fare = seat.get("fares")
         if not isinstance(fare, dict):
@@ -548,11 +553,20 @@ def fetch_layout_fares(session, bus, from_id, to_id, journey_date):
             tier = "SLEEPER" if is_double else "SINGLE_SLEEPER"
         elif tier != "SEATER":
             continue
+        available = seat.get("IsAvailable")
+        availability_by_tier.setdefault(tier, []).append(available)
+        if available is not True:
+            continue
         price = seat.get("OP", fare.get("basicFare"))
         if type(price) in (int, float) and math.isfinite(price) and price > 0:
             fares_by_tier.setdefault(tier, []).append(price)
-    return {tier: [{"originalPrice": min(prices), "count": len(prices)}]
-            for tier, prices in fares_by_tier.items()}
+
+    fares = {tier: [{"originalPrice": min(prices), "count": len(prices)}]
+             for tier, prices in fares_by_tier.items()}
+    for tier, available in availability_by_tier.items():
+        if all(value is False for value in available):
+            fares[tier] = [{"count": 0}]
+    return fares, sold_out
 
 
 def fill_missing_tier_fares(session, buses, from_id, to_id, journey_date, limit):
@@ -568,7 +582,7 @@ def fill_missing_tier_fares(session, buses, from_id, to_id, journey_date, limit)
     for bus in candidates[:limit]:
         attempted += 1
         try:
-            fares = fetch_layout_fares(session, bus, from_id, to_id, journey_date)
+            fares, sold_out = fetch_layout_fares(session, bus, from_id, to_id, journey_date)
         except SeatLayoutBlocked:
             raise
         except RedbusError as error:
@@ -578,7 +592,8 @@ def fill_missing_tier_fares(session, buses, from_id, to_id, journey_date, limit)
                 break
             continue
         bus["fareDetailsBySeatType"] = fares
-        if fares:
+        bus["seatLayoutSoldOut"] = sold_out
+        if any(entries[0].get("originalPrice") is not None for entries in fares.values()):
             priced += 1
     if candidates:
         print(f"Seat layouts: {priced} with tier fares, {attempted} checked, "
