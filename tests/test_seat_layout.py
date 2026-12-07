@@ -24,7 +24,8 @@ class SeatLayoutTest(unittest.TestCase):
         session = Mock()
         session.post.return_value.status_code = 200
         session.post.return_value.json.return_value = payload
-        tiers = redbus_client.fetch_layout_fares(session, bus, 335, 124, "2026-12-07")
+        tiers, sold_out = redbus_client.fetch_layout_fares(session, bus, 335, 124, "2026-12-07")
+        self.assertFalse(sold_out)
         self.assertEqual(tiers, {
             "SEATER": [{"originalPrice": 1015, "count": 2}],
             "SINGLE_SLEEPER": [{"originalPrice": 1864, "count": 2}],
@@ -69,3 +70,19 @@ class SeatLayoutTest(unittest.TestCase):
         self.assertEqual(by_route[2]["SINGLE_SLEEPER"][0]["originalPrice"], 1300)
         self.assertEqual(by_route[3]["SEATER"][0]["originalPrice"], 600)
         self.assertEqual(session.post.call_count, 1)
+
+    def test_sold_out_layout_has_explicit_zero_counts_but_empty_layout_is_unknown(self):
+        session = Mock()
+        session.post.return_value.status_code = 200
+        bus = {"routeId": 37691223, "operatorId": 20437}
+        for seats, expected in [
+            ([seat("SLEEPER", False, 2413, False)], ({"SINGLE_SLEEPER": [{"count": 0}]}, True)),
+            ([], ({}, False)),
+        ]:
+            session.post.return_value.json.return_value = {
+                "services": [{"RouteId": 37691223, "seatlist": seats}],
+            }
+            self.assertEqual(
+                redbus_client.fetch_layout_fares(session, bus, 335, 124, "2026-12-07"),
+                expected,
+            )

@@ -98,9 +98,14 @@ def _tier_price(tiers, tier_key):
     return None
 
 
+def bus_is_sold_out(bus):
+    seats = bus.get("availableSeats")
+    return bus.get("seatLayoutSoldOut") is True or (type(seats) is int and seats == 0)
+
+
 def inventory_has_tier_fares(buses):
     return any(_tier_price(bus.get("fareDetailsBySeatType"), tier) is not None
-               for bus in buses for tier in ALL_TIER_KEYS)
+               for bus in buses if not bus_is_sold_out(bus) for tier in ALL_TIER_KEYS)
 
 
 def tracking_status(message):
@@ -174,6 +179,8 @@ def find_fare_drops(config, previous_buses, current_buses, coverage=None):
     candidates = []
     available = compared = 0
     for bus in current_buses:
+        if bus_is_sold_out(bus):
+            continue
         if ac_pref == "ac" and not bus.get("isAc"):
             continue
         if ac_pref in ("non-ac", "nonac", "non ac") and bus.get("isAc"):
@@ -398,13 +405,66 @@ def fetch_inventory(config, force_apify):
                 raise
             tracking_status("redBus request failed. Trying the configured Apify fallback.")
         else:
-            if not direct or inventory_has_tier_fares(direct) or not config.get("use_apify_fallback"):
+            if (not direct or inventory_has_tier_fares(direct) or all(map(bus_is_sold_out, direct))
+                    or not config.get("use_apify_fallback")):
                 return direct, "redbus", None
             tracking_status(f"Missing seat-tier fares across {len(direct)} redBus buses. Trying Apify.")
 
     actor_request = apify_client.actor_input(config)
     signature = json.dumps([os.environ.get("APIFY_ACTOR_ID"), actor_request], sort_keys=True)
     return apify_client.fetch(actor_request), "apify", hashlib.sha256(signature.encode()).hexdigest()
+
+
+def write_snapshot(snapshot):
+    HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile("w", encoding="utf-8", dir=HISTORY_FILE.parent, delete=False) as handle:
+        pending = Path(handle.name)
+        try:
+            json.dump(snapshot, handle, indent=2)
+            handle.close()
+            pending.replace(HISTORY_FILE)
+        finally:
+            handle.close()
+            pending.unlink(missing_ok=True)
+
+
+def sold_out_tiers(bus):
+    fares = bus.get("fareDetailsBySeatType")
+    return [tier for tier in ALL_TIER_KEYS if _tier_count(fares, tier) == 0]
+
+
+def latest_availability(signature, provider, buses, status):
+    return {
+        "signature": signature, "provider": provider, "status": status,
+        "buses": [
+            {"service": _bus_key(bus),
+             "availableSeats": 0 if bus_is_sold_out(bus) else bus.get("availableSeats"),
+             "soldOut": bus_is_sold_out(bus), "soldOutTiers": sold_out_tiers(bus)}
+            for bus in buses
+        ],
+    }
+
+
+def preserve_sold_out_fares(previous_buses, current_buses):
+    old_keys = Counter(map(_bus_key, previous_buses))
+    current_keys = Counter(map(_bus_key, current_buses))
+    previous_by_key = {_bus_key(bus): bus for bus in previous_buses}
+    baseline = []
+    for bus in current_buses:
+        key = _bus_key(bus)
+        prior = previous_by_key.get(key) if old_keys[key] == current_keys[key] == 1 else None
+        if prior and bus_is_sold_out(bus):
+            baseline.append(prior)
+        elif prior and (sold_tiers := sold_out_tiers(bus)):
+            fares = dict(bus["fareDetailsBySeatType"])
+            previous_fares = prior.get("fareDetailsBySeatType") or {}
+            for tier in sold_tiers:
+                if _tier_price(previous_fares, tier) is not None:
+                    fares[tier] = previous_fares[tier]
+            baseline.append(dict(bus, fareDetailsBySeatType=fares))
+        else:
+            baseline.append(bus)
+    return baseline
 
 
 def main(force_apify=False):
@@ -426,8 +486,13 @@ def main(force_apify=False):
         tracking_status(f"Fare fetch failed. History preserved. {error}")
         raise
 
-    if not current_buses:
-        tracking_status(f"{provider} returned no buses. History preserved.")
+    if not current_buses or all(map(bus_is_sold_out, current_buses)):
+        sold_out = bool(current_buses)
+        status = "sold_out" if sold_out else "no_services"
+        availability = latest_availability(search_signature, provider, current_buses, status)
+        write_snapshot({**history, "availability": availability})
+        outcome = f"All {len(current_buses)} returned buses are sold out" if sold_out else f"{provider} returned no buses"
+        tracking_status(f"{outcome}. Availability updated. Fare history preserved.")
         return
     if not inventory_has_tier_fares(current_buses):
         message = f"Missing seat-tier fares across {len(current_buses)} buses. History preserved."
@@ -497,18 +562,12 @@ def main(force_apify=False):
         else:
             tracking_status("Establishing a baseline for the next run.")
 
-    HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
-    snapshot = {"signature": search_signature, "provider": provider,
-                "provider_signature": provider_signature, "buses": current_buses}
-    with NamedTemporaryFile("w", encoding="utf-8", dir=HISTORY_FILE.parent, delete=False) as handle:
-        pending = Path(handle.name)
-        try:
-            json.dump(snapshot, handle, indent=2)
-            handle.close()
-            pending.replace(HISTORY_FILE)
-        finally:
-            handle.close()
-            pending.unlink(missing_ok=True)
+    write_snapshot({
+        **history, "signature": search_signature, "provider": provider,
+        "provider_signature": provider_signature,
+        "buses": preserve_sold_out_fares(previous_buses, current_buses),
+        "availability": latest_availability(search_signature, provider, current_buses, "available"),
+    })
 
 
 if __name__ == "__main__":

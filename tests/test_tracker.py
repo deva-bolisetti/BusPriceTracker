@@ -160,3 +160,34 @@ class TrackingTest(unittest.TestCase):
             tracker_direct.send_android_alert(CONFIG, "fare dropped")
         self.assertEqual(post.call_args.kwargs["headers"]["Authorization"], "Bearer example-test-token")
         self.assertFalse(post.call_args.kwargs["allow_redirects"])
+
+    def test_confirmed_sold_out_updates_availability_and_keeps_last_price(self):
+        baseline = [bus({"SEATER": 900})]
+        self.record_history({
+            "signature": tracker_direct.search_signature_for(CONFIG),
+            "buses": baseline,
+        })
+        with patch.object(tracker_direct, "send_android_alert") as send:
+            self.run_direct([dict(bus({}), availableSeats=0)])
+        data = json.loads(self.history.read_text(encoding="utf-8"))
+        self.assertEqual(data["buses"], baseline)
+        self.assertEqual(data["availability"]["status"], "sold_out")
+        self.assertTrue(data["availability"]["buses"][0]["soldOut"])
+        self.assertEqual(data["availability"]["buses"][0]["availableSeats"], 0)
+        send.assert_not_called()
+
+    def test_partial_sellout_preserves_sold_tier_baseline(self):
+        self.record_history({
+            "signature": tracker_direct.search_signature_for(CONFIG),
+            "buses": [bus({"SEATER": 900, "SINGLE_SLEEPER": 1300})],
+        })
+        current = bus({"SEATER": 900})
+        current["fareDetailsBySeatType"]["SINGLE_SLEEPER"] = [{"count": 0}]
+        with patch.object(tracker_direct, "send_android_alert") as send:
+            self.run_direct([current])
+            send.assert_not_called()
+            data = json.loads(self.history.read_text(encoding="utf-8"))
+            self.assertEqual(data["buses"][0]["fareDetailsBySeatType"]["SINGLE_SLEEPER"][0]["originalPrice"], 1300)
+            self.assertEqual(data["availability"]["buses"][0]["soldOutTiers"], ["SINGLE_SLEEPER"])
+            self.run_direct([bus({"SEATER": 900, "SINGLE_SLEEPER": 1150})])
+            self.assertIn("Single Sleeper: Rs.1300 -> Rs.1150", send.call_args.args[1])

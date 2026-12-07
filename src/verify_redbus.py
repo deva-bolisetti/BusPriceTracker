@@ -12,7 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 import redbus_client
-from tracker_direct import inventory_has_tier_fares, validate_config
+from tracker_direct import bus_is_sold_out, inventory_has_tier_fares, validate_config
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -130,7 +130,11 @@ def main() -> int:
 
     if not buses:
         print("\nNo buses returned.")
-        return 1
+        return 0
+
+    if all(map(bus_is_sold_out, buses)):
+        print(f"All {len(buses)} returned buses are sold out.")
+        return 0
 
     if not inventory_has_tier_fares(buses):
         print(f"\nMissing seat-tier fares across all {len(buses)} buses.")
