@@ -4,101 +4,6 @@
   "provider_signature": null,
   "buses": [
     {
-      "id": 32349962,
-      "operatorId": 29757,
-      "travelsName": "GMC Travels",
-      "routeId": 32349962,
-      "serviceId": "6",
-      "serviceName": "VIJAYANAGARAM TO HYDERABAD PREMIUM CLASS  A/C SEAT CUM SLEEP",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/29757.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        24,
-        26,
-        4,
-        5,
-        7,
-        86,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 20:45:00",
-      "arrivalTime": "2026-12-08 06:15:00",
-      "journeyDurationMin": 570,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 20:45:00",
-      "boardingPoint": "Near Thandava Bridge",
-      "boardingPointId": null,
-      "droppingPoint": "Vanasthalipuram",
-      "droppingPointId": 66667,
-      "boardingPointCount": 1,
-      "droppingPointCount": 32,
-      "fareList": [
-        1340
-      ],
-      "minFare": 1340,
-      "maxFare": 1340,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SLEEPER": [
-          {
-            "originalPrice": 1340,
-            "count": 1
-          }
-        ]
-      },
-      "availableSeats": 1,
-      "totalSeats": 49,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": 1,
-      "availableUpperSeats": 1,
-      "availableLowerSeats": null,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.1,
-      "numberOfReviews": "26",
-      "busScore": 1.2015821454501796,
-      "perzScore": 1.2015821454501796,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Near Thandava Bridge",
-        "destinationDp": "Beeramguda",
-        "bpId": 24627489,
-        "dpId": 24628759
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2026-12-07 20:45:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 17097800,
       "operatorId": 20437,
       "travelsName": "IntrCity SmartBus",
@@ -145,19 +50,18 @@
       "droppingPointCount": 31,
       "fareList": [
         1351,
-        1351,
-        1505
+        1351
       ],
       "minFare": 1351,
-      "maxFare": 1505,
+      "maxFare": 1351,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 3,
+      "availableSeats": 2,
       "totalSeats": 36,
-      "availableWindowSeats": 2,
-      "availableSingleSeats": 2,
+      "availableWindowSeats": 1,
+      "availableSingleSeats": 1,
       "availableAisleSeats": 1,
-      "availableUpperSeats": 2,
+      "availableUpperSeats": 1,
       "availableLowerSeats": 1,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
@@ -238,19 +142,18 @@
       "boardingPointCount": 1,
       "droppingPointCount": 22,
       "fareList": [
-        1656,
-        2160
+        1656
       ],
       "minFare": 1656,
-      "maxFare": 2160,
+      "maxFare": 1656,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 2,
+      "availableSeats": 1,
       "totalSeats": 59,
-      "availableWindowSeats": 1,
-      "availableSingleSeats": 1,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
       "availableAisleSeats": 1,
-      "availableUpperSeats": 2,
+      "availableUpperSeats": 1,
       "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 3,
@@ -869,17 +772,17 @@
         "SLEEPER": [
           {
             "originalPrice": 1299,
-            "count": 7
+            "count": 6
           }
         ]
       },
-      "availableSeats": 8,
+      "availableSeats": 7,
       "totalSeats": 43,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 8,
+      "availableLowerSeats": 7,
       "isSeatLayoutAvailable": true,
       "rating": 3.3,
       "numberOfReviews": "0",
@@ -1146,97 +1049,6 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-07 21:40:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 54417817,
-      "operatorId": 19759,
-      "travelsName": "Sri Krishna Travels",
-      "routeId": 54417817,
-      "serviceId": "163",
-      "serviceName": "VISAKHPATNAM TO HYDERABAD (NON STOP)",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/19759.png",
-      "busType": "Volvo 9600 Multi-Axle A/C Sleeper (2+1)",
-      "busTypeId": 1735,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        24,
-        26,
-        4,
-        5,
-        7,
-        86,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 22:00:00",
-      "arrivalTime": "2026-12-08 06:45:00",
-      "journeyDurationMin": 525,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 22:00:00",
-      "boardingPoint": "Tuni By-Pass",
-      "boardingPointId": null,
-      "droppingPoint": "Dilsukhnagar",
-      "droppingPointId": 68274,
-      "boardingPointCount": 1,
-      "droppingPointCount": 13,
-      "fareList": [
-        1550,
-        1890
-      ],
-      "minFare": 1550,
-      "maxFare": 1890,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 3,
-      "totalSeats": 41,
-      "availableWindowSeats": 2,
-      "availableSingleSeats": 1,
-      "availableAisleSeats": 1,
-      "availableUpperSeats": 1,
-      "availableLowerSeats": 2,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.9,
-      "numberOfReviews": "7",
-      "busScore": 0.9687072483292953,
-      "perzScore": 0.9687072483292953,
-      "isRescheduled": null,
-      "rescheduleTime": 8,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni By-Pass",
-        "destinationDp": "Miyapur",
-        "bpId": 21308609,
-        "dpId": 21247982
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:10:0",
-          "serviceStartTime": "",
-          "rescheduleReferenceTime": ""
         }
       ],
       "source": "Tuni",
@@ -1623,27 +1435,27 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 48863910,
-      "operatorId": 19759,
-      "travelsName": "Sri Krishna Travels",
-      "routeId": 48863910,
-      "serviceId": "1052",
-      "serviceName": " SRIKAKULAM TO HYDERABAD (NO DINNER BREAK)",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/19759.png",
-      "busType": "A/C Sleeper (2+1)",
-      "busTypeId": 54,
+      "id": 47592125,
+      "operatorId": 30513,
+      "travelsName": "Pramukh Travels",
+      "routeId": 47592125,
+      "serviceId": "SCH178C484E",
+      "serviceName": "PK-12 B  {No Dinner break",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30513.png",
+      "busType": "Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)",
+      "busTypeId": 1757,
       "isAc": true,
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
       "amenities": [
-        10,
-        24,
         4,
         5,
         7,
-        86,
         9,
+        10,
+        26,
+        86,
         19
       ],
       "isPartialCancellationAllowed": true,
@@ -1655,57 +1467,61 @@
         "CHILD": "1",
         "LUG": "2,1"
       },
-      "inventoryTags": null,
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
       "departureTime": "2026-12-07 23:00:00",
-      "arrivalTime": "2026-12-08 07:30:00",
-      "journeyDurationMin": 510,
+      "arrivalTime": "2026-12-08 07:10:00",
+      "journeyDurationMin": 490,
       "dateOfJourney": "2026-12-07",
       "firstBpTime": "2026-12-07 23:00:00",
-      "boardingPoint": "Tuni",
+      "boardingPoint": "Tuni By Pass",
       "boardingPointId": null,
-      "droppingPoint": "Bharat Nagar",
-      "droppingPointId": 79228,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
       "boardingPointCount": 1,
-      "droppingPointCount": 23,
+      "droppingPointCount": 25,
       "fareList": [
-        1590
+        1551
       ],
-      "minFare": 1590,
-      "maxFare": 1590,
+      "minFare": 1551,
+      "maxFare": 1551,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 1,
-      "totalSeats": 37,
+      "totalSeats": 41,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": 1,
-      "availableUpperSeats": null,
-      "availableLowerSeats": 1,
+      "availableUpperSeats": 1,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
-      "rating": 4.4,
-      "numberOfReviews": "8",
-      "busScore": 1.0269321079650078,
-      "perzScore": 1.0269321079650078,
+      "rating": 4.1,
+      "numberOfReviews": "5",
+      "busScore": 0.9603072600750951,
+      "perzScore": 0.9603072600750951,
       "isRescheduled": null,
-      "rescheduleTime": 8,
-      "campaignType": null,
-      "programList": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        555
+      ],
+      "programList": [
+        3
+      ],
       "offers": [],
       "busImageCount": -1,
-      "rs555": null,
+      "rs555": true,
       "locationSearchParams": {
         "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Bachupally",
-        "bpId": 21265638,
-        "dpId": 22159204
+        "sourceBp": "Tuni By Pass",
+        "destinationDp": "Miyapur",
+        "bpId": 24992779,
+        "dpId": 24992550
       },
       "boReqParams": [
         {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:10:0",
-          "serviceStartTime": "",
-          "rescheduleReferenceTime": ""
+          "reschedulePolicy": "",
+          "serviceStartTime": "2026-12-07 23:00:00"
         }
       ],
       "source": "Tuni",
