@@ -46,28 +46,19 @@
       "boardingPointCount": 2,
       "droppingPointCount": 40,
       "fareList": [
-        999,
-        1220,
-        1440
+        1220
       ],
-      "minFare": 999,
-      "maxFare": 1440,
+      "minFare": 1220,
+      "maxFare": 1220,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 999,
-            "count": 3
-          }
-        ]
-      },
-      "availableSeats": 5,
+      "fareDetailsBySeatType": {},
+      "availableSeats": 1,
       "totalSeats": 44,
-      "availableWindowSeats": 1,
-      "availableSingleSeats": 1,
-      "availableAisleSeats": 3,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
       "availableUpperSeats": 1,
-      "availableLowerSeats": 4,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "131",
@@ -85,10 +76,10 @@
       "offers": [
         {
           "campaignCode": "ALLF_c654630",
-          "description": "Get 11 % Extra OFF",
+          "description": "Get 10 % Extra OFF",
           "type": "PERCENT",
-          "discount": 100,
-          "maxDiscount": 10.01,
+          "discount": 122,
+          "maxDiscount": 10,
           "dealType": "DISCOVERY"
         }
       ],
@@ -471,104 +462,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 30410839,
-      "operatorId": 20218,
-      "travelsName": "zingbus plus (Free Food)",
-      "routeId": 30410839,
-      "serviceId": "662f43a17aec17bd914ad238",
-      "serviceName": "662f43a17aec17bd914ad238",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/20218.png",
-      "busType": "A/C Sleeper (2+1)",
-      "busTypeId": 54,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "PRAVAS_WIN"
-      ],
-      "departureTime": "2026-12-07 19:00:00",
-      "arrivalTime": "2026-12-08 03:45:00",
-      "journeyDurationMin": 525,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 19:00:00",
-      "boardingPoint": "Tuni Bypass",
-      "boardingPointId": null,
-      "droppingPoint": "Choutuppal",
-      "droppingPointId": 95358,
-      "boardingPointCount": 1,
-      "droppingPointCount": 19,
-      "fareList": [
-        1486,
-        1874
-      ],
-      "minFare": 1486,
-      "maxFare": 1874,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 2,
-      "totalSeats": 41,
-      "availableWindowSeats": 2,
-      "availableSingleSeats": 1,
-      "availableAisleSeats": null,
-      "availableUpperSeats": 1,
-      "availableLowerSeats": 1,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.4,
-      "numberOfReviews": "65",
-      "busScore": 1.9109397582990828,
-      "perzScore": 1.9109397582990828,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        999901,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_ab927732",
-          "description": "Get 13 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 186,
-          "maxDiscount": 12.52,
-          "dealType": "REDDEAL"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni Bypass",
-        "destinationDp": "Balanagar",
-        "bpId": 25361640,
-        "dpId": 25154731
-      },
-      "boReqParams": [
-        {
-          "serviceStartTime": "2026-12-07 19:00:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 38805313,
       "operatorId": 10440,
       "travelsName": "DMR Travels",
@@ -609,10 +502,10 @@
       "boardingPointCount": 1,
       "droppingPointCount": 27,
       "fareList": [
-        1330
+        1200
       ],
-      "minFare": 1330,
-      "maxFare": 1330,
+      "minFare": 1200,
+      "maxFare": 1200,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 2,
@@ -695,27 +588,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 35,
       "fareList": [
-        999,
         1299
       ],
-      "minFare": 999,
+      "minFare": 1299,
       "maxFare": 1299,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 999,
-            "count": 2
-          }
-        ]
-      },
-      "availableSeats": 3,
+      "fareDetailsBySeatType": {},
+      "availableSeats": 1,
       "totalSeats": 41,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": 1,
       "availableUpperSeats": 1,
-      "availableLowerSeats": 2,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 4.2,
       "numberOfReviews": "12",
@@ -979,19 +864,18 @@
       "boardingPointCount": 1,
       "droppingPointCount": 29,
       "fareList": [
-        1200,
         1300
       ],
-      "minFare": 1200,
+      "minFare": 1300,
       "maxFare": 1300,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 2,
+      "availableSeats": 1,
       "totalSeats": 49,
-      "availableWindowSeats": 2,
-      "availableSingleSeats": 2,
+      "availableWindowSeats": 1,
+      "availableSingleSeats": 1,
       "availableAisleSeats": null,
-      "availableUpperSeats": 1,
+      "availableUpperSeats": null,
       "availableLowerSeats": 1,
       "isSeatLayoutAvailable": true,
       "rating": 3.7,
@@ -1152,27 +1036,26 @@
       "fareList": [
         999,
         1349,
-        1399,
-        1499
+        1399
       ],
       "minFare": 999,
-      "maxFare": 1499,
+      "maxFare": 1399,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
             "originalPrice": 999,
-            "count": 3
+            "count": 1
           }
         ]
       },
-      "availableSeats": 10,
+      "availableSeats": 4,
       "totalSeats": 40,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 10,
+      "availableLowerSeats": 4,
       "isSeatLayoutAvailable": true,
       "rating": -1,
       "numberOfReviews": "",
@@ -1346,12 +1229,12 @@
       "maxFare": 3550,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 29,
+      "availableSeats": 30,
       "totalSeats": 41,
       "availableWindowSeats": 17,
       "availableSingleSeats": 8,
       "availableAisleSeats": 10,
-      "availableUpperSeats": 11,
+      "availableUpperSeats": 12,
       "availableLowerSeats": 18,
       "isSeatLayoutAvailable": true,
       "rating": 3.8,
@@ -1430,19 +1313,19 @@
         1341,
         1341,
         1341,
-        1341
+        1564
       ],
       "minFare": 1341,
-      "maxFare": 1341,
+      "maxFare": 1564,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 5,
+      "availableSeats": 4,
       "totalSeats": 46,
-      "availableWindowSeats": 3,
-      "availableSingleSeats": 3,
+      "availableWindowSeats": 2,
+      "availableSingleSeats": 1,
       "availableAisleSeats": 2,
       "availableUpperSeats": 3,
-      "availableLowerSeats": 2,
+      "availableLowerSeats": 1,
       "isSeatLayoutAvailable": true,
       "rating": 5,
       "numberOfReviews": "17",
@@ -1851,26 +1734,25 @@
       "boardingPointCount": 1,
       "droppingPointCount": 32,
       "fareList": [
-        1526,
-        1653
+        1526
       ],
       "minFare": 1526,
-      "maxFare": 1653,
+      "maxFare": 1526,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 4,
+      "availableSeats": 3,
       "totalSeats": 34,
-      "availableWindowSeats": 3,
-      "availableSingleSeats": 1,
+      "availableWindowSeats": 2,
+      "availableSingleSeats": null,
       "availableAisleSeats": 1,
       "availableUpperSeats": 2,
-      "availableLowerSeats": 2,
+      "availableLowerSeats": 1,
       "isSeatLayoutAvailable": true,
       "rating": 4.9,
       "numberOfReviews": "71",
       "busScore": 2.7183211636424627,
       "perzScore": 2.7183211636424627,
-      "isRescheduled": true,
+      "isRescheduled": null,
       "rescheduleTime": 2,
       "campaignType": null,
       "programList": null,
@@ -1889,103 +1771,6 @@
           "isAvailReschedule": true,
           "reschedulePolicy": "2:-1:0:0",
           "serviceStartTime": "2026-12-07 20:15:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 16944701,
-      "operatorId": 20393,
-      "travelsName": "BSR Tours And Travels",
-      "routeId": 16944701,
-      "serviceId": "73",
-      "serviceName": "Visakhapatnam To Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/20393.png",
-      "busType": "Volvo 9600 Multi-Axle A/C Sleeper (2+1)",
-      "busTypeId": 1735,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        24,
-        26,
-        4,
-        5,
-        7,
-        86,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON",
-        "PRAVAS_WIN"
-      ],
-      "departureTime": "2026-12-07 20:30:00",
-      "arrivalTime": "2026-12-08 06:05:00",
-      "journeyDurationMin": 575,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 18:15:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 2,
-      "droppingPointCount": 28,
-      "fareList": [
-        1049
-      ],
-      "minFare": 1049,
-      "maxFare": 1049,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 2,
-      "totalSeats": 41,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": 1,
-      "availableLowerSeats": 1,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.9,
-      "numberOfReviews": "106",
-      "busScore": 3.4922005796138356,
-      "perzScore": 3.4922005796138356,
-      "isRescheduled": null,
-      "rescheduleTime": 24,
-      "campaignType": [
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Payakaraopeta",
-        "destinationDp": "Miyapur",
-        "bpId": 24430198,
-        "dpId": 21802985
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "24:-1:10:0",
-          "serviceStartTime": "2026-12-07 18:15:00",
-          "rescheduleReferenceTime": "2026-12-07 18:15:00"
         }
       ],
       "source": "Tuni",
@@ -2124,17 +1909,16 @@
       "boardingPointCount": 1,
       "droppingPointCount": 32,
       "fareList": [
-        1060,
-        1340,
-        1440
+        960,
+        1340
       ],
-      "minFare": 1060,
-      "maxFare": 1440,
+      "minFare": 960,
+      "maxFare": 1340,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
-            "originalPrice": 1060,
+            "originalPrice": 960,
             "count": 1
           }
         ]
@@ -2310,10 +2094,10 @@
       "boardingPointCount": 1,
       "droppingPointCount": 20,
       "fareList": [
-        1864,
+        1855,
         1990
       ],
-      "minFare": 1864,
+      "minFare": 1855,
       "maxFare": 1990,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
@@ -2341,7 +2125,7 @@
           "campaignCode": "ALLC_ab927732",
           "description": "Get 13 % Extra OFF",
           "type": "PERCENT",
-          "discount": 233,
+          "discount": 232,
           "maxDiscount": 12.51,
           "dealType": "REDDEAL"
         }
@@ -2502,21 +2286,21 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
+        1190,
         1277,
-        1390,
-        1500
+        1486
       ],
-      "minFare": 1277,
-      "maxFare": 1500,
+      "minFare": 1190,
+      "maxFare": 1486,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 13,
+      "availableSeats": 12,
       "totalSeats": 49,
-      "availableWindowSeats": 8,
-      "availableSingleSeats": 7,
+      "availableWindowSeats": 7,
+      "availableSingleSeats": 6,
       "availableAisleSeats": 4,
       "availableUpperSeats": 9,
-      "availableLowerSeats": 4,
+      "availableLowerSeats": 3,
       "isSeatLayoutAvailable": true,
       "rating": 2.8,
       "numberOfReviews": "0",
@@ -2703,6 +2487,7 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
+        32,
         16,
         999901,
         15
@@ -2782,21 +2567,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 36,
       "fareList": [
-        1250,
-        1299,
-        1399
+        1299
       ],
-      "minFare": 1250,
-      "maxFare": 1399,
+      "minFare": 1299,
+      "maxFare": 1299,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 8,
+      "availableSeats": 1,
       "totalSeats": 37,
       "availableWindowSeats": 1,
       "availableSingleSeats": 1,
-      "availableAisleSeats": 3,
-      "availableUpperSeats": 4,
-      "availableLowerSeats": 4,
+      "availableAisleSeats": null,
+      "availableUpperSeats": 1,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 4.2,
       "numberOfReviews": "9",
@@ -2900,6 +2683,96 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-07 21:15:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 25596832,
+      "operatorId": 16292,
+      "travelsName": "LIMOLINER",
+      "routeId": 25596832,
+      "serviceId": "70",
+      "serviceName": "VIZAG TO HYDERABAD",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/16292.png",
+      "busType": "A/C Sleeper (2+1)",
+      "busTypeId": 54,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        10,
+        24,
+        26,
+        35,
+        5,
+        7,
+        86,
+        9,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2026-12-07 21:20:00",
+      "arrivalTime": "2026-12-08 07:00:00",
+      "journeyDurationMin": 580,
+      "dateOfJourney": "2026-12-07",
+      "firstBpTime": "2026-12-07 18:30:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "Ramoji Film City",
+      "droppingPointId": 201481,
+      "boardingPointCount": 1,
+      "droppingPointCount": 15,
+      "fareList": [
+        1299
+      ],
+      "minFare": 1299,
+      "maxFare": 1299,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 1,
+      "totalSeats": 37,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": 1,
+      "isSeatLayoutAvailable": true,
+      "rating": 3.7,
+      "numberOfReviews": "127",
+      "busScore": 1.4928537614023025,
+      "perzScore": 1.4928537614023025,
+      "isRescheduled": null,
+      "rescheduleTime": 8,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Kukatpally",
+        "bpId": 18694831,
+        "dpId": 23926703
+      },
+      "boReqParams": [
+        {
+          "isAvailReschedule": true,
+          "reschedulePolicy": "8:-1:0:0",
+          "serviceStartTime": "2026-12-07 18:30:00",
+          "rescheduleReferenceTime": "2026-12-07 18:30:00"
         }
       ],
       "source": "Tuni",
@@ -3132,22 +3005,21 @@
       "boardingPointCount": 1,
       "droppingPointCount": 50,
       "fareList": [
-        973,
         1358,
         1358,
         1358
       ],
-      "minFare": 973,
+      "minFare": 1358,
       "maxFare": 1358,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 4,
+      "availableSeats": 3,
       "totalSeats": 46,
       "availableWindowSeats": 2,
       "availableSingleSeats": 2,
-      "availableAisleSeats": 2,
+      "availableAisleSeats": 1,
       "availableUpperSeats": 1,
-      "availableLowerSeats": 3,
+      "availableLowerSeats": 2,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "224",
@@ -3216,11 +3088,10 @@
       "boardingPointCount": 1,
       "droppingPointCount": 26,
       "fareList": [
-        1990,
-        2090
+        1790
       ],
-      "minFare": 1990,
-      "maxFare": 2090,
+      "minFare": 1790,
+      "maxFare": 1790,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 2,
@@ -3381,28 +3252,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
-        990,
-        1290,
-        1390
+        1290
       ],
-      "minFare": 990,
-      "maxFare": 1390,
+      "minFare": 1290,
+      "maxFare": 1290,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 990,
-            "count": 1
-          }
-        ]
-      },
+      "fareDetailsBySeatType": {},
       "availableSeats": 5,
       "totalSeats": 39,
       "availableWindowSeats": 1,
-      "availableSingleSeats": 1,
+      "availableSingleSeats": null,
       "availableAisleSeats": 3,
-      "availableUpperSeats": 4,
-      "availableLowerSeats": 1,
+      "availableUpperSeats": 5,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "8",
@@ -3584,13 +3446,13 @@
       "maxFare": 2190,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 12,
+      "availableSeats": 11,
       "totalSeats": 41,
-      "availableWindowSeats": 7,
-      "availableSingleSeats": 4,
+      "availableWindowSeats": 6,
+      "availableSingleSeats": 3,
       "availableAisleSeats": 4,
       "availableUpperSeats": 6,
-      "availableLowerSeats": 6,
+      "availableLowerSeats": 5,
       "isSeatLayoutAvailable": true,
       "rating": 3.9,
       "numberOfReviews": "7",
@@ -3667,19 +3529,20 @@
       "droppingPointCount": 38,
       "fareList": [
         1358,
+        1358,
         1615
       ],
       "minFare": 1358,
       "maxFare": 1615,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 2,
+      "availableSeats": 3,
       "totalSeats": 46,
-      "availableWindowSeats": 1,
-      "availableSingleSeats": 1,
+      "availableWindowSeats": 2,
+      "availableSingleSeats": 2,
       "availableAisleSeats": 1,
       "availableUpperSeats": 1,
-      "availableLowerSeats": 1,
+      "availableLowerSeats": 2,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
       "numberOfReviews": "141",
@@ -4233,13 +4096,13 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1709,
-        1899,
-        2129,
-        2279
+        1479,
+        1639,
+        1839,
+        1969
       ],
-      "minFare": 1709,
-      "maxFare": 2279,
+      "minFare": 1479,
+      "maxFare": 1969,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 4,
@@ -4285,114 +4148,6 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2026-12-07 22:40:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 57827906,
-      "operatorId": 20551,
-      "travelsName": "Sri Keerthana Sai Travels",
-      "routeId": 57827906,
-      "serviceId": "1502",
-      "serviceName": "VISAKHAPATNAM TO HYDERABAD ( VIA KHAMMAM )",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/20551.png",
-      "busType": "Non A/C Seater / Sleeper (2+1)",
-      "busTypeId": 94,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        1,
-        10,
-        24,
-        26,
-        7,
-        86,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2026-12-07 22:40:00",
-      "arrivalTime": "2026-12-08 09:25:00",
-      "journeyDurationMin": 645,
-      "dateOfJourney": "2026-12-07",
-      "firstBpTime": "2026-12-07 22:40:00",
-      "boardingPoint": "TUNI BYPASS",
-      "boardingPointId": null,
-      "droppingPoint": "Miyapur",
-      "droppingPointId": 66664,
-      "boardingPointCount": 1,
-      "droppingPointCount": 28,
-      "fareList": [
-        1050,
-        1400,
-        1500,
-        1600
-      ],
-      "minFare": 1050,
-      "maxFare": 1600,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 1050,
-            "count": 1
-          }
-        ]
-      },
-      "availableSeats": 9,
-      "totalSeats": 41,
-      "availableWindowSeats": 6,
-      "availableSingleSeats": 6,
-      "availableAisleSeats": 1,
-      "availableUpperSeats": 5,
-      "availableLowerSeats": 4,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.3,
-      "numberOfReviews": "4",
-      "busScore": 0.9589930131709145,
-      "perzScore": 0.9589930131709145,
-      "isRescheduled": null,
-      "rescheduleTime": 8,
-      "campaignType": null,
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": null,
-          "description": null,
-          "type": null,
-          "discount": null,
-          "maxDiscount": null,
-          "dealType": null
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "TUNI BYPASS",
-        "destinationDp": "Miyapur",
-        "bpId": 22007355,
-        "dpId": 24632342
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:10:0",
-          "serviceStartTime": "2026-12-07 22:40:00",
-          "rescheduleReferenceTime": "2026-12-07 22:40:00"
         }
       ],
       "source": "Tuni",
@@ -4456,17 +4211,17 @@
         "SEATER": [
           {
             "originalPrice": 1040,
-            "count": 4
+            "count": 3
           }
         ]
       },
-      "availableSeats": 6,
+      "availableSeats": 4,
       "totalSeats": 54,
       "availableWindowSeats": 1,
       "availableSingleSeats": 1,
-      "availableAisleSeats": 4,
-      "availableUpperSeats": 2,
-      "availableLowerSeats": 4,
+      "availableAisleSeats": 2,
+      "availableUpperSeats": 1,
+      "availableLowerSeats": 3,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
       "numberOfReviews": "110",
@@ -4839,21 +4594,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 29,
       "fareList": [
-        800,
-        1200,
-        1300
+        1200
       ],
-      "minFare": 800,
-      "maxFare": 1300,
+      "minFare": 1200,
+      "maxFare": 1200,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 3,
+      "availableSeats": 1,
       "totalSeats": 43,
-      "availableWindowSeats": 1,
-      "availableSingleSeats": 1,
-      "availableAisleSeats": 2,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": 1,
       "availableUpperSeats": 1,
-      "availableLowerSeats": 2,
+      "availableLowerSeats": null,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "0",
@@ -4936,12 +4689,12 @@
       "maxFare": 1990,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 7,
+      "availableSeats": 6,
       "totalSeats": 37,
-      "availableWindowSeats": 1,
+      "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": 5,
-      "availableUpperSeats": 5,
+      "availableUpperSeats": 4,
       "availableLowerSeats": 2,
       "isSeatLayoutAvailable": true,
       "rating": 4.4,
@@ -5290,20 +5043,19 @@
       "droppingPointCount": 14,
       "fareList": [
         1550,
-        1600,
-        1700
+        1600
       ],
       "minFare": 1550,
-      "maxFare": 1700,
+      "maxFare": 1600,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 7,
+      "availableSeats": 6,
       "totalSeats": 37,
       "availableWindowSeats": 1,
       "availableSingleSeats": 1,
       "availableAisleSeats": 3,
       "availableUpperSeats": 3,
-      "availableLowerSeats": 4,
+      "availableLowerSeats": 3,
       "isSeatLayoutAvailable": true,
       "rating": 4.3,
       "numberOfReviews": "34",
@@ -5471,19 +5223,18 @@
       "boardingPointCount": 1,
       "droppingPointCount": 37,
       "fareList": [
-        1677,
-        1677
+        2020
       ],
-      "minFare": 1677,
-      "maxFare": 1677,
+      "minFare": 2020,
+      "maxFare": 2020,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 2,
+      "availableSeats": 1,
       "totalSeats": 46,
-      "availableWindowSeats": 2,
+      "availableWindowSeats": 1,
       "availableSingleSeats": 1,
       "availableAisleSeats": null,
-      "availableUpperSeats": 1,
+      "availableUpperSeats": null,
       "availableLowerSeats": 1,
       "isSeatLayoutAvailable": true,
       "rating": 4.9,
@@ -5860,19 +5611,18 @@
       "droppingPointCount": 43,
       "fareList": [
         1699,
-        1899,
         1999
       ],
       "minFare": 1699,
       "maxFare": 1999,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 12,
+      "availableSeats": 8,
       "totalSeats": 49,
-      "availableWindowSeats": 7,
-      "availableSingleSeats": 4,
+      "availableWindowSeats": 4,
+      "availableSingleSeats": 2,
       "availableAisleSeats": 4,
-      "availableUpperSeats": 10,
+      "availableUpperSeats": 6,
       "availableLowerSeats": 2,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
@@ -6224,7 +5974,14 @@
       "minFare": 1265,
       "maxFare": 2185,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
+      "fareDetailsBySeatType": {
+        "SEATER": [
+          {
+            "originalPrice": 1265,
+            "count": 11
+          }
+        ]
+      },
       "availableSeats": 13,
       "totalSeats": 49,
       "availableWindowSeats": 7,
@@ -6319,22 +6076,23 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
+        1349,
         1400,
         1500,
         1600,
         1700
       ],
-      "minFare": 1400,
+      "minFare": 1349,
       "maxFare": 1700,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 19,
+      "availableSeats": 23,
       "totalSeats": 38,
-      "availableWindowSeats": 10,
-      "availableSingleSeats": 5,
-      "availableAisleSeats": 9,
-      "availableUpperSeats": 7,
-      "availableLowerSeats": 12,
+      "availableWindowSeats": 12,
+      "availableSingleSeats": 6,
+      "availableAisleSeats": 11,
+      "availableUpperSeats": 10,
+      "availableLowerSeats": 13,
       "isSeatLayoutAvailable": true,
       "rating": 3.6,
       "numberOfReviews": "14",
@@ -6419,17 +6177,17 @@
         "SEATER": [
           {
             "originalPrice": 899,
-            "count": 16
+            "count": 17
           }
         ]
       },
-      "availableSeats": 30,
+      "availableSeats": 28,
       "totalSeats": 51,
-      "availableWindowSeats": 16,
-      "availableSingleSeats": 7,
-      "availableAisleSeats": 11,
-      "availableUpperSeats": 8,
-      "availableLowerSeats": 22,
+      "availableWindowSeats": 15,
+      "availableSingleSeats": 6,
+      "availableAisleSeats": 10,
+      "availableUpperSeats": 7,
+      "availableLowerSeats": 21,
       "isSeatLayoutAvailable": true,
       "rating": 3.6,
       "numberOfReviews": "0",
@@ -6514,29 +6272,17 @@
         "SEATER": [
           {
             "originalPrice": 800,
-            "count": 5
-          }
-        ],
-        "SLEEPER": [
-          {
-            "originalPrice": 1200,
-            "count": 6
-          }
-        ],
-        "SINGLE_SLEEPER": [
-          {
-            "originalPrice": 1300,
-            "count": 3
+            "count": 4
           }
         ]
       },
-      "availableSeats": 14,
+      "availableSeats": 10,
       "totalSeats": 49,
-      "availableWindowSeats": 5,
-      "availableSingleSeats": 3,
-      "availableAisleSeats": 7,
+      "availableWindowSeats": 2,
+      "availableSingleSeats": 1,
+      "availableAisleSeats": 6,
       "availableUpperSeats": 6,
-      "availableLowerSeats": 8,
+      "availableLowerSeats": 4,
       "isSeatLayoutAvailable": true,
       "rating": -1,
       "numberOfReviews": "",
