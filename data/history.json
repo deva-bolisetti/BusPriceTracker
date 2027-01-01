@@ -11217,14 +11217,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 17,
       "fareList": [
+        1090,
+        1190,
         1290,
-        1390,
         1490,
-        1690,
-        1790
+        1590
       ],
-      "minFare": 1290,
-      "maxFare": 1790,
+      "minFare": 1090,
+      "maxFare": 1590,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 24,
@@ -13236,192 +13236,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 45331306,
-      "operatorId": 35335,
-      "travelsName": "Ayodhya Travels Pvt Ltd",
-      "routeId": 45331306,
-      "serviceId": "7",
-      "serviceName": "Srikakulam to Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/35335.png",
-      "busType": "Bharat Benz A/C Sleeper (2+1)",
-      "busTypeId": 1097,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        10,
-        26,
-        86,
-        1
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2027-01-03 23:10:00",
-      "arrivalTime": "2027-01-04 06:25:00",
-      "journeyDurationMin": 435,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 23:10:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Choutuppal",
-      "droppingPointId": 95358,
-      "boardingPointCount": 1,
-      "droppingPointCount": 14,
-      "fareList": [
-        2399,
-        2499,
-        2599,
-        2699
-      ],
-      "minFare": 2399,
-      "maxFare": 2699,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 30,
-      "totalSeats": 37,
-      "availableWindowSeats": 17,
-      "availableSingleSeats": 9,
-      "availableAisleSeats": 9,
-      "availableUpperSeats": 15,
-      "availableLowerSeats": 15,
-      "isSeatLayoutAvailable": true,
-      "rating": 4,
-      "numberOfReviews": "35",
-      "busScore": 1.267137791596396,
-      "perzScore": 1.267137791596396,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 27867560,
-        "dpId": 27865476
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 23:10:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 61039896,
-      "operatorId": 35335,
-      "travelsName": "Ayodhya Travels Pvt Ltd",
-      "routeId": 61039896,
-      "serviceId": "97",
-      "serviceName": "Srikakulam to Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/35335.png",
-      "busType": "Volvo Multi-Axle A/C Semi Sleeper (2+2)",
-      "busTypeId": 70,
-      "isAc": true,
-      "isSleeper": false,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2027-01-03 23:10:00",
-      "arrivalTime": "2027-01-04 06:25:00",
-      "journeyDurationMin": 435,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 23:10:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Choutuppal",
-      "droppingPointId": 95358,
-      "boardingPointCount": 1,
-      "droppingPointCount": 14,
-      "fareList": [
-        3000
-      ],
-      "minFare": 3000,
-      "maxFare": 3000,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 49,
-      "totalSeats": 49,
-      "availableWindowSeats": 22,
-      "availableSingleSeats": null,
-      "availableAisleSeats": 22,
-      "availableUpperSeats": null,
-      "availableLowerSeats": 49,
-      "isSeatLayoutAvailable": true,
-      "rating": 4,
-      "numberOfReviews": "0",
-      "busScore": 0.6966336189660783,
-      "perzScore": 0.6966336189660783,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 27867560,
-        "dpId": 27865476
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 23:10:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 44521430,
       "operatorId": 16797,
       "travelsName": "V Kaveri Travels",
@@ -14260,6 +14074,90 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 60888859,
+      "operatorId": 30426,
+      "travelsName": "FlixBus",
+      "routeId": 60888859,
+      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
+      "serviceName": "FlixBus India Private Limited",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
+      "busType": "A/C Seater / Sleeper (2+1)",
+      "busTypeId": 4,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91
+      ],
+      "isPartialCancellationAllowed": null,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2027-01-03 23:45:00",
+      "arrivalTime": "2027-01-04 07:40:00",
+      "journeyDurationMin": 475,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 23:45:00",
+      "boardingPoint": "Tuni - Bypass (S)",
+      "boardingPointId": null,
+      "droppingPoint": "Ramoji Film City",
+      "droppingPointId": 201481,
+      "boardingPointCount": 1,
+      "droppingPointCount": 30,
+      "fareList": [
+        2170.48
+      ],
+      "minFare": 2170.48,
+      "maxFare": 2170.48,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 26,
+      "totalSeats": 26,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": null,
+      "isSeatLayoutAvailable": true,
+      "rating": 4,
+      "numberOfReviews": "0",
+      "busScore": 0.6966336189660783,
+      "perzScore": 0.6966336189660783,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni - Bypass (S)",
+        "destinationDp": "Gachibowli",
+        "bpId": 29156532,
+        "dpId": 27960475
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": ""
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 59511433,
       "operatorId": 36522,
       "travelsName": "Sarayu Travels",
@@ -14339,90 +14237,6 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2027-01-03 23:45:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 60888859,
-      "operatorId": 30426,
-      "travelsName": "FlixBus",
-      "routeId": 60888859,
-      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
-      "serviceName": "FlixBus India Private Limited",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        91
-      ],
-      "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 23:45:00",
-      "arrivalTime": "2027-01-04 07:40:00",
-      "journeyDurationMin": 475,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 23:45:00",
-      "boardingPoint": "Tuni - Bypass (S)",
-      "boardingPointId": null,
-      "droppingPoint": "Ramoji Film City",
-      "droppingPointId": 201481,
-      "boardingPointCount": 1,
-      "droppingPointCount": 30,
-      "fareList": [
-        2170.48
-      ],
-      "minFare": 2170.48,
-      "maxFare": 2170.48,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 26,
-      "totalSeats": 26,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": null,
-      "isSeatLayoutAvailable": true,
-      "rating": 4,
-      "numberOfReviews": "0",
-      "busScore": 0.6966336189660783,
-      "perzScore": 0.6966336189660783,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni - Bypass (S)",
-        "destinationDp": "Gachibowli",
-        "bpId": 29156532,
-        "dpId": 27960475
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": ""
         }
       ],
       "source": "Tuni",
@@ -16267,28 +16081,6 @@
       },
       {
         "service": [
-          "Ayodhya Travels Pvt Ltd",
-          "Bharat Benz A/C Sleeper (2+1)",
-          "2027-01-03 23:10:00",
-          "7"
-        ],
-        "availableSeats": 30,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
-          "Ayodhya Travels Pvt Ltd",
-          "Volvo Multi-Axle A/C Semi Sleeper (2+2)",
-          "2027-01-03 23:10:00",
-          "97"
-        ],
-        "availableSeats": 49,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "V Kaveri Travels",
           "Volvo 9600 Multi-Axle A/C Sleeper (2+1)",
           "2027-01-03 23:15:00",
@@ -16388,23 +16180,23 @@
       },
       {
         "service": [
-          "Sarayu Travels",
-          "A/C Seater / Sleeper (2+1)",
-          "2027-01-03 23:45:00",
-          "17"
-        ],
-        "availableSeats": 39,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "FlixBus",
           "A/C Seater / Sleeper (2+1)",
           "2027-01-03 23:45:00",
           "30986d98-e522-4b27-9984-67bce5080b74_52"
         ],
         "availableSeats": 26,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "Sarayu Travels",
+          "A/C Seater / Sleeper (2+1)",
+          "2027-01-03 23:45:00",
+          "17"
+        ],
+        "availableSeats": 39,
         "soldOut": false,
         "soldOutTiers": []
       },
