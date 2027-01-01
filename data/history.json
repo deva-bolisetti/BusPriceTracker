@@ -1443,17 +1443,17 @@
         "SEATER": [
           {
             "originalPrice": 599,
-            "count": 7
+            "count": 8
           }
         ]
       },
-      "availableSeats": 26,
+      "availableSeats": 25,
       "totalSeats": 44,
       "availableWindowSeats": 12,
       "availableSingleSeats": 8,
-      "availableAisleSeats": 11,
+      "availableAisleSeats": 10,
       "availableUpperSeats": 13,
-      "availableLowerSeats": 13,
+      "availableLowerSeats": 12,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "108",
@@ -3718,14 +3718,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 28,
       "fareList": [
-        2553,
-        2809,
-        3064,
-        3320,
-        3575
+        2541,
+        2795,
+        3049,
+        3303,
+        3557
       ],
-      "minFare": 2553,
-      "maxFare": 3575,
+      "minFare": 2541,
+      "maxFare": 3557,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 25,
@@ -3817,14 +3817,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 32,
       "fareList": [
-        2049,
-        2099,
-        2149,
-        2249,
-        2359
+        2009,
+        2059,
+        2109,
+        2209,
+        2319
       ],
-      "minFare": 2049,
-      "maxFare": 2359,
+      "minFare": 2009,
+      "maxFare": 2319,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 33,
@@ -4444,15 +4444,15 @@
       "boardingPointCount": 2,
       "droppingPointCount": 28,
       "fareList": [
-        1989,
-        2209,
-        2469,
-        2789,
-        3179,
-        3589
+        1959,
+        2179,
+        2439,
+        2759,
+        3149,
+        3559
       ],
-      "minFare": 1989,
-      "maxFare": 3589,
+      "minFare": 1959,
+      "maxFare": 3559,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -5388,13 +5388,13 @@
           }
         ]
       },
-      "availableSeats": 21,
+      "availableSeats": 20,
       "totalSeats": 49,
       "availableWindowSeats": 14,
       "availableSingleSeats": 9,
       "availableAisleSeats": 4,
       "availableUpperSeats": 4,
-      "availableLowerSeats": 17,
+      "availableLowerSeats": 16,
       "isSeatLayoutAvailable": true,
       "rating": 2.9,
       "numberOfReviews": "38",
@@ -5691,98 +5691,6 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2027-01-03 19:45:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 61648513,
-      "operatorId": 34906,
-      "travelsName": "Arshiya Travels",
-      "routeId": 61648513,
-      "serviceId": "82",
-      "serviceName": "Visakhapatnam To Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/34906.png",
-      "busType": "A/C Sleeper (2+1)",
-      "busTypeId": 54,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        10,
-        24,
-        26,
-        4,
-        5,
-        6,
-        7,
-        86,
-        9
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 19:50:00",
-      "arrivalTime": "2027-01-04 04:35:00",
-      "journeyDurationMin": 525,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 19:30:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 25,
-      "fareList": [
-        1899,
-        1999,
-        2125
-      ],
-      "minFare": 1899,
-      "maxFare": 2125,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 36,
-      "totalSeats": 37,
-      "availableWindowSeats": 21,
-      "availableSingleSeats": 11,
-      "availableAisleSeats": 11,
-      "availableUpperSeats": 18,
-      "availableLowerSeats": 18,
-      "isSeatLayoutAvailable": true,
-      "rating": -1,
-      "numberOfReviews": "",
-      "busScore": -1,
-      "perzScore": -1,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 27513262,
-        "dpId": 27735805
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 19:30:00"
         }
       ],
       "source": "Tuni",
@@ -8122,6 +8030,98 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 61648513,
+      "operatorId": 34906,
+      "travelsName": "Arshiya Travels",
+      "routeId": 61648513,
+      "serviceId": "82",
+      "serviceName": "Visakhapatnam To Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/34906.png",
+      "busType": "A/C Sleeper (2+1)",
+      "busTypeId": 54,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        10,
+        24,
+        26,
+        4,
+        5,
+        6,
+        7,
+        86,
+        9
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2027-01-03 20:50:00",
+      "arrivalTime": "2027-01-04 05:35:00",
+      "journeyDurationMin": 525,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 20:30:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 25,
+      "fareList": [
+        1899,
+        1999,
+        2125
+      ],
+      "minFare": 1899,
+      "maxFare": 2125,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 36,
+      "totalSeats": 37,
+      "availableWindowSeats": 21,
+      "availableSingleSeats": 11,
+      "availableAisleSeats": 11,
+      "availableUpperSeats": 18,
+      "availableLowerSeats": 18,
+      "isSeatLayoutAvailable": true,
+      "rating": -1,
+      "numberOfReviews": "",
+      "busScore": -1,
+      "perzScore": -1,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86
+      ],
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Miyapur",
+        "bpId": 27513262,
+        "dpId": 27735805
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2027-01-03 20:30:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 45968083,
       "operatorId": 20310,
       "travelsName": "Shyamoli Paribahan Pvt Ltd",
@@ -8164,14 +8164,14 @@
       "droppingPointCount": 17,
       "fareList": [
         1690,
-        1741,
-        1908,
-        2082,
-        2255,
-        2429
+        1841,
+        2025,
+        2209,
+        2393,
+        2577
       ],
       "minFare": 1690,
-      "maxFare": 2429,
+      "maxFare": 2577,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 22,
@@ -9174,15 +9174,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 29,
       "fareList": [
-        2649,
-        2839,
-        3049,
-        3239,
-        3449,
-        3639
+        2349,
+        2539,
+        2749,
+        2939,
+        3149,
+        3339
       ],
-      "minFare": 2649,
-      "maxFare": 3639,
+      "minFare": 2349,
+      "maxFare": 3339,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 31,
@@ -9474,7 +9474,6 @@
         1354,
         1421,
         1890,
-        2166,
         2224,
         2294,
         2335,
@@ -9486,12 +9485,12 @@
       "maxFare": 2803,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 38,
+      "availableSeats": 35,
       "totalSeats": 51,
-      "availableWindowSeats": 21,
-      "availableSingleSeats": 7,
-      "availableAisleSeats": 12,
-      "availableUpperSeats": 15,
+      "availableWindowSeats": 19,
+      "availableSingleSeats": 6,
+      "availableAisleSeats": 11,
+      "availableUpperSeats": 12,
       "availableLowerSeats": 23,
       "isSeatLayoutAvailable": true,
       "rating": 5,
@@ -14702,7 +14701,7 @@
           "2027-01-03 18:30:00",
           "SCH2A8836G"
         ],
-        "availableSeats": 26,
+        "availableSeats": 25,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15164,7 +15163,7 @@
           "2027-01-03 19:45:00",
           "73"
         ],
-        "availableSeats": 21,
+        "availableSeats": 20,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15198,17 +15197,6 @@
           "19"
         ],
         "availableSeats": 29,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
-          "Arshiya Travels",
-          "A/C Sleeper (2+1)",
-          "2027-01-03 19:50:00",
-          "82"
-        ],
-        "availableSeats": 36,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15489,6 +15477,17 @@
       },
       {
         "service": [
+          "Arshiya Travels",
+          "A/C Sleeper (2+1)",
+          "2027-01-03 20:50:00",
+          "82"
+        ],
+        "availableSeats": 36,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
           "Shyamoli Paribahan Pvt Ltd",
           "Bharat Benz A/C Sleeper (2+1)",
           "2027-01-03 20:55:00",
@@ -15648,7 +15647,7 @@
           "2027-01-03 21:20:00",
           "1398"
         ],
-        "availableSeats": 38,
+        "availableSeats": 35,
         "soldOut": false,
         "soldOutTiers": []
       },
