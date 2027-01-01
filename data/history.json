@@ -40,11 +40,11 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
-        2000,
-        2120
+        2550,
+        2850
       ],
-      "minFare": 2000,
-      "maxFare": 2120,
+      "minFare": 2550,
+      "maxFare": 2850,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 31,
@@ -784,7 +784,14 @@
       "minFare": 1049,
       "maxFare": 1899,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
+      "fareDetailsBySeatType": {
+        "SEATER": [
+          {
+            "originalPrice": 1049,
+            "count": 20
+          }
+        ]
+      },
       "availableSeats": 35,
       "totalSeats": 49,
       "availableWindowSeats": 18,
@@ -820,7 +827,8 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad"
+      "destination": "Hyderabad",
+      "seatLayoutSoldOut": false
     },
     {
       "id": 31438084,
@@ -2854,21 +2862,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 19,
       "fareList": [
-        890,
         1220,
-        1330
+        1590,
+        1690
       ],
-      "minFare": 890,
-      "maxFare": 1330,
+      "minFare": 1220,
+      "maxFare": 1690,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 890,
-            "count": 16
-          }
-        ]
-      },
+      "fareDetailsBySeatType": {},
       "availableSeats": 36,
       "totalSeats": 44,
       "availableWindowSeats": 21,
@@ -2906,8 +2907,7 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad",
-      "seatLayoutSoldOut": false
+      "destination": "Hyderabad"
     },
     {
       "id": 54203589,
@@ -3157,7 +3157,7 @@
         "SEATER": [
           {
             "originalPrice": 670,
-            "count": 17
+            "count": 15
           }
         ]
       },
@@ -6419,18 +6419,18 @@
       "serviceId": "2982ed18-3a48-4aa0-bb27-1351192a825b_52",
       "serviceName": "FlixBus India Private Limited",
       "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
-      "busType": "A/C Sleeper (2+1)",
-      "busTypeId": 54,
+      "busType": "VE A/C Sleeper (2+1)",
+      "busTypeId": 1681,
       "isAc": true,
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
       "amenities": [
         4,
-        5,
         7,
-        9,
         91,
+        9,
+        5,
         19
       ],
       "isPartialCancellationAllowed": null,
@@ -6455,19 +6455,29 @@
       "boardingPointCount": 1,
       "droppingPointCount": 17,
       "fareList": [
-        1456.19
+        1332.38,
+        1360.95,
+        1503.81,
+        1560.95,
+        1618.1,
+        1712.38,
+        1807.62,
+        1902.86,
+        1998.1,
+        2093.33,
+        2188.57
       ],
-      "minFare": 1456.19,
-      "maxFare": 1456.19,
+      "minFare": 1332.38,
+      "maxFare": 2188.57,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 25,
-      "totalSeats": 25,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": null,
+      "availableSeats": 24,
+      "totalSeats": 36,
+      "availableWindowSeats": 15,
+      "availableSingleSeats": 10,
+      "availableAisleSeats": 8,
+      "availableUpperSeats": 6,
+      "availableLowerSeats": 18,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "24",
@@ -7819,18 +7829,18 @@
       "serviceId": "e5ac1e2c-c892-421d-99d4-ec287e30fcb7_52",
       "serviceName": "FlixBus India Private Limited",
       "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
-      "busType": "A/C Sleeper (2+1)",
-      "busTypeId": 54,
+      "busType": "VE A/C Sleeper (2+1)",
+      "busTypeId": 1681,
       "isAc": true,
       "isSleeper": true,
       "isDirectBus": null,
       "viaRoute": null,
       "amenities": [
         4,
-        5,
         7,
-        9,
         91,
+        9,
+        5,
         19
       ],
       "isPartialCancellationAllowed": null,
@@ -7855,19 +7865,24 @@
       "boardingPointCount": 1,
       "droppingPointCount": 22,
       "fareList": [
-        1808.57
+        1646.67,
+        1670.48,
+        1694.29,
+        1789.52,
+        1837.14,
+        1884.76
       ],
-      "minFare": 1808.57,
-      "maxFare": 1808.57,
+      "minFare": 1646.67,
+      "maxFare": 1884.76,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 20,
-      "totalSeats": 20,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": null,
+      "totalSeats": 36,
+      "availableWindowSeats": 10,
+      "availableSingleSeats": 5,
+      "availableAisleSeats": 9,
+      "availableUpperSeats": 9,
+      "availableLowerSeats": 11,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
       "numberOfReviews": "34",
@@ -9923,13 +9938,13 @@
       "maxFare": 1999,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 25,
+      "availableSeats": 19,
       "totalSeats": 37,
-      "availableWindowSeats": 14,
-      "availableSingleSeats": 8,
-      "availableAisleSeats": 7,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 13,
+      "availableWindowSeats": 9,
+      "availableSingleSeats": 7,
+      "availableAisleSeats": 6,
+      "availableUpperSeats": 10,
+      "availableLowerSeats": 9,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
       "numberOfReviews": "11",
@@ -11103,25 +11118,25 @@
       "boardingPointCount": 2,
       "droppingPointCount": 21,
       "fareList": [
-        2069,
-        2163,
-        2265,
-        2691,
-        2945,
-        3480,
-        3614
+        1979,
+        2057,
+        2155,
+        2573,
+        2802,
+        3312,
+        3439
       ],
-      "minFare": 2069,
-      "maxFare": 3614,
+      "minFare": 1979,
+      "maxFare": 3439,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 38,
+      "availableSeats": 36,
       "totalSeats": 49,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 38,
+      "availableLowerSeats": 36,
       "isSeatLayoutAvailable": true,
       "rating": 3.9,
       "numberOfReviews": "0",
@@ -15264,11 +15279,11 @@
       {
         "service": [
           "FlixBus",
-          "A/C Sleeper (2+1)",
+          "VE A/C Sleeper (2+1)",
           "2027-01-03 20:10:00",
           "2982ed18-3a48-4aa0-bb27-1351192a825b_52"
         ],
-        "availableSeats": 25,
+        "availableSeats": 24,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15429,7 +15444,7 @@
       {
         "service": [
           "FlixBus",
-          "A/C Sleeper (2+1)",
+          "VE A/C Sleeper (2+1)",
           "2027-01-03 20:50:00",
           "e5ac1e2c-c892-421d-99d4-ec287e30fcb7_52"
         ],
@@ -15675,7 +15690,7 @@
           "2027-01-03 21:30:00",
           "2"
         ],
-        "availableSeats": 25,
+        "availableSeats": 19,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15818,7 +15833,7 @@
           "2027-01-03 22:10:00",
           "135475"
         ],
-        "availableSeats": 38,
+        "availableSeats": 36,
         "soldOut": false,
         "soldOutTiers": []
       },
