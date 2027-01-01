@@ -1248,25 +1248,25 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1480,
-        1770,
-        1850,
-        1950,
-        2810,
-        2930,
-        3030,
-        3230
+        1410,
+        1690,
+        1760,
+        1840,
+        2650,
+        2890,
+        2990,
+        3190
       ],
-      "minFare": 1480,
-      "maxFare": 3230,
+      "minFare": 1410,
+      "maxFare": 3190,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 34,
+      "availableSeats": 33,
       "totalSeats": 54,
       "availableWindowSeats": 16,
       "availableSingleSeats": 5,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 8,
+      "availableAisleSeats": 12,
+      "availableUpperSeats": 7,
       "availableLowerSeats": 26,
       "isSeatLayoutAvailable": true,
       "rating": 4.2,
@@ -2762,12 +2762,12 @@
           }
         ]
       },
-      "availableSeats": 20,
+      "availableSeats": 21,
       "totalSeats": 41,
-      "availableWindowSeats": 7,
-      "availableSingleSeats": 4,
+      "availableWindowSeats": 8,
+      "availableSingleSeats": 5,
       "availableAisleSeats": 10,
-      "availableUpperSeats": 5,
+      "availableUpperSeats": 6,
       "availableLowerSeats": 15,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
@@ -3632,21 +3632,10 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
-        999901,
-        86,
-        15
+        86
       ],
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_1bef18b7",
-          "description": "Get 5 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 65,
-          "maxDiscount": 5,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -4189,9 +4178,22 @@
       "perzScore": 0.01632398608848012,
       "isRescheduled": null,
       "rescheduleTime": null,
-      "campaignType": null,
+      "campaignType": [
+        16,
+        999901,
+        15
+      ],
       "programList": null,
-      "offers": [],
+      "offers": [
+        {
+          "campaignCode": "ALLC_e4a0c2b8",
+          "description": "Get 11 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 140,
+          "maxDiscount": 10.01,
+          "dealType": "REDDEAL"
+        }
+      ],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -4267,22 +4269,9 @@
       "perzScore": -1,
       "isRescheduled": null,
       "rescheduleTime": null,
-      "campaignType": [
-        16,
-        999901,
-        15
-      ],
+      "campaignType": null,
       "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_e4a0c2b8",
-          "description": "Get 10 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 400,
-          "maxDiscount": 10,
-          "dealType": "REDDEAL"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -5740,15 +5729,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 23,
       "fareList": [
-        1761,
-        1957,
-        2152,
-        2348,
-        2544,
-        2738
+        1688,
+        1876,
+        2063,
+        2250,
+        2438,
+        2626
       ],
-      "minFare": 1761,
-      "maxFare": 2738,
+      "minFare": 1688,
+      "maxFare": 2626,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 28,
@@ -6094,14 +6083,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 33,
       "fareList": [
-        2289,
-        2389,
-        2489,
-        2589,
-        2679
+        2269,
+        2369,
+        2469,
+        2569,
+        2669
       ],
-      "minFare": 2289,
-      "maxFare": 2679,
+      "minFare": 2269,
+      "maxFare": 2669,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 29,
@@ -9304,7 +9293,7 @@
       "programList": null,
       "offers": [
         {
-          "campaignCode": "ALLF_7719831a",
+          "campaignCode": "ALLF_535e1150",
           "description": "Get 11 % Extra OFF",
           "type": "PERCENT",
           "discount": 150,
@@ -14677,7 +14666,7 @@
           "2027-01-03 05:45:00",
           "60"
         ],
-        "availableSeats": 34,
+        "availableSeats": 33,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -14853,7 +14842,7 @@
           "2027-01-03 19:00:00",
           "SCH26899M"
         ],
-        "availableSeats": 20,
+        "availableSeats": 21,
         "soldOut": false,
         "soldOutTiers": []
       },
