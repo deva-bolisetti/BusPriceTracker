@@ -1041,24 +1041,23 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        2020,
-        2360,
-        2910,
-        3490,
-        3600,
-        3890
+        1890,
+        2220,
+        3030,
+        3610,
+        4010
       ],
-      "minFare": 2020,
-      "maxFare": 3890,
+      "minFare": 1890,
+      "maxFare": 4010,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 28,
+      "availableSeats": 27,
       "totalSeats": 46,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 28,
+      "availableLowerSeats": 27,
       "isSeatLayoutAvailable": true,
       "rating": 3.8,
       "numberOfReviews": "0",
@@ -1078,7 +1077,7 @@
           "campaignCode": "ALLF_abd27d0c",
           "description": "Get 10 % Extra OFF",
           "type": "PERCENT",
-          "discount": 202,
+          "discount": 189,
           "maxDiscount": 10,
           "dealType": "DISCOVERY"
         }
@@ -1531,7 +1530,7 @@
         "SEATER": [
           {
             "originalPrice": 599,
-            "count": 13
+            "count": 12
           }
         ]
       },
@@ -5383,7 +5382,7 @@
         "SEATER": [
           {
             "originalPrice": 777,
-            "count": 20
+            "count": 19
           }
         ]
       },
@@ -7529,105 +7528,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 39010596,
-      "operatorId": 32017,
-      "travelsName": "7Hills roadways",
-      "routeId": 39010596,
-      "serviceId": "31",
-      "serviceName": "Visakhapatanam-Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
-      "busType": "Scania AC Multi Axle Sleeper (2+1)",
-      "busTypeId": 568,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        7,
-        9,
-        10,
-        86,
-        5,
-        26,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "3,2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2027-01-03 20:50:00",
-      "arrivalTime": "2027-01-04 05:30:00",
-      "journeyDurationMin": 520,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 20:50:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 28,
-      "fareList": [
-        2199,
-        2399,
-        2689,
-        2799,
-        3089,
-        3189
-      ],
-      "minFare": 2199,
-      "maxFare": 3189,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 30,
-      "totalSeats": 41,
-      "availableWindowSeats": 19,
-      "availableSingleSeats": 12,
-      "availableAisleSeats": 9,
-      "availableUpperSeats": 18,
-      "availableLowerSeats": 12,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.5,
-      "numberOfReviews": "132",
-      "busScore": 2.7168067664004143,
-      "perzScore": 2.7168067664004143,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Bachupally",
-        "bpId": 25973969,
-        "dpId": 26777818
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 20:50:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 21498367,
       "operatorId": 20218,
       "travelsName": "zingbus plus",
@@ -7722,6 +7622,105 @@
       },
       "boReqParams": [
         {
+          "serviceStartTime": "2027-01-03 20:50:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 39010596,
+      "operatorId": 32017,
+      "travelsName": "7Hills roadways",
+      "routeId": 39010596,
+      "serviceId": "31",
+      "serviceName": "Visakhapatanam-Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
+      "busType": "Scania AC Multi Axle Sleeper (2+1)",
+      "busTypeId": 568,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        7,
+        9,
+        10,
+        86,
+        5,
+        26,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "3,2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2027-01-03 20:50:00",
+      "arrivalTime": "2027-01-04 05:30:00",
+      "journeyDurationMin": 520,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 20:50:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 28,
+      "fareList": [
+        2199,
+        2399,
+        2689,
+        2799,
+        3089,
+        3189
+      ],
+      "minFare": 2199,
+      "maxFare": 3189,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 30,
+      "totalSeats": 41,
+      "availableWindowSeats": 19,
+      "availableSingleSeats": 12,
+      "availableAisleSeats": 9,
+      "availableUpperSeats": 18,
+      "availableLowerSeats": 12,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.5,
+      "numberOfReviews": "132",
+      "busScore": 2.7168067664004143,
+      "perzScore": 2.7168067664004143,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Bachupally",
+        "bpId": 25973969,
+        "dpId": 26777818
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
           "serviceStartTime": "2027-01-03 20:50:00"
         }
       ],
@@ -10016,7 +10015,6 @@
         2166,
         2173,
         2281,
-        2549,
         2676,
         2803
       ],
@@ -10027,7 +10025,7 @@
       "availableSeats": 41,
       "totalSeats": 51,
       "availableWindowSeats": 23,
-      "availableSingleSeats": 8,
+      "availableSingleSeats": 7,
       "availableAisleSeats": 13,
       "availableUpperSeats": 15,
       "availableLowerSeats": 26,
@@ -10922,28 +10920,28 @@
       "boardingPointCount": 1,
       "droppingPointCount": 38,
       "fareList": [
-        1209,
-        1344,
-        1411,
-        2117,
-        2241,
+        1239,
+        1377,
+        1445,
+        2166,
         2276,
+        2294,
         2389,
-        2491,
-        2615,
-        2740
+        2549,
+        2676,
+        2803
       ],
-      "minFare": 1209,
-      "maxFare": 2740,
+      "minFare": 1239,
+      "maxFare": 2803,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 41,
+      "availableSeats": 40,
       "totalSeats": 51,
-      "availableWindowSeats": 26,
+      "availableWindowSeats": 25,
       "availableSingleSeats": 9,
       "availableAisleSeats": 11,
       "availableUpperSeats": 14,
-      "availableLowerSeats": 27,
+      "availableLowerSeats": 26,
       "isSeatLayoutAvailable": true,
       "rating": 4.7,
       "numberOfReviews": "148",
@@ -14074,6 +14072,90 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 60888859,
+      "operatorId": 30426,
+      "travelsName": "FlixBus",
+      "routeId": 60888859,
+      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
+      "serviceName": "FlixBus India Private Limited",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
+      "busType": "A/C Seater / Sleeper (2+1)",
+      "busTypeId": 4,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91
+      ],
+      "isPartialCancellationAllowed": null,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2027-01-03 23:45:00",
+      "arrivalTime": "2027-01-04 07:40:00",
+      "journeyDurationMin": 475,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 23:45:00",
+      "boardingPoint": "Tuni - Bypass (S)",
+      "boardingPointId": null,
+      "droppingPoint": "Ramoji Film City",
+      "droppingPointId": 201481,
+      "boardingPointCount": 1,
+      "droppingPointCount": 30,
+      "fareList": [
+        2170.48
+      ],
+      "minFare": 2170.48,
+      "maxFare": 2170.48,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 26,
+      "totalSeats": 26,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": null,
+      "isSeatLayoutAvailable": true,
+      "rating": 4,
+      "numberOfReviews": "0",
+      "busScore": 0.6966336189660783,
+      "perzScore": 0.6966336189660783,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni - Bypass (S)",
+        "destinationDp": "Gachibowli",
+        "bpId": 29156532,
+        "dpId": 27960475
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": ""
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 59511433,
       "operatorId": 36522,
       "travelsName": "Sarayu Travels",
@@ -14153,90 +14235,6 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2027-01-03 23:45:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 60888859,
-      "operatorId": 30426,
-      "travelsName": "FlixBus",
-      "routeId": 60888859,
-      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
-      "serviceName": "FlixBus India Private Limited",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        91
-      ],
-      "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 23:45:00",
-      "arrivalTime": "2027-01-04 07:40:00",
-      "journeyDurationMin": 475,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 23:45:00",
-      "boardingPoint": "Tuni - Bypass (S)",
-      "boardingPointId": null,
-      "droppingPoint": "Ramoji Film City",
-      "droppingPointId": 201481,
-      "boardingPointCount": 1,
-      "droppingPointCount": 30,
-      "fareList": [
-        2170.48
-      ],
-      "minFare": 2170.48,
-      "maxFare": 2170.48,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 26,
-      "totalSeats": 26,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": null,
-      "isSeatLayoutAvailable": true,
-      "rating": 4,
-      "numberOfReviews": "0",
-      "busScore": 0.6966336189660783,
-      "perzScore": 0.6966336189660783,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni - Bypass (S)",
-        "destinationDp": "Gachibowli",
-        "bpId": 29156532,
-        "dpId": 27960475
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": ""
         }
       ],
       "source": "Tuni",
@@ -14645,7 +14643,7 @@
           "2027-01-03 01:30:00",
           "1"
         ],
-        "availableSeats": 28,
+        "availableSeats": 27,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15410,23 +15408,23 @@
       },
       {
         "service": [
-          "7Hills roadways",
-          "Scania AC Multi Axle Sleeper (2+1)",
-          "2027-01-03 20:50:00",
-          "31"
-        ],
-        "availableSeats": 30,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "zingbus plus",
           "A/C Sleeper (2+1)",
           "2027-01-03 20:50:00",
           "629ea4969e04fe6bad682a31"
         ],
         "availableSeats": 31,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "7Hills roadways",
+          "Scania AC Multi Axle Sleeper (2+1)",
+          "2027-01-03 20:50:00",
+          "31"
+        ],
+        "availableSeats": 30,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15811,7 +15809,7 @@
           "2027-01-03 22:10:00",
           "798"
         ],
-        "availableSeats": 41,
+        "availableSeats": 40,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -16180,23 +16178,23 @@
       },
       {
         "service": [
-          "Sarayu Travels",
-          "A/C Seater / Sleeper (2+1)",
-          "2027-01-03 23:45:00",
-          "17"
-        ],
-        "availableSeats": 39,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "FlixBus",
           "A/C Seater / Sleeper (2+1)",
           "2027-01-03 23:45:00",
           "30986d98-e522-4b27-9984-67bce5080b74_52"
         ],
         "availableSeats": 26,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "Sarayu Travels",
+          "A/C Seater / Sleeper (2+1)",
+          "2027-01-03 23:45:00",
+          "17"
+        ],
+        "availableSeats": 39,
         "soldOut": false,
         "soldOutTiers": []
       },
