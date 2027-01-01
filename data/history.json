@@ -137,20 +137,24 @@
       "boardingPointCount": 1,
       "droppingPointCount": 15,
       "fareList": [
-        4375,
-        4625
+        3700,
+        3900,
+        4590,
+        4995,
+        5400,
+        5670
       ],
-      "minFare": 4375,
-      "maxFare": 4625,
+      "minFare": 3700,
+      "maxFare": 5670,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 34,
+      "availableSeats": 30,
       "totalSeats": 42,
-      "availableWindowSeats": 19,
-      "availableSingleSeats": 9,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 17,
-      "availableLowerSeats": 17,
+      "availableWindowSeats": 17,
+      "availableSingleSeats": 8,
+      "availableAisleSeats": 11,
+      "availableUpperSeats": 14,
+      "availableLowerSeats": 16,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
       "numberOfReviews": "0",
@@ -1057,21 +1061,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 17,
       "fareList": [
-        999,
-        1299,
-        1499
+        1199,
+        1559,
+        1799
       ],
-      "minFare": 999,
-      "maxFare": 1499,
+      "minFare": 1199,
+      "maxFare": 1799,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 999,
-            "count": 16
-          }
-        ]
-      },
+      "fareDetailsBySeatType": {},
       "availableSeats": 26,
       "totalSeats": 41,
       "availableWindowSeats": 14,
@@ -1107,8 +1104,7 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad",
-      "seatLayoutSoldOut": false
+      "destination": "Hyderabad"
     },
     {
       "id": 59332080,
@@ -1252,19 +1248,23 @@
       "boardingPointCount": 1,
       "droppingPointCount": 5,
       "fareList": [
+        3000,
+        3200,
+        3500,
         3750,
-        4000
+        4250,
+        4375
       ],
-      "minFare": 3750,
-      "maxFare": 4000,
+      "minFare": 3000,
+      "maxFare": 4375,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 26,
+      "availableSeats": 27,
       "totalSeats": 35,
-      "availableWindowSeats": 15,
-      "availableSingleSeats": 6,
+      "availableWindowSeats": 16,
+      "availableSingleSeats": 7,
       "availableAisleSeats": 10,
-      "availableUpperSeats": 13,
+      "availableUpperSeats": 14,
       "availableLowerSeats": 13,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
@@ -2322,7 +2322,7 @@
         "SINGLE_SLEEPER": [
           {
             "originalPrice": 1490,
-            "count": 7
+            "count": 6
           }
         ],
         "SLEEPER": [
@@ -3553,12 +3553,12 @@
           }
         ]
       },
-      "availableSeats": 30,
+      "availableSeats": 29,
       "totalSeats": 41,
-      "availableWindowSeats": 16,
-      "availableSingleSeats": 7,
+      "availableWindowSeats": 15,
+      "availableSingleSeats": 6,
       "availableAisleSeats": 12,
-      "availableUpperSeats": 9,
+      "availableUpperSeats": 8,
       "availableLowerSeats": 21,
       "isSeatLayoutAvailable": true,
       "rating": 4.3,
@@ -9250,15 +9250,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 29,
       "fareList": [
-        2329,
-        2529,
-        2829,
-        2929,
-        3229,
-        3329
+        2389,
+        2589,
+        2889,
+        2989,
+        3289,
+        3389
       ],
-      "minFare": 2329,
-      "maxFare": 3329,
+      "minFare": 2389,
+      "maxFare": 3389,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 31,
@@ -9729,10 +9729,11 @@
       "boardingPointCount": 1,
       "droppingPointCount": 17,
       "fareList": [
-        3000
+        1299,
+        1499
       ],
-      "minFare": 3000,
-      "maxFare": 3000,
+      "minFare": 1299,
+      "maxFare": 1499,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 36,
@@ -11682,23 +11683,23 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        2248,
-        2471,
-        2586,
-        2924,
-        3148
+        2367,
+        2605,
+        2719,
+        3076,
+        3314
       ],
-      "minFare": 2248,
-      "maxFare": 3148,
+      "minFare": 2367,
+      "maxFare": 3314,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 22,
+      "availableSeats": 24,
       "totalSeats": 37,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 22,
+      "availableLowerSeats": 24,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
       "numberOfReviews": "20",
@@ -13114,7 +13115,14 @@
       "minFare": 1049,
       "maxFare": 1899,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
+      "fareDetailsBySeatType": {
+        "SEATER": [
+          {
+            "originalPrice": 1049,
+            "count": 7
+          }
+        ]
+      },
       "availableSeats": 18,
       "totalSeats": 49,
       "availableWindowSeats": 9,
@@ -13150,7 +13158,8 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad"
+      "destination": "Hyderabad",
+      "seatLayoutSoldOut": false
     },
     {
       "id": 55587137,
@@ -14814,7 +14823,7 @@
           "2027-01-03 00:30:00",
           "255"
         ],
-        "availableSeats": 34,
+        "availableSeats": 30,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -14946,7 +14955,7 @@
           "2027-01-03 03:00:00",
           "288"
         ],
-        "availableSeats": 26,
+        "availableSeats": 27,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15210,7 +15219,7 @@
           "2027-01-03 19:00:00",
           "SCH588F300K"
         ],
-        "availableSeats": 30,
+        "availableSeats": 29,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -16178,7 +16187,7 @@
           "2027-01-03 22:20:00",
           "602"
         ],
-        "availableSeats": 22,
+        "availableSeats": 24,
         "soldOut": false,
         "soldOutTiers": []
       },
