@@ -191,111 +191,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 40434011,
-      "operatorId": 20551,
-      "travelsName": "Sri Keerthana Sai Travels",
-      "routeId": 40434011,
-      "serviceId": "1194",
-      "serviceName": "BHUBANESWAR TO HYDERABAD ( VIA KHAMMAM )",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/20551.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        1,
-        10,
-        24,
-        26,
-        4,
-        5,
-        7,
-        86,
-        9
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 00:30:00",
-      "arrivalTime": "2027-01-03 08:00:00",
-      "journeyDurationMin": 450,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 00:30:00",
-      "boardingPoint": "TUNI BYPASS",
-      "boardingPointId": null,
-      "droppingPoint": "Chityal",
-      "droppingPointId": 318670,
-      "boardingPointCount": 3,
-      "droppingPointCount": 26,
-      "fareList": [
-        1690,
-        1790,
-        1890,
-        2290,
-        2490
-      ],
-      "minFare": 1690,
-      "maxFare": 2490,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 38,
-      "totalSeats": 55,
-      "availableWindowSeats": 21,
-      "availableSingleSeats": 11,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 12,
-      "availableLowerSeats": 26,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.9,
-      "numberOfReviews": "0",
-      "busScore": 0.49571205767659676,
-      "perzScore": 0.49571205767659676,
-      "isRescheduled": true,
-      "rescheduleTime": 8,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": null,
-          "description": null,
-          "type": null,
-          "discount": null,
-          "maxDiscount": null,
-          "dealType": null
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "PAYAKARAOPETA",
-        "destinationDp": "Miyapur",
-        "bpId": 23834005,
-        "dpId": 22004096
-      },
-      "boReqParams": [
-        {
-          "isAvailReschedule": true,
-          "reschedulePolicy": "8:-1:10:0",
-          "serviceStartTime": "2027-01-03 00:30:00",
-          "rescheduleReferenceTime": "2027-01-03 00:30:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 31669412,
       "operatorId": 20025,
       "travelsName": "Mayuri Travels",
@@ -3717,10 +3612,12 @@
       "boardingPointCount": 1,
       "droppingPointCount": 20,
       "fareList": [
-        5000
+        1052,
+        1315,
+        1420
       ],
-      "minFare": 5000,
-      "maxFare": 5000,
+      "minFare": 1052,
+      "maxFare": 1420,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -3739,16 +3636,17 @@
       "rescheduleTime": null,
       "campaignType": [
         999901,
+        86,
         15
       ],
       "programList": null,
       "offers": [
         {
           "campaignCode": "ALLC_8544942a",
-          "description": "Get 5 % Extra OFF",
+          "description": "Get 6 % Extra OFF",
           "type": "PERCENT",
-          "discount": 250,
-          "maxDiscount": 5,
+          "discount": 53,
+          "maxDiscount": 5.04,
           "dealType": "REDDEAL"
         }
       ],
@@ -3807,12 +3705,22 @@
       "boardingPointCount": 1,
       "droppingPointCount": 20,
       "fareList": [
-        5000
+        841,
+        1052,
+        1210,
+        1315
       ],
-      "minFare": 5000,
-      "maxFare": 5000,
+      "minFare": 841,
+      "maxFare": 1315,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
+      "fareDetailsBySeatType": {
+        "SEATER": [
+          {
+            "originalPrice": 841,
+            "count": 14
+          }
+        ]
+      },
       "availableSeats": 30,
       "totalSeats": 41,
       "availableWindowSeats": 17,
@@ -3829,16 +3737,17 @@
       "rescheduleTime": null,
       "campaignType": [
         999901,
+        86,
         15
       ],
       "programList": null,
       "offers": [
         {
           "campaignCode": "ALLC_8544942a",
-          "description": "Get 5 % Extra OFF",
+          "description": "Get 6 % Extra OFF",
           "type": "PERCENT",
-          "discount": 250,
-          "maxDiscount": 5,
+          "discount": 42,
+          "maxDiscount": 5.04,
           "dealType": "REDDEAL"
         }
       ],
@@ -3858,7 +3767,8 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad"
+      "destination": "Hyderabad",
+      "seatLayoutSoldOut": false
     },
     {
       "id": 29938895,
@@ -4114,14 +4024,7 @@
       "minFare": 1090,
       "maxFare": 1870,
       "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {
-        "SEATER": [
-          {
-            "originalPrice": 1090,
-            "count": 22
-          }
-        ]
-      },
+      "fareDetailsBySeatType": {},
       "availableSeats": 31,
       "totalSeats": 49,
       "availableWindowSeats": 16,
@@ -4157,8 +4060,7 @@
         }
       ],
       "source": "Tuni",
-      "destination": "Hyderabad",
-      "seatLayoutSoldOut": false
+      "destination": "Hyderabad"
     },
     {
       "id": 58246831,
@@ -13664,24 +13566,24 @@
       "boardingPointCount": 1,
       "droppingPointCount": 16,
       "fareList": [
-        4350,
         4420,
-        4520,
-        4670,
-        4890,
-        5140
+        4490,
+        4590,
+        4740,
+        4960,
+        5210
       ],
-      "minFare": 4350,
-      "maxFare": 5140,
+      "minFare": 4420,
+      "maxFare": 5210,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 31,
+      "availableSeats": 29,
       "totalSeats": 42,
-      "availableWindowSeats": 18,
+      "availableWindowSeats": 17,
       "availableSingleSeats": 9,
-      "availableAisleSeats": 11,
+      "availableAisleSeats": 10,
       "availableUpperSeats": 19,
-      "availableLowerSeats": 12,
+      "availableLowerSeats": 10,
       "isSeatLayoutAvailable": true,
       "rating": 4.1,
       "numberOfReviews": "0",
@@ -14823,17 +14725,6 @@
           "255"
         ],
         "availableSeats": 30,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
-          "Sri Keerthana Sai Travels",
-          "A/C Seater / Sleeper (2+1)",
-          "2027-01-03 00:30:00",
-          "1194"
-        ],
-        "availableSeats": 38,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -16417,7 +16308,7 @@
           "2027-01-03 23:15:00",
           "256"
         ],
-        "availableSeats": 31,
+        "availableSeats": 29,
         "soldOut": false,
         "soldOutTiers": []
       },
