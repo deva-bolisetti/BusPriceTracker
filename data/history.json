@@ -232,23 +232,21 @@
       "boardingPointCount": 1,
       "droppingPointCount": 23,
       "fareList": [
-        1299,
         1399,
-        1499,
         2299,
         2499
       ],
-      "minFare": 1299,
+      "minFare": 1399,
       "maxFare": 2499,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 35,
-      "totalSeats": 55,
-      "availableWindowSeats": 21,
-      "availableSingleSeats": 12,
-      "availableAisleSeats": 13,
-      "availableUpperSeats": 10,
-      "availableLowerSeats": 25,
+      "availableSeats": 20,
+      "totalSeats": 49,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": 20,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "0",
@@ -1034,22 +1032,22 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1850,
-        2040,
-        3150,
-        3500
+        1810,
+        1950,
+        3110,
+        3450
       ],
-      "minFare": 1850,
-      "maxFare": 3500,
+      "minFare": 1810,
+      "maxFare": 3450,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 23,
+      "availableSeats": 24,
       "totalSeats": 46,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 23,
+      "availableLowerSeats": 24,
       "isSeatLayoutAvailable": true,
       "rating": 3.8,
       "numberOfReviews": "0",
@@ -1069,7 +1067,7 @@
           "campaignCode": "ALLF_abd27d0c",
           "description": "Get 10 % Extra OFF",
           "type": "PERCENT",
-          "discount": 185,
+          "discount": 181,
           "maxDiscount": 10,
           "dealType": "DISCOVERY"
         }
@@ -1526,13 +1524,13 @@
           }
         ]
       },
-      "availableSeats": 30,
+      "availableSeats": 29,
       "totalSeats": 44,
-      "availableWindowSeats": 15,
+      "availableWindowSeats": 14,
       "availableSingleSeats": 8,
       "availableAisleSeats": 12,
       "availableUpperSeats": 13,
-      "availableLowerSeats": 17,
+      "availableLowerSeats": 16,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "108",
@@ -1926,25 +1924,13 @@
       "isRescheduled": null,
       "rescheduleTime": null,
       "campaignType": [
-        999901,
-        4,
         86,
-        555,
-        15
+        555
       ],
       "programList": [
         3
       ],
-      "offers": [
-        {
-          "campaignCode": "ALLF_3a55d947",
-          "description": "Get 11 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 100,
-          "maxDiscount": 10.01,
-          "dealType": "DISCOVERY"
-        }
-      ],
+      "offers": [],
       "busImageCount": -1,
       "rs555": true,
       "locationSearchParams": {
@@ -5542,7 +5528,7 @@
         "SEATER": [
           {
             "originalPrice": 777,
-            "count": 19
+            "count": 18
           }
         ]
       },
@@ -14615,7 +14601,7 @@
           "2027-01-03 00:30:00",
           "97"
         ],
-        "availableSeats": 35,
+        "availableSeats": 20,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -14714,7 +14700,7 @@
           "2027-01-03 01:30:00",
           "1"
         ],
-        "availableSeats": 23,
+        "availableSeats": 24,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -14769,7 +14755,7 @@
           "2027-01-03 18:30:00",
           "SCH2A8836G"
         ],
-        "availableSeats": 30,
+        "availableSeats": 29,
         "soldOut": false,
         "soldOutTiers": []
       },
