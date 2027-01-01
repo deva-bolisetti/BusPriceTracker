@@ -1145,24 +1145,25 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        2250,
-        2600,
+        2410,
+        2620,
+        2760,
         3300,
         3880,
         4000,
         4310
       ],
-      "minFare": 2250,
+      "minFare": 2410,
       "maxFare": 4310,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 34,
+      "availableSeats": 30,
       "totalSeats": 46,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 34,
+      "availableLowerSeats": 30,
       "isSeatLayoutAvailable": true,
       "rating": 3.8,
       "numberOfReviews": "0",
@@ -1182,7 +1183,7 @@
           "campaignCode": "ALLF_abd27d0c",
           "description": "Get 10 % Extra OFF",
           "type": "PERCENT",
-          "discount": 225,
+          "discount": 241,
           "maxDiscount": 10,
           "dealType": "DISCOVERY"
         }
@@ -2316,7 +2317,7 @@
         "SEATER": [
           {
             "originalPrice": 849,
-            "count": 15
+            "count": 14
           }
         ],
         "SINGLE_SLEEPER": [
@@ -2332,13 +2333,13 @@
           }
         ]
       },
-      "availableSeats": 31,
+      "availableSeats": 30,
       "totalSeats": 49,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 31,
+      "availableLowerSeats": 30,
       "isSeatLayoutAvailable": true,
       "rating": 3.3,
       "numberOfReviews": "0",
@@ -3065,13 +3066,13 @@
           }
         ]
       },
-      "availableSeats": 20,
+      "availableSeats": 21,
       "totalSeats": 41,
-      "availableWindowSeats": 7,
-      "availableSingleSeats": 4,
+      "availableWindowSeats": 8,
+      "availableSingleSeats": 5,
       "availableAisleSeats": 10,
       "availableUpperSeats": 6,
-      "availableLowerSeats": 14,
+      "availableLowerSeats": 15,
       "isSeatLayoutAvailable": true,
       "rating": 4.6,
       "numberOfReviews": "38",
@@ -6276,14 +6277,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 33,
       "fareList": [
+        2089,
+        2189,
         2289,
         2389,
-        2489,
-        2589,
-        2689
+        2489
       ],
-      "minFare": 2289,
-      "maxFare": 2689,
+      "minFare": 2089,
+      "maxFare": 2489,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -8239,14 +8240,14 @@
       "droppingPointCount": 17,
       "fareList": [
         1690,
-        1913,
-        2086,
-        2276,
-        2466,
-        2657
+        1871,
+        2041,
+        2226,
+        2412,
+        2597
       ],
       "minFare": 1690,
-      "maxFare": 2657,
+      "maxFare": 2597,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 24,
@@ -14362,90 +14363,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 60888859,
-      "operatorId": 30426,
-      "travelsName": "FlixBus",
-      "routeId": 60888859,
-      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
-      "serviceName": "FlixBus India Private Limited",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        91
-      ],
-      "isPartialCancellationAllowed": null,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 23:45:00",
-      "arrivalTime": "2027-01-04 07:40:00",
-      "journeyDurationMin": 475,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 23:45:00",
-      "boardingPoint": "Tuni - Bypass (S)",
-      "boardingPointId": null,
-      "droppingPoint": "Ramoji Film City",
-      "droppingPointId": 201481,
-      "boardingPointCount": 1,
-      "droppingPointCount": 30,
-      "fareList": [
-        2170.48
-      ],
-      "minFare": 2170.48,
-      "maxFare": 2170.48,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 26,
-      "totalSeats": 26,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": null,
-      "isSeatLayoutAvailable": true,
-      "rating": 4,
-      "numberOfReviews": "0",
-      "busScore": 0.6966336189660783,
-      "perzScore": 0.6966336189660783,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": null,
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni - Bypass (S)",
-        "destinationDp": "Gachibowli",
-        "bpId": 29156532,
-        "dpId": 27960475
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": ""
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 59511433,
       "operatorId": 36522,
       "travelsName": "Sarayu Travels",
@@ -14525,6 +14442,90 @@
         {
           "reschedulePolicy": "",
           "serviceStartTime": "2027-01-03 23:45:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 60888859,
+      "operatorId": 30426,
+      "travelsName": "FlixBus",
+      "routeId": 60888859,
+      "serviceId": "30986d98-e522-4b27-9984-67bce5080b74_52",
+      "serviceName": "FlixBus India Private Limited",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/30426.png",
+      "busType": "A/C Seater / Sleeper (2+1)",
+      "busTypeId": 4,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        91
+      ],
+      "isPartialCancellationAllowed": null,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2027-01-03 23:45:00",
+      "arrivalTime": "2027-01-04 07:40:00",
+      "journeyDurationMin": 475,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 23:45:00",
+      "boardingPoint": "Tuni - Bypass (S)",
+      "boardingPointId": null,
+      "droppingPoint": "Ramoji Film City",
+      "droppingPointId": 201481,
+      "boardingPointCount": 1,
+      "droppingPointCount": 30,
+      "fareList": [
+        2170.48
+      ],
+      "minFare": 2170.48,
+      "maxFare": 2170.48,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 26,
+      "totalSeats": 26,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": null,
+      "isSeatLayoutAvailable": true,
+      "rating": 4,
+      "numberOfReviews": "0",
+      "busScore": 0.6966336189660783,
+      "perzScore": 0.6966336189660783,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": null,
+      "programList": null,
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni - Bypass (S)",
+        "destinationDp": "Gachibowli",
+        "bpId": 29156532,
+        "dpId": 27960475
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": ""
         }
       ],
       "source": "Tuni",
@@ -14944,7 +14945,7 @@
           "2027-01-03 01:30:00",
           "1"
         ],
-        "availableSeats": 34,
+        "availableSeats": 30,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15076,7 +15077,7 @@
           "2027-01-03 18:45:00",
           "164"
         ],
-        "availableSeats": 31,
+        "availableSeats": 30,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15164,7 +15165,7 @@
           "2027-01-03 19:00:00",
           "SCH26899M"
         ],
-        "availableSeats": 20,
+        "availableSeats": 21,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -16501,23 +16502,23 @@
       },
       {
         "service": [
-          "FlixBus",
-          "A/C Seater / Sleeper (2+1)",
-          "2027-01-03 23:45:00",
-          "30986d98-e522-4b27-9984-67bce5080b74_52"
-        ],
-        "availableSeats": 26,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "Sarayu Travels",
           "A/C Seater / Sleeper (2+1)",
           "2027-01-03 23:45:00",
           "17"
         ],
         "availableSeats": 39,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "FlixBus",
+          "A/C Seater / Sleeper (2+1)",
+          "2027-01-03 23:45:00",
+          "30986d98-e522-4b27-9984-67bce5080b74_52"
+        ],
+        "availableSeats": 26,
         "soldOut": false,
         "soldOutTiers": []
       },
