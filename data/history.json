@@ -956,7 +956,7 @@
       "droppingPointCount": 18,
       "fareList": [
         1660,
-        2000,
+        2030,
         2990,
         3330
       ],
@@ -5176,19 +5176,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 22,
       "fareList": [
-        1242,
-        1381,
-        1450,
-        2021,
-        2121,
-        2246,
-        2378,
-        2496,
-        2620,
-        2745
+        1319,
+        1466,
+        1539,
+        2273,
+        2386,
+        2527,
+        2675,
+        2808,
+        2948,
+        3088
       ],
-      "minFare": 1242,
-      "maxFare": 2745,
+      "minFare": 1319,
+      "maxFare": 3088,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 38,
@@ -7024,15 +7024,15 @@
       "boardingPointCount": 2,
       "droppingPointCount": 28,
       "fareList": [
-        2229,
-        2329,
-        2519,
-        2609,
-        2819,
-        3119
+        2279,
+        2379,
+        2569,
+        2659,
+        2869,
+        3169
       ],
-      "minFare": 2229,
-      "maxFare": 3119,
+      "minFare": 2279,
+      "maxFare": 3169,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 37,
@@ -8264,17 +8264,17 @@
       "boardingPointCount": 1,
       "droppingPointCount": 21,
       "fareList": [
-        1302,
-        1447,
-        1519,
-        1934,
-        2276,
-        2389,
-        2796,
-        2929
+        1382,
+        1536,
+        1612,
+        2176,
+        2560,
+        2688,
+        3145,
+        3295
       ],
-      "minFare": 1302,
-      "maxFare": 2929,
+      "minFare": 1382,
+      "maxFare": 3295,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 34,
@@ -8722,16 +8722,16 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        1448,
-        1520,
-        2318,
-        2664,
-        2897,
-        3013,
-        3245
+        1403,
+        1473,
+        2245,
+        2582,
+        2806,
+        2918,
+        3143
       ],
-      "minFare": 1448,
-      "maxFare": 3245,
+      "minFare": 1403,
+      "maxFare": 3143,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 27,
@@ -9034,105 +9034,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 45806645,
-      "operatorId": 32017,
-      "travelsName": "7Hills roadways",
-      "routeId": 45806645,
-      "serviceId": "56",
-      "serviceName": "vijayanagaram-Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
-      "busType": "Bharat Benz A/C Sleeper (2+1)",
-      "busTypeId": 1086,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        10,
-        26,
-        86,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "3,2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2027-01-03 21:20:00",
-      "arrivalTime": "2027-01-04 06:00:00",
-      "journeyDurationMin": 520,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 21:20:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 29,
-      "fareList": [
-        2649,
-        2839,
-        3049,
-        3239,
-        3449,
-        3639
-      ],
-      "minFare": 2649,
-      "maxFare": 3639,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 31,
-      "totalSeats": 37,
-      "availableWindowSeats": 18,
-      "availableSingleSeats": 10,
-      "availableAisleSeats": 9,
-      "availableUpperSeats": 16,
-      "availableLowerSeats": 15,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.3,
-      "numberOfReviews": "74",
-      "busScore": 1.939959341435014,
-      "perzScore": 1.939959341435014,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Bachupally",
-        "bpId": 25973969,
-        "dpId": 26777818
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 21:20:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 47717070,
       "operatorId": 36001,
       "travelsName": "RADIO BUS",
@@ -9227,6 +9128,105 @@
         "destinationDp": "Bhel",
         "bpId": 28342988,
         "dpId": 29939418
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2027-01-03 21:20:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 45806645,
+      "operatorId": 32017,
+      "travelsName": "7Hills roadways",
+      "routeId": 45806645,
+      "serviceId": "56",
+      "serviceName": "vijayanagaram-Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
+      "busType": "Bharat Benz A/C Sleeper (2+1)",
+      "busTypeId": 1086,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "3,2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2027-01-03 21:20:00",
+      "arrivalTime": "2027-01-04 06:00:00",
+      "journeyDurationMin": 520,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 21:20:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 29,
+      "fareList": [
+        2649,
+        2839,
+        3049,
+        3239,
+        3449,
+        3639
+      ],
+      "minFare": 2649,
+      "maxFare": 3639,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 31,
+      "totalSeats": 37,
+      "availableWindowSeats": 18,
+      "availableSingleSeats": 10,
+      "availableAisleSeats": 9,
+      "availableUpperSeats": 16,
+      "availableLowerSeats": 15,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.3,
+      "numberOfReviews": "74",
+      "busScore": 1.939959341435014,
+      "perzScore": 1.939959341435014,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Bachupally",
+        "bpId": 25973969,
+        "dpId": 26777818
       },
       "boReqParams": [
         {
@@ -9377,20 +9377,20 @@
       "boardingPointCount": 1,
       "droppingPointCount": 32,
       "fareList": [
-        1242,
-        1381,
-        1450,
-        1934,
-        2166,
-        2276,
-        2294,
-        2389,
-        2549,
-        2676,
-        2803
+        1257,
+        1397,
+        1466,
+        2126,
+        2436,
+        2502,
+        2580,
+        2627,
+        2867,
+        3010,
+        3153
       ],
-      "minFare": 1242,
-      "maxFare": 2803,
+      "minFare": 1257,
+      "maxFare": 3153,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 41,
@@ -10114,13 +10114,13 @@
       "droppingPointCount": 32,
       "fareList": [
         1999,
-        2099,
-        2199,
-        2299,
-        2399
+        2499,
+        2599,
+        2699,
+        2799
       ],
       "minFare": 1999,
-      "maxFare": 2399,
+      "maxFare": 2799,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 27,
@@ -11041,20 +11041,20 @@
         2186,
         2600,
         2842,
-        3359,
+        3360,
         3489
       ],
       "minFare": 1999,
       "maxFare": 3489,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 34,
+      "availableSeats": 33,
       "totalSeats": 49,
       "availableWindowSeats": null,
       "availableSingleSeats": null,
       "availableAisleSeats": null,
       "availableUpperSeats": null,
-      "availableLowerSeats": 34,
+      "availableLowerSeats": 33,
       "isSeatLayoutAvailable": true,
       "rating": 3.9,
       "numberOfReviews": "0",
@@ -11425,15 +11425,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 29,
       "fareList": [
-        2250,
-        2670,
-        3280,
-        3630,
-        4020,
-        4570
+        2340,
+        2760,
+        4540,
+        4840,
+        5030,
+        5130
       ],
-      "minFare": 2250,
-      "maxFare": 4570,
+      "minFare": 2340,
+      "maxFare": 5130,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 41,
@@ -12074,17 +12074,17 @@
       "boardingPointCount": 2,
       "droppingPointCount": 21,
       "fareList": [
-        1839,
-        1999,
-        2099,
-        2199,
-        2589,
-        2849,
-        3239,
-        3499
+        1849,
+        1859,
+        1959,
+        2049,
+        2419,
+        2669,
+        3029,
+        3269
       ],
-      "minFare": 1839,
-      "maxFare": 3499,
+      "minFare": 1849,
+      "maxFare": 3269,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 36,
@@ -15506,23 +15506,23 @@
       },
       {
         "service": [
-          "7Hills roadways",
-          "Bharat Benz A/C Sleeper (2+1)",
-          "2027-01-03 21:20:00",
-          "56"
-        ],
-        "availableSeats": 31,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "RADIO BUS",
           "A/C Semi Sleeper / Sleeper (2+1)",
           "2027-01-03 21:20:00",
           "SCH368F86E"
         ],
         "availableSeats": 34,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "7Hills roadways",
+          "Bharat Benz A/C Sleeper (2+1)",
+          "2027-01-03 21:20:00",
+          "56"
+        ],
+        "availableSeats": 31,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15742,7 +15742,7 @@
           "2027-01-03 22:10:00",
           "135475"
         ],
-        "availableSeats": 34,
+        "availableSeats": 33,
         "soldOut": false,
         "soldOutTiers": []
       },
