@@ -1525,13 +1525,13 @@
           }
         ]
       },
-      "availableSeats": 29,
+      "availableSeats": 28,
       "totalSeats": 44,
-      "availableWindowSeats": 14,
+      "availableWindowSeats": 13,
       "availableSingleSeats": 8,
       "availableAisleSeats": 12,
       "availableUpperSeats": 13,
-      "availableLowerSeats": 16,
+      "availableLowerSeats": 15,
       "isSeatLayoutAvailable": true,
       "rating": 3.5,
       "numberOfReviews": "108",
@@ -4427,9 +4427,22 @@
       "perzScore": -1,
       "isRescheduled": null,
       "rescheduleTime": null,
-      "campaignType": null,
+      "campaignType": [
+        16,
+        999901,
+        15
+      ],
       "programList": null,
-      "offers": [],
+      "offers": [
+        {
+          "campaignCode": "ALLC_e4a0c2b8",
+          "description": "Get 10 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 400,
+          "maxDiscount": 10,
+          "dealType": "REDDEAL"
+        }
+      ],
       "busImageCount": -1,
       "rs555": null,
       "locationSearchParams": {
@@ -6240,14 +6253,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 33,
       "fareList": [
-        2019,
-        2119,
-        2219,
-        2319,
-        2409
+        2289,
+        2389,
+        2489,
+        2589,
+        2679
       ],
-      "minFare": 2019,
-      "maxFare": 2409,
+      "minFare": 2289,
+      "maxFare": 2679,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -9166,6 +9179,105 @@
       "destination": "Hyderabad"
     },
     {
+      "id": 45806645,
+      "operatorId": 32017,
+      "travelsName": "7Hills roadways",
+      "routeId": 45806645,
+      "serviceId": "56",
+      "serviceName": "vijayanagaram-Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
+      "busType": "Bharat Benz A/C Sleeper (2+1)",
+      "busTypeId": 1086,
+      "isAc": true,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        26,
+        86,
+        19
+      ],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": true,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "3,2,1"
+      },
+      "inventoryTags": [
+        "OTG_ADDON"
+      ],
+      "departureTime": "2027-01-03 21:20:00",
+      "arrivalTime": "2027-01-04 06:00:00",
+      "journeyDurationMin": 520,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 21:20:00",
+      "boardingPoint": "Tuni",
+      "boardingPointId": null,
+      "droppingPoint": "LB Nagar",
+      "droppingPointId": 79232,
+      "boardingPointCount": 1,
+      "droppingPointCount": 29,
+      "fareList": [
+        2649,
+        2839,
+        3049,
+        3239,
+        3449,
+        3639
+      ],
+      "minFare": 2649,
+      "maxFare": 3639,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 31,
+      "totalSeats": 37,
+      "availableWindowSeats": 18,
+      "availableSingleSeats": 10,
+      "availableAisleSeats": 9,
+      "availableUpperSeats": 16,
+      "availableLowerSeats": 15,
+      "isSeatLayoutAvailable": true,
+      "rating": 4.3,
+      "numberOfReviews": "74",
+      "busScore": 1.939959341435014,
+      "perzScore": 1.939959341435014,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        86,
+        555
+      ],
+      "programList": [
+        3
+      ],
+      "offers": [],
+      "busImageCount": -1,
+      "rs555": true,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni",
+        "destinationDp": "Bachupally",
+        "bpId": 25973969,
+        "dpId": 26777818
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2027-01-03 21:20:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
       "id": 47717070,
       "operatorId": 36001,
       "travelsName": "RADIO BUS",
@@ -9260,105 +9372,6 @@
         "destinationDp": "Bhel",
         "bpId": 28342988,
         "dpId": 29939418
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 21:20:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
-      "id": 45806645,
-      "operatorId": 32017,
-      "travelsName": "7Hills roadways",
-      "routeId": 45806645,
-      "serviceId": "56",
-      "serviceName": "vijayanagaram-Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/32017.png",
-      "busType": "Bharat Benz A/C Sleeper (2+1)",
-      "busTypeId": 1086,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        4,
-        5,
-        7,
-        9,
-        10,
-        26,
-        86,
-        19
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": true,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "3,2,1"
-      },
-      "inventoryTags": [
-        "OTG_ADDON"
-      ],
-      "departureTime": "2027-01-03 21:20:00",
-      "arrivalTime": "2027-01-04 06:00:00",
-      "journeyDurationMin": 520,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 21:20:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "LB Nagar",
-      "droppingPointId": 79232,
-      "boardingPointCount": 1,
-      "droppingPointCount": 29,
-      "fareList": [
-        2649,
-        2839,
-        3049,
-        3239,
-        3449,
-        3639
-      ],
-      "minFare": 2649,
-      "maxFare": 3639,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 31,
-      "totalSeats": 37,
-      "availableWindowSeats": 18,
-      "availableSingleSeats": 10,
-      "availableAisleSeats": 9,
-      "availableUpperSeats": 16,
-      "availableLowerSeats": 15,
-      "isSeatLayoutAvailable": true,
-      "rating": 4.3,
-      "numberOfReviews": "74",
-      "busScore": 1.939959341435014,
-      "perzScore": 1.939959341435014,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86,
-        555
-      ],
-      "programList": [
-        3
-      ],
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": true,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Bachupally",
-        "bpId": 25973969,
-        "dpId": 26777818
       },
       "boReqParams": [
         {
@@ -10507,15 +10520,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 22,
       "fareList": [
-        2469,
-        2669,
-        2969,
-        3369,
-        3869,
-        4169
+        2219,
+        2419,
+        2719,
+        3119,
+        3619,
+        3919
       ],
-      "minFare": 2469,
-      "maxFare": 4169,
+      "minFare": 2219,
+      "maxFare": 3919,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 31,
@@ -14758,7 +14771,7 @@
           "2027-01-03 18:30:00",
           "SCH2A8836G"
         ],
-        "availableSeats": 29,
+        "availableSeats": 28,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15666,23 +15679,23 @@
       },
       {
         "service": [
-          "RADIO BUS",
-          "A/C Semi Sleeper / Sleeper (2+1)",
-          "2027-01-03 21:20:00",
-          "SCH368F86E"
-        ],
-        "availableSeats": 34,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "7Hills roadways",
           "Bharat Benz A/C Sleeper (2+1)",
           "2027-01-03 21:20:00",
           "56"
         ],
         "availableSeats": 31,
+        "soldOut": false,
+        "soldOutTiers": []
+      },
+      {
+        "service": [
+          "RADIO BUS",
+          "A/C Semi Sleeper / Sleeper (2+1)",
+          "2027-01-03 21:20:00",
+          "SCH368F86E"
+        ],
+        "availableSeats": 34,
         "soldOut": false,
         "soldOutTiers": []
       },
