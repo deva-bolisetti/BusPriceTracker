@@ -861,14 +861,14 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1680,
-        2000,
-        2100,
-        2880,
-        3220
+        1600,
+        1880,
+        1990,
+        2820,
+        3130
       ],
-      "minFare": 1680,
-      "maxFare": 3220,
+      "minFare": 1600,
+      "maxFare": 3130,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 15,
@@ -897,7 +897,7 @@
           "campaignCode": "ALLF_abd27d0c",
           "description": "Get 10 % Extra OFF",
           "type": "PERCENT",
-          "discount": 168,
+          "discount": 160,
           "maxDiscount": 10,
           "dealType": "DISCOVERY"
         }
@@ -1155,17 +1155,17 @@
       "boardingPointCount": 1,
       "droppingPointCount": 18,
       "fareList": [
-        1440,
-        1710,
-        1800,
-        1880,
-        2620,
-        2850,
-        2950,
-        3150
+        1500,
+        1770,
+        1870,
+        1950,
+        2580,
+        2790,
+        2890,
+        3090
       ],
-      "minFare": 1440,
-      "maxFare": 3150,
+      "minFare": 1500,
+      "maxFare": 3090,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 29,
@@ -3426,7 +3426,7 @@
         "SEATER": [
           {
             "originalPrice": 841,
-            "count": 14
+            "count": 13
           }
         ]
       },
@@ -4035,97 +4035,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 61624398,
-      "operatorId": 39162,
-      "travelsName": "Sri SVNK TRAVELS",
-      "routeId": 61624398,
-      "serviceId": "4",
-      "serviceName": "Vijayanagaram - Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/39162.png",
-      "busType": "NON A/C Sleeper (2+1)",
-      "busTypeId": 35,
-      "isAc": false,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 19:15:00",
-      "arrivalTime": "2027-01-04 05:30:00",
-      "journeyDurationMin": 615,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-03 19:15:00",
-      "boardingPoint": "Tuni Bypass",
-      "boardingPointId": null,
-      "droppingPoint": "Hayathnagar",
-      "droppingPointId": null,
-      "boardingPointCount": 1,
-      "droppingPointCount": 25,
-      "fareList": [
-        4000
-      ],
-      "minFare": 4000,
-      "maxFare": 4000,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 36,
-      "totalSeats": 36,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": null,
-      "availableUpperSeats": null,
-      "availableLowerSeats": 36,
-      "isSeatLayoutAvailable": true,
-      "rating": -1,
-      "numberOfReviews": "",
-      "busScore": 0.016325965153389296,
-      "perzScore": 0.016325965153389296,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        16,
-        999901,
-        15
-      ],
-      "programList": null,
-      "offers": [
-        {
-          "campaignCode": "ALLC_e4a0c2b8",
-          "description": "Get 10 % Extra OFF",
-          "type": "PERCENT",
-          "discount": 400,
-          "maxDiscount": 10,
-          "dealType": "REDDEAL"
-        }
-      ],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni Bypass",
-        "destinationDp": "Gandimaisamma",
-        "bpId": 30815742,
-        "dpId": 30815718
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-03 19:15:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 60668688,
       "operatorId": 39162,
       "travelsName": "Sri SVNK TRAVELS",
@@ -4200,6 +4109,97 @@
           "type": "PERCENT",
           "discount": 140,
           "maxDiscount": 10.01,
+          "dealType": "REDDEAL"
+        }
+      ],
+      "busImageCount": -1,
+      "rs555": null,
+      "locationSearchParams": {
+        "isExactMatch": true,
+        "sourceBp": "Tuni Bypass",
+        "destinationDp": "Gandimaisamma",
+        "bpId": 30815742,
+        "dpId": 30815718
+      },
+      "boReqParams": [
+        {
+          "reschedulePolicy": "",
+          "serviceStartTime": "2027-01-03 19:15:00"
+        }
+      ],
+      "source": "Tuni",
+      "destination": "Hyderabad"
+    },
+    {
+      "id": 61624398,
+      "operatorId": 39162,
+      "travelsName": "Sri SVNK TRAVELS",
+      "routeId": 61624398,
+      "serviceId": "4",
+      "serviceName": "Vijayanagaram - Hyderabad",
+      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/39162.png",
+      "busType": "NON A/C Sleeper (2+1)",
+      "busTypeId": 35,
+      "isAc": false,
+      "isSleeper": true,
+      "isDirectBus": null,
+      "viaRoute": null,
+      "amenities": [],
+      "isPartialCancellationAllowed": true,
+      "isLiveTrackingAvailable": null,
+      "isMTicketEnabled": true,
+      "maxSeatsPerTransaction": 6,
+      "serviceNotes": {
+        "PETS": "1",
+        "CHILD": "1",
+        "LUG": "2,1"
+      },
+      "inventoryTags": null,
+      "departureTime": "2027-01-03 19:15:00",
+      "arrivalTime": "2027-01-04 05:30:00",
+      "journeyDurationMin": 615,
+      "dateOfJourney": "2027-01-03",
+      "firstBpTime": "2027-01-03 19:15:00",
+      "boardingPoint": "Tuni Bypass",
+      "boardingPointId": null,
+      "droppingPoint": "Hayathnagar",
+      "droppingPointId": null,
+      "boardingPointCount": 1,
+      "droppingPointCount": 25,
+      "fareList": [
+        4000
+      ],
+      "minFare": 4000,
+      "maxFare": 4000,
+      "vendorCurrency": "INR",
+      "fareDetailsBySeatType": {},
+      "availableSeats": 36,
+      "totalSeats": 36,
+      "availableWindowSeats": null,
+      "availableSingleSeats": null,
+      "availableAisleSeats": null,
+      "availableUpperSeats": null,
+      "availableLowerSeats": 36,
+      "isSeatLayoutAvailable": true,
+      "rating": -1,
+      "numberOfReviews": "",
+      "busScore": 0.016325965153389296,
+      "perzScore": 0.016325965153389296,
+      "isRescheduled": null,
+      "rescheduleTime": null,
+      "campaignType": [
+        16,
+        999901,
+        15
+      ],
+      "programList": null,
+      "offers": [
+        {
+          "campaignCode": "ALLC_e4a0c2b8",
+          "description": "Get 10 % Extra OFF",
+          "type": "PERCENT",
+          "discount": 400,
+          "maxDiscount": 10,
           "dealType": "REDDEAL"
         }
       ],
@@ -6642,16 +6642,16 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        2499,
-        2559,
-        2659,
-        2739,
-        2869,
-        3019,
-        3409
+        2479,
+        2539,
+        2639,
+        2719,
+        2849,
+        2999,
+        3389
       ],
-      "minFare": 2499,
-      "maxFare": 3409,
+      "minFare": 2479,
+      "maxFare": 3389,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 29,
@@ -7590,15 +7590,15 @@
       "boardingPointCount": 1,
       "droppingPointCount": 28,
       "fareList": [
-        2489,
-        2689,
-        2969,
-        3079,
-        3379,
-        3479
+        2299,
+        2499,
+        2779,
+        2889,
+        3189,
+        3289
       ],
-      "minFare": 2489,
-      "maxFare": 3479,
+      "minFare": 2299,
+      "maxFare": 3289,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 30,
@@ -15010,9 +15010,9 @@
           "Sri SVNK TRAVELS",
           "NON A/C Sleeper (2+1)",
           "2027-01-03 19:15:00",
-          "4"
+          "2"
         ],
-        "availableSeats": 36,
+        "availableSeats": 22,
         "soldOut": false,
         "soldOutTiers": []
       },
@@ -15021,9 +15021,9 @@
           "Sri SVNK TRAVELS",
           "NON A/C Sleeper (2+1)",
           "2027-01-03 19:15:00",
-          "2"
+          "4"
         ],
-        "availableSeats": 22,
+        "availableSeats": 36,
         "soldOut": false,
         "soldOutTiers": []
       },
