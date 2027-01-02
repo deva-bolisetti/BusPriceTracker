@@ -370,94 +370,6 @@
       "destination": "Hyderabad"
     },
     {
-      "id": 40266475,
-      "operatorId": 29308,
-      "travelsName": "Shree Manikanta Travels",
-      "routeId": 40266475,
-      "serviceId": "107",
-      "serviceName": "Bhubaneswar to Hyderabad",
-      "operatorLogoUrl": "https://s3.rdbuz.com/images/ind/logo/29308.png",
-      "busType": "A/C Seater / Sleeper (2+1)",
-      "busTypeId": 4,
-      "isAc": true,
-      "isSleeper": true,
-      "isDirectBus": null,
-      "viaRoute": null,
-      "amenities": [
-        63,
-        5,
-        9,
-        27,
-        47,
-        62,
-        86
-      ],
-      "isPartialCancellationAllowed": true,
-      "isLiveTrackingAvailable": null,
-      "isMTicketEnabled": true,
-      "maxSeatsPerTransaction": 6,
-      "serviceNotes": {
-        "PETS": "1",
-        "CHILD": "1",
-        "LUG": "2,1"
-      },
-      "inventoryTags": null,
-      "departureTime": "2027-01-03 00:44:00",
-      "arrivalTime": "2027-01-03 08:45:00",
-      "journeyDurationMin": 481,
-      "dateOfJourney": "2027-01-03",
-      "firstBpTime": "2027-01-02 14:15:00",
-      "boardingPoint": "Tuni",
-      "boardingPointId": null,
-      "droppingPoint": "Ramoji Film City",
-      "droppingPointId": 201481,
-      "boardingPointCount": 1,
-      "droppingPointCount": 15,
-      "fareList": [
-        1899
-      ],
-      "minFare": 1899,
-      "maxFare": 1899,
-      "vendorCurrency": "INR",
-      "fareDetailsBySeatType": {},
-      "availableSeats": 2,
-      "totalSeats": 49,
-      "availableWindowSeats": null,
-      "availableSingleSeats": null,
-      "availableAisleSeats": 2,
-      "availableUpperSeats": 2,
-      "availableLowerSeats": null,
-      "isSeatLayoutAvailable": true,
-      "rating": 3.3,
-      "numberOfReviews": "0",
-      "busScore": 0.27630370852505637,
-      "perzScore": 0.27630370852505637,
-      "isRescheduled": null,
-      "rescheduleTime": null,
-      "campaignType": [
-        86
-      ],
-      "programList": null,
-      "offers": [],
-      "busImageCount": -1,
-      "rs555": null,
-      "locationSearchParams": {
-        "isExactMatch": true,
-        "sourceBp": "Tuni",
-        "destinationDp": "Miyapur",
-        "bpId": 24456485,
-        "dpId": 24456778
-      },
-      "boReqParams": [
-        {
-          "reschedulePolicy": "",
-          "serviceStartTime": "2027-01-02 14:15:00"
-        }
-      ],
-      "source": "Tuni",
-      "destination": "Hyderabad"
-    },
-    {
       "id": 60994270,
       "operatorId": 30426,
       "travelsName": "FlixBus",
@@ -952,11 +864,11 @@
         1800,
         2110,
         2220,
-        2870,
-        3210
+        2940,
+        3280
       ],
       "minFare": 1800,
-      "maxFare": 3210,
+      "maxFare": 3280,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
       "availableSeats": 15,
@@ -1611,19 +1523,19 @@
       "boardingPointCount": 1,
       "droppingPointCount": 30,
       "fareList": [
-        780,
+        720,
         999,
+        1000,
         1110,
-        1222,
-        1333
+        1222
       ],
-      "minFare": 780,
-      "maxFare": 1333,
+      "minFare": 720,
+      "maxFare": 1222,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {
         "SEATER": [
           {
-            "originalPrice": 780,
+            "originalPrice": 720,
             "count": 16
           }
         ]
@@ -1652,7 +1564,7 @@
           "campaignCode": "ALLC_446dbed6",
           "description": "Get 11 % Extra OFF",
           "type": "PERCENT",
-          "discount": 78,
+          "discount": 72,
           "maxDiscount": 10.01,
           "dealType": "REDDEAL"
         }
@@ -4087,13 +3999,13 @@
       "maxFare": 1499,
       "vendorCurrency": "INR",
       "fareDetailsBySeatType": {},
-      "availableSeats": 33,
+      "availableSeats": 29,
       "totalSeats": 50,
-      "availableWindowSeats": 19,
-      "availableSingleSeats": 10,
-      "availableAisleSeats": 11,
-      "availableUpperSeats": 10,
-      "availableLowerSeats": 23,
+      "availableWindowSeats": 16,
+      "availableSingleSeats": 9,
+      "availableAisleSeats": 10,
+      "availableUpperSeats": 7,
+      "availableLowerSeats": 22,
       "isSeatLayoutAvailable": true,
       "rating": 2.7,
       "numberOfReviews": "0",
@@ -14666,17 +14578,6 @@
       },
       {
         "service": [
-          "Shree Manikanta Travels",
-          "A/C Seater / Sleeper (2+1)",
-          "2027-01-03 00:44:00",
-          "107"
-        ],
-        "availableSeats": 2,
-        "soldOut": false,
-        "soldOutTiers": []
-      },
-      {
-        "service": [
           "FlixBus",
           "A/C Seater / Sleeper (2+1)",
           "2027-01-03 00:45:00",
@@ -15100,7 +15001,7 @@
           "2027-01-03 19:10:00",
           "37"
         ],
-        "availableSeats": 33,
+        "availableSeats": 29,
         "soldOut": false,
         "soldOutTiers": []
       },
